@@ -45,7 +45,7 @@
 #define PTOL_VERSION      "1.221"
 #define SED_DIM           16
 #define OMEGA_ZS          0.56714    /* Lambert W(1); BAO spectral gap */
-#define GAP               0.000707   /* Yang-Mills mass gap; semantic vacuum */
+#define GAP               0.000707   /* onset residue of d* (rounding), an assigned regulator; NOT a mass gap (ACA-001); semantic vacuum */
 #define D_STAR            0.24600    /* Fermat proximity threshold */
 #define SIGMA_CRIT        0.5        /* critical line σ = ½ */
 #define PHI               1.6180339887498949

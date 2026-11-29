@@ -335,7 +335,7 @@ static void print_rtfm(void)
 "CONSTANTS\n"
 "  D_STAR    = 0.24600    Fermat BK spectral coordinate / The Boundary\n"
 "  OMEGA_ZS  = 0.56714    Lambert W fixed point W(1) / BAO spectral gap\n"
-"  GAP       = 0.000707   Yang-Mills mass gap / J^μ cascade clamp\n"
+"  GAP       = 0.000707   the onset residue Δ of d* (not a mass gap; ACA-001) / J^μ cascade clamp\n"
 "  PHI       = 1.6180339887498948482  golden ratio — word hash walk\n"
 "  L_GROUND  = -1.888     Monad rest energy\n"
 "  BETA_SAT  = 7.552      β saturation = |L_GROUND| × 4\n"

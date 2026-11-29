@@ -65,7 +65,7 @@ def V(n: float) -> float:
 N_STAR    = 5.2569          # peak of V(n): dV/dn = 0
 D_STAR    = 0.24600         # V(16) ≈ d* (zero-divisor threshold)
 V_NSTAR   = V(N_STAR)       # max volume — the escape reference
-GAP       = 0.000707        # 1/√2000 — Yang-Mills mass gap
+GAP       = 0.000707   # onset residue Δ of d* (rounding), an assigned constant; NOT a mass gap (ACA-001)
 PORT_STEP = math.pi / 3.0   # 6 ports per revolution
 
 # Cayley-Dickson doubling ratio on the critical axis: exact

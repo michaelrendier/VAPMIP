@@ -81,8 +81,8 @@ import time
 from typing import Callable, Dict, List, Optional, Sequence, Tuple, Any
 
 # ── Framework constants (must match monad.py exactly) ─────────────────────────
-OMEGA_ZS   = 0.56714329   # Lambert W(1) — BAO ceiling / tonal centre
-GAP        = 0.000707     # Yang-Mills mass gap — minimum note duration weight
+OMEGA_ZS   = 0.56714329   # Lambert W(1) — ceiling / tonal centre (the label 'BAO' was retracted, ACA-001)
+GAP        = 0.000707   # onset residue Δ of d* (rounding), an assigned constant; NOT a mass gap (ACA-001)
 D_STAR     = 0.24600      # Boundary — Nyquist
 SIGMA_CRIT = 0.5          # Critical line σ=½
 LN10       = math.log(10.0)

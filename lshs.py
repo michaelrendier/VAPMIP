@@ -16,7 +16,7 @@ Two-regime architecture:
     learn()   → Yang-Mills regime: 1/r Coulomb in zero space, turbulent A
     speak()   → Noether regime:    J^μ laminar, regulated by mass gap GAP
 
-The mass gap GAP = 0.000707 is the laminar/turbulent boundary.
+The residue GAP = 0.000707 (the rounding of d*; not a mass gap, ACA-001) is the laminar/turbulent boundary.
 It appears in both the A coupling denominator and the J^μ propagation clamp.
 Deriving it closes OPEN 2 and makes both regulators exact.
 
@@ -44,7 +44,7 @@ from typing import Dict, List, Optional, Tuple, Any
 D_STAR   = 0.24600    # spectral coordinate — NEVER compute as OMEGA/ln(10)
 OMEGA_ZS = 0.5671432904097838    # Lambert W fixed point — BAO convergence target
 L_GROUND = -1.888     # Monad rest energy (ESTABLISHED, engine-verified)
-GAP      = 0.000707   # Yang-Mills mass gap / J^μ cascade regulator (OPEN 2)
+GAP      = 0.000707   # onset residue Δ of d* (rounding), an assigned constant; NOT a mass gap (ACA-001)
 PHI      = 1.618034   # golden ratio — self-reference fixed point
 ALPHA    = 0.01       # VEV learning rate
 N_DEFAULT = 25000     # Riemann zero basis size

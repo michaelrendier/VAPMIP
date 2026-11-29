@@ -78,7 +78,7 @@ _PTOLEMY_DIR = os.path.expanduser('~/.ptolemy')
 
 # ── Physical constants ──────────────────────────────────────────────────────────
 OMEGA_ZS   = 0.5671432904097838   # Lambert W(1); BAO spectral gap; Δ_𝕊 lowest eigenvalue
-GAP        = OMEGA_ZS - 0.24600 * math.log(10.0)  # 0.0007073575... Yang-Mills mass gap
+GAP        = OMEGA_ZS - 0.24600 * math.log(10.0)  # 0.0007073575... onset residue of d* (rounding); NOT a mass gap (ACA-001)
 D_STAR     = 0.24600    # Fermat proximity threshold (zero-divisor boundary)
 PHI        = (1.0 + math.sqrt(5.0)) / 2.0   # golden ratio (non-resonant walk)
 SIGMA_CRIT = 0.5        # critical line σ=½ = π/2 of the cardioid

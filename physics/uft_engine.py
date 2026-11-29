@@ -22,7 +22,7 @@ physics/uft_engine.py — Native Unified Field Theory Engine v1.0.0
 
     **Key identifications:**
 
-    - Yang-Mills mass gap = ``GAP`` = 0.000707 (ground state, already proven here)
+    - GAP = 0.000707 is the onset residue of d* (rounding); NOT a Yang-Mills mass gap and nothing is 'already proven here' (ACA-001)
     - Higgs VEV = ``OMEGA_ZS`` = 0.56714 (neutral buoyancy surface = SSB minimum)
     - W/Z bosons = sedenion zero-divisors (they break the division algebra at D*)
     - GUT unification = full sedenion activation at E → 1.0
@@ -150,7 +150,7 @@ class UFTEngine:
     sector physics from the sedenion/Riemann-zero geometry.  All computations
     are derived from ``monad.py`` constants — no external physics libraries.
 
-    The Yang-Mills mass gap ``GAP`` and the Higgs VEV ``OMEGA_ZS`` are already
+    Oops: (ACA-001) 'The Yang-Mills mass gap GAP' is retracted: GAP is the onset residue of d*. The Higgs VEV ``OMEGA_ZS`` and GAP are already
     the correct constants for this field theory by construction:
 
     * ``GAP`` = 0.000707 = 1/√2000 ≈ Δ₀ (the sedenion ground-state eigenvalue)
@@ -367,7 +367,7 @@ class UFTEngine:
             'ssb_triggered':       ssb_ok,
             'notes': (
                 'VEV = OMEGA_ZS = Lambert W(1) = fixed point of β-field equilibrium. '
-                'GAP = Yang-Mills mass gap = sedenion ground-state eigenvalue. '
+                'GAP = the onset residue Δ of d* (not a mass gap; ACA-001) = sedenion ground-state eigenvalue. '
                 'M_Z ≈ D_STAR by Weinberg angle — the electroweak scale IS '
                 'the zero-divisor threshold in Native Space.'
             ),
@@ -542,7 +542,7 @@ class UFTEngine:
         """
         Verify the Yang-Mills mass gap condition in the sedenion field.
 
-        The mass gap exists because the sedenion Laplacian Δ_𝕊 has a
+        Oops: (ACA-001) no mass gap is verified here; the 'proof' below is constructive arithmetic with assigned constants. The residue exists because the sedenion Laplacian Δ_𝕊 has a
         strictly positive lowest eigenvalue = OMEGA_ZS (the spectral gap).
         The vacuum energy floor is GAP = 0.000707 > 0.
 
@@ -576,7 +576,7 @@ class UFTEngine:
                 'The β-field cannot reach zero because the EMA recurrence '
                 'β_{n+1} = β_n × e^{-β_n} has fixed point β* = OMEGA_ZS > 0.  '
                 'Therefore: every normalised field configuration has energy ≥ GAP.  '
-                'The mass gap = GAP = 0.000707 = 1/√(2000) is the sedenion '
+                'Oops: (ACA-001) GAP = 0.000707 is the rounding residue of d*, not a mass gap; the ground-state reading that follows is an assignment.  '
                 'ground-state eigenvalue.  QED (constructive, not existence proof).'
             ),
         }

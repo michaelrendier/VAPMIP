@@ -7,7 +7,7 @@ Phase 2: Study Engine — condensation memory and version control.
 
 - Condensation candidate scan in 24D (16D sedenion + 8D op_stack trajectory).
 - M-Theory per-zero error checks: 5 consistency checks, one per "string theory".
-  Below the mass gap scalar (GAP = 0.000707) each dimension is compactified.
+  Below the residue scalar (GAP = 0.000707; the rounding of d*, not a mass gap, ACA-001) each dimension is compactified.
   Above it the M-Theory dimension opens — condensation fires.
 - Per-zero σ = |J_pos| / (|J_pos| + |J_neg|) — the P4 audit() prerequisite.
 - Condensation unit is the zero-divisor **pair**: when one zero condenses, its
@@ -47,7 +47,7 @@ NS_SIGMA_O = 1   # approaching boundary |σ−0.5| > 0.02 — warning, isolated
 NS_SIGMA_S = 2   # off-line |σ−0.5| > 0.10 — condensed, upper 𝕆, permanent
 
 # ── Engine constants (duplicated to avoid circular import) ────────────────────
-GAP        = 0.000707   # Yang-Mills mass gap; compactification radius
+GAP        = 0.000707   # onset residue Δ of d* (rounding), an assigned constant; NOT a mass gap (ACA-001)
 OMEGA_ZS   = 0.5671432904097838    # Lambert W(1); BAO spectral gap; idle RPM
 
 # ── Condensation thresholds ───────────────────────────────────────────────────

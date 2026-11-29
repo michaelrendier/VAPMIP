@@ -52,7 +52,7 @@ from typing import Dict, List, Tuple
 
 D_STAR      = 0.24600                    # Fermat ZD proximity threshold
 FOCUS_RATIO = 1.0 / D_STAR              # ≈ 4.065 — in-focus fovea threshold
-GAP         = 7.073575e-4               # Yang-Mills mass gap; apex seal floor
+GAP         = 7.073575e-4   # onset residue Δ of d* (rounding), an assigned constant; NOT a mass gap (ACA-001)
 SIGMA_CRIT  = 0.5                       # critical line — the focal plane
 
 # Sedenion dimension semantic labels e₀..e₁₅

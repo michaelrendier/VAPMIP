@@ -645,7 +645,7 @@
 # Yang-Mills gauge theory (1954): non-abelian gauge fields.
 # The mass gap problem: Yang-Mills theory predicts a minimum energy
 # (mass gap) below which no particle can exist.
-# GAP = 0.000707 in monad.py IS the Yang-Mills mass gap.
+# GAP = 0.000707 in monad.py IS the onset residue Δ of d* (not a mass gap; ACA-001).
 # Below GAP: compactified dimensions (COMPACTIFIED state).
 # Above GAP: extended dimensions (M-THEORY_OPEN state).
 # The 5 M-Theory error checks in study.py ARE the 5 string theories
