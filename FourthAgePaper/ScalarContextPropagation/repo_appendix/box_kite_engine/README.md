@@ -2,7 +2,7 @@
 
 Copied from `ValaQuenta/`, 2026-09-21.
 
-- **`maths.py`**, **`tools.py`** — `ValaQuenta/modules/box_kite/`, this
+- **`maths.py`**, **`tools.py`** — `ValaQuenta/engines/sedenion_algebra/box_kite/`, this
   project's root authoritative engine code: `pencil(s)`, `box_kites()`,
   `assessors()`, `chart_of()` (§9.2, §13.5).
 - **`box_kite.md`** — the established box-kite object this paper builds

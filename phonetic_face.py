@@ -58,8 +58,8 @@ _HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, _HERE)
 sys.path.insert(0, os.path.dirname(_HERE))
 
-from ValaQuenta.modules.translator_discocat.maths import MeaningSpace  # noqa: E402
-from ValaQuenta.modules.translator_common.maths import cosine, norm    # noqa: E402
+from ValaQuenta.engines.language_and_semantics.translator_discocat.maths import MeaningSpace  # noqa: E402
+from ValaQuenta.engines.language_and_semantics.translator_common.maths import cosine, norm    # noqa: E402
 
 N_DIM = 16
 

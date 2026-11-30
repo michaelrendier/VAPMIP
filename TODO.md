@@ -1798,7 +1798,7 @@ It is the CMB of the engine.
 
 ## New Engine Available — Sigma Expansion (2026-07-11)
 
-`ValaQuenta/modules/sigma_expansion/` — closed-form (derived, not fitted)
+`ValaQuenta/engines/operators/sigma_expansion/` — closed-form (derived, not fitted)
 Taylor expansion of `P_red(σ)=|J_red|²/(|J_red|²+|J_blue|²)` around σ=½:
 `c1·d + c3·d³`, verified to ~1e-6 near σ=½ against direct computation.
 Raw `|J_red|²+|J_blue|²` is NOT constant across σ — minimum at ½, not a

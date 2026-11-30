@@ -13,7 +13,7 @@
 # stdlib struct/mmap only).
 #
 # The notebooks also import sibling modules from VAPMIP/ and
-# ValaQuenta/modules/box_kite/ by relative path (see each notebook's first
+# ValaQuenta/engines/sedenion_algebra/box_kite/ by relative path (see each notebook's first
 # code cell) — this requirements.txt covers PACKAGES only; those two repos
 # must be checked out as siblings of this one for the imports to resolve.
 

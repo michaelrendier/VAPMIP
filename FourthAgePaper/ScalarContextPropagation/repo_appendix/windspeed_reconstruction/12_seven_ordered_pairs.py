@@ -1,8 +1,8 @@
 # repo_appendix/windspeed_reconstruction/12_seven_ordered_pairs.py
 # Lays out the seven ordered pairs of pencil(r) against De Marrais's Assessors, and checks the tension law H = -cos(sum eps_k phi_k).
-# Self-contained: needs only ValaQuenta/modules/box_kite/maths.py (the module section 9.2 already uses). Run: python3 12_seven_ordered_pairs.py
+# Self-contained: needs only ValaQuenta/engines/sedenion_algebra/box_kite/maths.py (the module section 9.2 already uses). Run: python3 12_seven_ordered_pairs.py
 import sys, os, math, random
-sys.path.insert(0, os.path.expanduser("~/Projects/ThePlace/ValaQuenta/modules/box_kite"))
+sys.path.insert(0, os.path.expanduser("~/Projects/ThePlace/ValaQuenta/engines/sedenion_algebra/box_kite"))
 import maths as bk
 
 P = range(1, 8)                                   # the lower Fano plane: indices 1..7, no e_0, no e_8

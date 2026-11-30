@@ -6,7 +6,7 @@ stations into orbits of size 1+3+3 (pivot, axes, shadows). Run from VAPMIP/ with
 with ValaQuenta importable: sys.path gets the parent directory)."""
 import sys, os
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..', '..')))
-from ValaQuenta.modules.box_kite import maths as M
+from ValaQuenta.engines.sedenion_algebra.box_kite import maths as M
 def mul(a, b):
     r = 0
     for i in range(3):

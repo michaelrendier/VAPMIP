@@ -115,7 +115,7 @@ sep = np.abs(inward - outward)
 print("separation of outbound and return passes near the hub:", np.round(sep, 4))
 L.check("near the hub the outbound and return steps are exponentially close; far from it they separate (doubled thread, high density)", sep[len(t)//2] < sep[0] or sep[len(t)//2] < sep[-1])
 try:
-    import ValaQuenta.modules.oblique_gear.maths as OG
+    import ValaQuenta.engines.operators.oblique_gear.maths as OG
     print([n for n in dir(OG) if 'saddle' in n.lower() or 'lambda' in n.lower() or 'eig' in n.lower()][:6])
     L.skip("λ ≈ 6 from the Oblique Gear module", "the module exposes no single-call saddle eigenvalue under a name this notebook can rely on; see Phase 'Oblique Gear' notes")
 except Exception as ex:

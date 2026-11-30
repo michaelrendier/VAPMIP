@@ -4509,7 +4509,7 @@ length kernel. Same-length inputs give near-identical normalised state
 
 ### Four constructions, four negatives — all the same cause
 
-1. **DisCoCat** (`ValaQuenta/modules/translator_discocat/`) — pregroup algebra
+1. **DisCoCat** (`ValaQuenta/engines/language_and_semantics/translator_discocat/`) — pregroup algebra
    6/6 incl. three negative controls; word order +0.9913.
 2. **VSA/HDC** (`translator_vsa/`) — identities 4/4; unbind **exactly at
    chance** (0.333); word order +0.9999997, cannot see it at all.
@@ -4834,7 +4834,7 @@ in the `~/.clauderc_ValaQuenta` header.
 
 ### Files
 
-- `ValaQuenta/modules/archimedes_screw/{__init__,maths,tools}.py` — the engine
+- `ValaQuenta/engines/riemann_and_primes/archimedes_screw/{__init__,maths,tools}.py` — the engine
 - `ValaQuenta/notebooks/engines/14_archimedes_screw.ipynb` — 25 cells
 - `ValaQuenta/wiki/archimedes_screw.md` — engineering page
 - `Ainulindale/wiki/83_the_archimedes_screw.md` — narrative page
@@ -5113,10 +5113,10 @@ found by the box-kite build, fixed.
 
 ### Files
 
-- `ValaQuenta/modules/box_kite/` — 13 equations, 17 shell commands
+- `ValaQuenta/engines/sedenion_algebra/box_kite/` — 13 equations, 17 shell commands
 - `ValaQuenta/notebooks/engines/15_box_kite.ipynb` — 18 cells
 - `ValaQuenta/wiki/box_kite.md`, `Ainulindale/wiki/84_the_box_kite_debugger.md`
-- `ValaQuenta/modules/archimedes_screw/` v0.3 — 29 equations, 33 shell commands
+- `ValaQuenta/engines/riemann_and_primes/archimedes_screw/` v0.3 — 29 equations, 33 shell commands
 - `~/.clauderc_canonical_maths`, `~/.clauderc_ValaQuenta` (`CTX_BOX_KITE`)
 
 | Date | Change |

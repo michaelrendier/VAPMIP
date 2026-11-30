@@ -39,11 +39,11 @@ PY, C = {}, {}
 # ───────────────────────────── 17 · the Null Operator and the hub ─────────────────────────────
 PY["17"] = {"file": "17_null_operator_and_hub.ipynb", "cells": [
 ("md", """# 17 · The Null Operator and the hub (paper §3)
-Code: `ValaQuenta/modules/box_kite/maths.py` (`multiply`, `e0_is_outside`, `fixed_point_gluing`, `fixed_point_weight`, `box_kites`, `chart_spectrum`, `glued_graph`) and `VAPMIP/scaled_mind_eye_boxkite_kernel_monad.py` (`HUB_PSI`, `MindEyeBoxKiteKernel.throw_fiber`).
+Code: `ValaQuenta/engines/sedenion_algebra/box_kite/maths.py` (`multiply`, `e0_is_outside`, `fixed_point_gluing`, `fixed_point_weight`, `box_kites`, `chart_spectrum`, `glued_graph`) and `VAPMIP/scaled_mind_eye_boxkite_kernel_monad.py` (`HUB_PSI`, `MindEyeBoxKiteKernel.throw_fiber`).
 Every cell runs the real code; each claim is a ledger row (PASS / FAIL, failures kept)."""),
 ("code", PRE % "17 · the Null Operator and the hub" + """import random
 with quiet():
-    from ValaQuenta.modules.box_kite import maths as bk
+    from ValaQuenta.engines.sedenion_algebra.box_kite import maths as bk
     import scaled_mind_eye_boxkite_kernel_monad as K
 rnd = random.Random(2026); rv = lambda: [rnd.uniform(-1, 1) for _ in range(16)]
 E0 = [1.0] + [0.0] * 15; nrm = lambda v: math.sqrt(sum(c * c for c in v))
@@ -223,7 +223,7 @@ L.check("replies do not depend on the hash seed (a measured disagreement is kept
 # ───────────────────────────── 22 · fault ledger and NULL behaviour ─────────────────────────────
 PY["22"] = {"file": "22_fault_ledger_and_null.ipynb", "cells": [
 ("md", """# 22 · Fault handling and NULL behaviour (paper §14)
-Code: `VAPMIP/rotary_rerun_monad.py` (`Fault`, `Status`, `Relation`, `Ledger`, `Harness`, `MindsEye`), `ValaQuenta/modules/box_kite/maths.py` (`fixed_point_weight`), `VAPMIP/PtolC/ptol.c` (`measure_sigma`).
+Code: `VAPMIP/rotary_rerun_monad.py` (`Fault`, `Status`, `Relation`, `Ledger`, `Harness`, `MindsEye`), `ValaQuenta/engines/sedenion_algebra/box_kite/maths.py` (`fixed_point_weight`), `VAPMIP/PtolC/ptol.c` (`measure_sigma`).
 Part 1: every fault is a record. Part 2: what each program returns for an all-zero input (a census; each entry is a data point)."""),
 ("code", PRE % "22 · fault handling and NULL behaviour" + """with quiet():
     import rotary_rerun_monad as rr
@@ -239,7 +239,7 @@ L.check("the deliberately unbalanced currents produce at least one fault for the
 print("maths_works:", led.maths_works)"""),
 ("md", "## NULL census: an all-zero input"),
 ("code", """with quiet():
-    from ValaQuenta.modules.box_kite import maths as bk
+    from ValaQuenta.engines.sedenion_algebra.box_kite import maths as bk
 rows = []
 def row(name, ret, keeps): rows.append((name, ret, keeps)); print(f"  {'KEEPS NULL ' if keeps else 'SUPPLIES   '} {name:62s} -> {ret}")
 snap = rr.MindsEye().snapshot([0.0] * 16)["sigma_self"]

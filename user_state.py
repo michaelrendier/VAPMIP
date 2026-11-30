@@ -38,7 +38,7 @@ from typing import Dict, Iterable, List, Optional, Sequence, Tuple
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
 
-# ── the statistics engine: ValaQuenta/modules/bell_curve/maths.py (stdlib only; loaded by path, no package side effects) ──
+# ── the statistics engine: ValaQuenta/engines/statistics_and_signal/bell_curve/maths.py (stdlib only; loaded by path, no package side effects) ──
 def _load_bell_curve():
     for root in (os.path.join(_HERE, '..', 'ValaQuenta'), os.environ.get('VALAQUENTA_PATH', '')):
         p = os.path.join(root, 'modules', 'bell_curve', 'maths.py') if root else ''
@@ -49,7 +49,7 @@ def _load_bell_curve():
             sys.modules['bell_curve_maths'] = m          # dataclasses need the module registered
             spec.loader.exec_module(m)
             return m
-    raise ImportError('ValaQuenta/modules/bell_curve/maths.py not found; set VALAQUENTA_PATH')
+    raise ImportError('ValaQuenta/engines/statistics_and_signal/bell_curve/maths.py not found; set VALAQUENTA_PATH')
 BC = _load_bell_curve()
 
 # ═════════════════════════ THE 15 LAYERS ═════════════════════════════════════════

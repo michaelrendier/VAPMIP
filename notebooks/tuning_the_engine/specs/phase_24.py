@@ -5,8 +5,8 @@ PAGE = "24_the_archimedes_screw_the_machine_not_the_medium.md"
 BYLINE = "page by Claude Opus 5"
 
 CELLS = [
-("md", """The engine is `ValaQuenta/modules/archimedes_screw/maths.py`. This notebook checks its functions against **independent** references (mpmath, sympy) and against the page's statements. Where the page quotes a result, the number is recomputed here rather than read back from the module's own docstring."""),
-("code", """from ValaQuenta.modules.archimedes_screw import maths as M
+("md", """The engine is `ValaQuenta/engines/riemann_and_primes/archimedes_screw/maths.py`. This notebook checks its functions against **independent** references (mpmath, sympy) and against the page's statements. Where the page quotes a result, the number is recomputed here rather than read back from the module's own docstring."""),
+("code", """from ValaQuenta.engines.riemann_and_primes.archimedes_screw import maths as M
 import mpmath as mp, sympy as sp
 mp.mp.dps = 30
 L.check("lambert_w(1) = Ω_ZS = 0.5671432904…", abs(M.lambert_w(1.0) - OMEGA_ZS) < 1e-13, f"{M.lambert_w(1.0):.15f}")

@@ -58,7 +58,7 @@ def _table():
     """
     global _TAB
     if _TAB is None:
-        from ValaQuenta.modules.box_kite.maths import cd_multiplication_table
+        from ValaQuenta.engines.sedenion_algebra.box_kite.maths import cd_multiplication_table
         _TAB, _ = cd_multiplication_table(4)
     return _TAB
 

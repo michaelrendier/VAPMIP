@@ -1,8 +1,8 @@
-"""english_field_rings.py (2026-11-22): candidate two-ring sets taken from the English field (monad3_c.bin) and tried in the Scale engine (ValaQuenta/modules/scale). Run from VAPMIP/ with ValaQuenta/.venv/bin/python; output: english_field_rings.txt."""
+"""english_field_rings.py (2026-11-22): candidate two-ring sets taken from the English field (monad3_c.bin) and tried in the Scale engine (ValaQuenta/engines/foundations/scale). Run from VAPMIP/ with ValaQuenta/.venv/bin/python; output: english_field_rings.txt."""
 import sys, struct, numpy as np, math
 sys.path.insert(0, '.'); sys.path.insert(0, '..')
 import live_vocabulary as LV
-from ValaQuenta.modules.scale import custom_ring_chart, two_ring_point, cross_ratio, mobius_fold, verify_cross_ratio_is_scale_blind
+from ValaQuenta.engines.foundations.scale import custom_ring_chart, two_ring_point, cross_ratio, mobius_fold, verify_cross_ratio_is_scale_blind
 st = LV.read_c_store('PtolC/monad3_c.bin'); d = st['data']; o = st['offs']; n = st['n_eng']
 beta = np.frombuffer(d, '<f8', n, o['beta']); E = np.frombuffer(d, '<f8', n, o['E'])
 age = np.frombuffer(d, '<i4', n, o['age']); fire = np.frombuffer(d, '<i4', n, o['fire']); strat = np.frombuffer(d, '<i4', n, o['strat'])

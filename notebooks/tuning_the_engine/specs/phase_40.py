@@ -5,9 +5,9 @@ PAGE = "40_strut_tension_law_walsh_rows_and_entry_modes.md"
 BYLINE = "page by Claude Sonnet 5.5"
 
 CELLS = [
-("md", """The page is about the `ScalarContextPropagation` paper's own **tension proxy**: `H = Re(Π)`, `Π` the left-associated product of seven stations `cosφ_k·e_a + sinφ_k·e_b` (pencil factorisations of strut `s`, not Assessor vertices). Rebuilt here from `ValaQuenta.modules.box_kite.maths.pencil` and `.multiply`. Scripts: `ContextPlease/claude/scratchpad/2026-10-12_windspeed_deformation_proxy/`."""),
+("md", """The page is about the `ScalarContextPropagation` paper's own **tension proxy**: `H = Re(Π)`, `Π` the left-associated product of seven stations `cosφ_k·e_a + sinφ_k·e_b` (pencil factorisations of strut `s`, not Assessor vertices). Rebuilt here from `ValaQuenta.engines.sedenion_algebra.box_kite.maths.pencil` and `.multiply`. Scripts: `ContextPlease/claude/scratchpad/2026-10-12_windspeed_deformation_proxy/`."""),
 ("code", """import itertools, random
-import ValaQuenta.modules.box_kite.maths as bk
+import ValaQuenta.engines.sedenion_algebra.box_kite.maths as bk
 HP = math.pi/2
 def gen(a, b, phi):
     v = [0.0]*16; v[a] = math.cos(phi); v[b] = math.sin(phi); return v

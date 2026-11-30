@@ -1,10 +1,10 @@
 # repo_appendix/windspeed_reconstruction/13_bracketing_and_firing_order.py
 # Answers the question script 11 meant to ask: does the pencil-product tension law depend on HOW the seven stations are
 # bracketed (132 ways) and in WHAT ORDER they fire (7! = 5040)?  Measured by the rank of the phase-dependence of H.
-# Self-contained: needs ValaQuenta/modules/box_kite/maths.py only.  Run: python3 13_bracketing_and_firing_order.py   (about a minute)
+# Self-contained: needs ValaQuenta/engines/sedenion_algebra/box_kite/maths.py only.  Run: python3 13_bracketing_and_firing_order.py   (about a minute)
 import sys, os, math, random
 import numpy as np
-sys.path.insert(0, os.path.expanduser("~/Projects/ThePlace/ValaQuenta/modules/box_kite"))
+sys.path.insert(0, os.path.expanduser("~/Projects/ThePlace/ValaQuenta/engines/sedenion_algebra/box_kite"))
 import maths as bk
 
 E = np.eye(16)

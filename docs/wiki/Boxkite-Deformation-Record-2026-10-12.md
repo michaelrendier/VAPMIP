@@ -31,7 +31,7 @@ was re-run at three magnitudes because its first aperture (unit magnitude) was d
 
 **Algebra implementation.** A stand-alone Cayley–Dickson product with a parameter μ at each doubling level,
 `(a,b)(c,d) = (ac + μ d*b, da + bc*)`, μ = −1 at every level = the standard sedenions. It reproduces
-`ValaQuenta.modules.box_kite.maths.multiply` on all 256 basis pairs and 50 random vector pairs (0 mismatches).
+`ValaQuenta.engines.sedenion_algebra.box_kite.maths.multiply` on all 256 basis pairs and 50 random vector pairs (0 mismatches).
 
 ## 1. Artefact index
 

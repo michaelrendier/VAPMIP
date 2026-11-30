@@ -25,7 +25,7 @@ Cayley-Dickson doubling recursion:
 > published box-kite counts, the hybrid yields **240** ordered annihilating pairs with
 > a broken histogram `{4:48, 2:24, 0:12}` — twelve of the eighty-four Assessor
 > diagonals annihilate *nothing*. The form above yields **336 = 84 × 4**, uniform,
-> matching `ZD_PAIRS` and `|PSL(2,7)| = 168`. `ValaQuenta/modules/box_kite/` was
+> matching `ZD_PAIRS` and `|PSL(2,7)| = 168`. `ValaQuenta/engines/sedenion_algebra/box_kite/` was
 > always using a correct convention; only this page was wrong.
 > Verified: `.claude/scratchpad/2026-08-13_apex_path/rb_boundary.py`.
 

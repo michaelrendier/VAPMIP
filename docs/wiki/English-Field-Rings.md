@@ -1,6 +1,6 @@
 # The English field in the Scale engine's custom rings (2026-11-22)
 
-Test of the author's statement that the English field holds a two-ring set (continuous and discrete) and that the English field sits somewhere in the Scale's custom rings. Script and output: `FourthAgePaper/ScalarContextPropagation/bench/english_field_rings.{py,txt}`; the engine: `ValaQuenta/modules/scale` (`custom_ring_chart`). Data: the shipped `PtolC/monad3_c.bin` (164,283 English words).
+Test of the author's statement that the English field holds a two-ring set (continuous and discrete) and that the English field sits somewhere in the Scale's custom rings. Script and output: `FourthAgePaper/ScalarContextPropagation/bench/english_field_rings.{py,txt}`; the engine: `ValaQuenta/engines/foundations/scale` (`custom_ring_chart`). Data: the shipped `PtolC/monad3_c.bin` (164,283 English words).
 
 **Findings (measured, not tuned):**
 * **The stored A-matrix has no direction.** Out-degree equals in-degree for every one of the 164,283 words (corr of the logs 1.000, difference 0.000). The production/comprehension pair (J_pos, J_neg; Broca, Wernicke) is therefore **degenerate in the stored field**: it is one ring, like J_red + J_blue = 1 in the first ring tests. The field records that words met, never in which order, which is also why the learning curve of the A-matrix is flat.

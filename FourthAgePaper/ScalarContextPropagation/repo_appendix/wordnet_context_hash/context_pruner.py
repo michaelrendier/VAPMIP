@@ -30,7 +30,7 @@ import numpy as np
 import sys
 import os
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from ValaQuenta.modules.box_kite.maths import multiply as _sed_mul  # real S product
+from ValaQuenta.engines.sedenion_algebra.box_kite.maths import multiply as _sed_mul  # real S product
 
 DIM = 16
 

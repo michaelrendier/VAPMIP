@@ -66,9 +66,9 @@ sys.path.insert(0, _HERE)                          # ptol_state
 sys.path.insert(0, os.path.dirname(_HERE))         # ValaQuenta package
 
 from ptol_state import read_state, PtolState                      # noqa: E402
-from ValaQuenta.modules.translator_discocat.maths import (         # noqa: E402
+from ValaQuenta.engines.language_and_semantics.translator_discocat.maths import (         # noqa: E402
     MeaningSpace, DisCoCatTranslator, is_grammatical, N, S, TRANSITIVE_VERB)
-from ValaQuenta.modules.translator_common.maths import cosine, norm  # noqa: E402
+from ValaQuenta.engines.language_and_semantics.translator_common.maths import cosine, norm  # noqa: E402
 
 DEFAULT_STATE = os.path.expanduser('~/.ptolemy/monad_wordnet.bin')
 N_DIM = 16

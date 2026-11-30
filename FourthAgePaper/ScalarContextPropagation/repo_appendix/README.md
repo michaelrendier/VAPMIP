@@ -36,7 +36,7 @@ once or in passing, is copied below.
   (the unshipped `split_tiers()` fix for the U+200B bug, §3.3),
   `context_pruner.py`/`context_hash_v2.py` (related addressing
   utilities referenced in passing), and the live `monad_bin` spec.
-- **`box_kite_engine/`** — §9, §11, §13.5. `ValaQuenta/modules/box_kite/`
+- **`box_kite_engine/`** — §9, §11, §13.5. `ValaQuenta/engines/sedenion_algebra/box_kite/`
   in full (`maths.py`, `tools.py` — `pencil()`, `box_kites()`,
   `assessors()`, `chart_of()`), plus the three wiki pages this paper's
   §9 checks its own work against: `box_kite.md` (the established

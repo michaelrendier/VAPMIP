@@ -6,7 +6,7 @@ Boxkite-Catalog.txt is this project's own measured/derived extensions
 throughout). This catalog is the other half: the actual object de Marrais
 (2000) defined and proved, as this project's own code computes it —
 ESTABLISHED tier only, no project extensions, every number below reproduced
-live from `ValaQuenta/modules/box_kite/maths.py` before being written down
+live from `ValaQuenta/engines/sedenion_algebra/box_kite/maths.py` before being written down
 here, not copied from memory or from the paper.
 
 Source: de Marrais, R. P. C. (2000). "The 42 Assessors and the Box-Kites

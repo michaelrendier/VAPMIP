@@ -8,7 +8,7 @@ CELLS = [
 ("md", """`19D_boxkite_context_monad.py` holds `GaugeEye(MindsEye)` and `GaugeHands(PapersHands)`; the page says the Eye gains exactly one operation (`continuous_snapshot`), the Hands gain `emit_steered` (gradient descent on `ρ(s) = |Im Γ(s) − Re Γ(s)|`, zero locus = the pair of circles centred ±i radius √2) and `relate_steered`; failure raises `GaugeSteeringFailed` rather than returning a wrong answer."""),
 ("code", """import importlib, random
 G = importlib.import_module("19D_boxkite_context_monad")
-import rotary_rerun_monad as RR, ValaQuenta.modules.box_kite.maths as bk, ValaQuenta.modules.prime_gauge_field.maths as pgf
+import rotary_rerun_monad as RR, ValaQuenta.engines.sedenion_algebra.box_kite.maths as bk, ValaQuenta.engines.operators.prime_gauge_field.maths as pgf
 L.check("GaugeEye extends plain MindsEye directly (no WordNet / Monad3CStore dependency)", G.GaugeEye.__bases__ == (RR.MindsEye,))
 L.check("GaugeHands extends plain PapersHands", G.GaugeHands.__bases__ == (RR.PapersHands,))
 added_eye = set(vars(G.GaugeEye)) - {"__module__", "__doc__", "__qualname__"}; added_hands = set(vars(G.GaugeHands)) - {"__module__", "__doc__", "__qualname__"}

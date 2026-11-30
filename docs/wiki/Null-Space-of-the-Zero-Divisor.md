@@ -29,7 +29,7 @@ box-kite counts:
 | `(ac − d*b, a*d + cb)` ← the old text | 240 | `{4:48, 2:24, 0:12}` ✗ |
 
 Under the hybrid, **twelve of the eighty-four Assessor diagonals annihilate nothing**.
-`ValaQuenta/modules/box_kite/` was always correct; only the wiki page was wrong.
+`ValaQuenta/engines/sedenion_algebra/box_kite/` was always correct; only the wiki page was wrong.
 
 Sanity checks on the algebra: `e₁·e₁ = −1`; the octonion associator `[e₁,e₂,e₄]` has
 norm 2 (non-associative, as required); 42 Assessor planes, 84 diagonals.

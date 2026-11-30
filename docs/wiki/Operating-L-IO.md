@@ -594,5 +594,5 @@ and the seizure.
   component that only means anything once there is a before. The generation is the
   bearing.
 
-*Engine: `ValaQuenta/modules/angular_rank/`. Notebook: `notebooks/engines/16_angular_rank.ipynb`,
+*Engine: `ValaQuenta/engines/sedenion_algebra/angular_rank/`. Notebook: `notebooks/engines/16_angular_rank.ipynb`,
 15/15 clean after the rename.*

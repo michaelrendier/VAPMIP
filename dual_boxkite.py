@@ -6,7 +6,7 @@ Cody, 2026-11-21: "any boxkite constructions or explorations get automatically d
   MINE      the scalar boxkite of this project: the pencil(s) of 7 ordered pairs (3 axes + pivot + 3 shadows) and the 19-relation
             context hash (wordnet_boxkite.py)
   CONTROL   de Marrais's box-kite (arXiv:math/0011260): per strut s, 6 Assessors (ordered pairs (a,b), a != b, a^b = s), 12 edges
-            (vanishing products), ValaQuenta/modules/box_kite/maths.py
+            (vanishing products), ValaQuenta/engines/sedenion_algebra/box_kite/maths.py
 
 `explore(name, mine, control)` runs both callables, records one row (name, mine, control, agree) in `LOG`, and returns it. Nothing here
 decides which is right: the control is the established object, mine is the construction under test; a difference is a result.
@@ -17,7 +17,7 @@ import itertools, os, sys
 from typing import Any, Callable, Dict, List
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from ValaQuenta.modules.box_kite import maths as BK
+from ValaQuenta.engines.sedenion_algebra.box_kite import maths as BK
 
 LOG: List[Dict[str, Any]] = []
 

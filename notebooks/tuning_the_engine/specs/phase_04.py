@@ -19,13 +19,13 @@ L.check("ambiguous prompts collapse to 'is' / 'the' (page)", set(got) <= {"is", 
 L.check("ambiguous prompts collapse to a single minimum-energy word (code of least action)", len(set(got)) == 1, f"{len(set(got))} distinct")"""),
 
 ("md", """## 2 · "The Zero Lattice is the 42 zero-divisor pairs on S¹⁵"
-Recompute from the algebra (`engines/_sedenion.cd_mul`) and from the repo's own `ValaQuenta.zero_lattice.find_zd_pairs()`."""),
+Recompute from the algebra (`engines/_sedenion.cd_mul`) and from the repo's own `ValaQuenta.working.engines_pending.zero_lattice.find_zd_pairs()`."""),
 ("code", """vecs, pairs = zd_vectors()
 zds = {k for p in pairs for k in p}
-import ValaQuenta.zero_lattice as ZL
+import ValaQuenta.working.engines_pending.zero_lattice as ZL
 zp = ZL.find_zd_pairs(); cls = ZL.classify_zd_pairs(zp)
 print(f"recomputed: {len(zds)} zero-divisors e_a±e_b, {len(pairs)} ordered / {len(pairs)//2} unordered annihilating pairs")
-print(f"ValaQuenta.zero_lattice.find_zd_pairs(): {len(zp)} pairs; classes { {k: len(v) for k, v in cls.items()} }")
+print(f"ValaQuenta.working.engines_pending.zero_lattice.find_zd_pairs(): {len(zp)} pairs; classes { {k: len(v) for k, v in cls.items()} }")
 L.check("84 zero-divisors on S¹⁵ in e_a ± e_b form", len(zds) == 84)
 L.check("'42 pairs' — the number of pairs the repo's lattice module returns", len(zp) == 42, f"find_zd_pairs() returns {len(zp)}; the algebra gives {len(pairs)//2} unordered pairs. 42 = 84/2 is the Cawagas count of zero-divisor PAIR-CLASSES")"""),
 
@@ -43,7 +43,7 @@ L.check("(4) Housing._idx energy has a ZD-proximity component", "zl_" in inspect
 import subprocess
 hits = subprocess.run(["grep","-rl","zl_escape_velocity",PLACE,"--include=*.py","--include=*.c","--include=*.h"],capture_output=True,text=True).stdout.split()
 L.check("(6) a module defining zl_escape_velocity / zl_proximity exists", bool(hits), f"files: {hits or 'none in the repos'}")"""),
-("md", """Items (1)–(4) and (6) were *proposals* on the page; none is in `rotary_monad.py` today. The Zero-Lattice reading did land elsewhere — in `ValaQuenta/zero_lattice.py` (box-kite tree, ZD path coordinates) — but not under the names the page requested. Recorded as FAIL against the page, not as a defect in the later work."""),
+("md", """Items (1)–(4) and (6) were *proposals* on the page; none is in `rotary_monad.py` today. The Zero-Lattice reading did land elsewhere — in `ValaQuenta/working/engines_pending/zero_lattice.py` (box-kite tree, ZD path coordinates) — but not under the names the page requested. Recorded as FAIL against the page, not as a defect in the later work."""),
 
 ("md", """## 4 · Unicode language plotting — every script on the same lattice
 `_horner` accumulates `v = v·95 + (ord(c)−32)`, so any codepoint works; `_word_zero_idx` → zero index → `γ`; `dim = idx % 16`."""),
