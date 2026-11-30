@@ -17,7 +17,7 @@ Searched 2026-11-29 (web search incl. GitHub, Hugging Face, Zenodo, project site
 ## Prime Directive II: Meaning (narrative and philosophy; need not be correct)
 | source | what | licence (as found) | where |
 |---|---|---|---|
-| **Stanford Encyclopedia of Philosophy** (Cody asked for it) | 1,873 entries, current versions | **authors keep copyright, all rights reserved: free to read; local use only, never redistributed or seeded**; robots.txt: crawl-delay 5, archived versions disallowed | plato.stanford.edu/contents.html |
+| **Stanford Encyclopedia of Philosophy** | 1,873 entries (+ supplements) | authors keep copyright; the Terms of Use let an individual download and copy each entry; robots.txt: crawl-delay 5, archives and /css /js /font disallowed. **NOT in the .ptorrent (Cody, 2026-11-29): personal reading copy only, in `~/Documents/Plato.Stanford.Edu/`; never seeded or shared** | plato.stanford.edu |
 | Project Gutenberg: PG-19 (DeepMind) | books published before 1919 | public domain in the US; check per work | github.com/deepmind/pg19 |
 | Standardized Project Gutenberg Corpus | 59,503 books pre-processed, with metadata | check the Copyright Status field | github.com/pgcorpus/gutenberg ; zenodo.org/record/2422561 |
 | Gutenberg Dammit | every plain-text Gutenberg file to 2016, with metadata | as above | github.com/aparrish/gutenberg-dammit |

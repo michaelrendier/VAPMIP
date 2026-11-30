@@ -8,7 +8,7 @@ Written 2026-11-29 from what Cody said (Yoga Claude took it down; nothing here i
 |---|---|---|
 | Register | **dissertation** (argument, definition, proof, citation) | **narrative** (story, philosophy, testimony, voice) |
 | Standard | **the mathematics has to be correct** | **the philosophy does not have to be correct** |
-| Corpus feeds | the scientific lineage; theorems, proofs, papers, dissertations | philosophy and literature as lived narrative; the Stanford Encyclopedia of Philosophy, the canon of texts |
+| Corpus feeds | the scientific lineage; theorems, proofs, papers, dissertations | philosophy and literature as lived narrative; the canon of texts (the Stanford Encyclopedia of Philosophy is kept out of the .ptorrent: it is Cody's personal reading copy) |
 | Relation | **orthogonal** to II: neither is built from, nor corrected by, the other | **orthogonal** to I |
 
 The two are separate fields on purpose. A statement in I is true or false. A statement in II is a way of seeing, and may be wrong, and is still kept. They must not be averaged, fitted to each other or cross-trained so that one corrects the other.
@@ -24,4 +24,4 @@ Not a third register but the limit: the history of warfare and conquest, and abo
 ## For the build
 - Fetch slowly (5 s between requests per host, robots honoured), as text; thousands of documents where the sources allow.
 - Keep I and II in separate corpora and separate checkpoints (`monad_foundations`, `monad_meaning`); do not merge them.
-- Stanford Encyclopedia of Philosophy text is all rights reserved by its authors: local use only, never seeded to peers.
+- Stanford Encyclopedia of Philosophy: Cody's decision 2026-11-29, it stays OUT of the .ptorrent. It is a personal reading copy in `~/Documents/Plato.Stanford.Edu/` (authors keep the copyright; personal use only; never seeded, never shared).
