@@ -25,3 +25,15 @@ Nothing is fitted; no tolerance is changed after a result. A prediction that lan
 ## Results
 
 *(not yet run)*
+
+## Addendum A: "if the forward pass is X/1, is the reverse path 1/X?" (Cody, asked during the run; predictions written before this part was run)
+
+Read as: the forward pass multiplies by X (the map x ↦ X·x); is the reverse path multiplication by 1/X? Predictions, each with what it returns if false:
+
+| id | what | prediction | if false |
+|---|---|---|---|
+| **P7** | in the engine's own `Quaternion` and `Octonion`: X⁻¹ = X̄/\|X\|²; X⁻¹(X x) = x for 1,000 random X, x; and for two layers, applying the inverses in the reverse order recovers x | holds to 1e-12 in both (the algebras are alternative division algebras; for single multiplications non-associativity does not enter) | the reverse path is not 1/X in that algebra |
+| **P8** | left-multiplication matrix L_X: L_Xᵀ L_X = \|X\|² I and L_Xᵀ = L_X̄ | holds, so the reverse path = Lᵀ/\|X\|² and equals the transpose (what backpropagation uses) exactly when \|X\| = 1 | the transpose is not the inverse even for a unit element |
+| **P9** | at a sedenion zero divisor X (a diagonal of a de Marrais Assessor): L_X is singular and there is y ≠ 0 with X y = 0 | smallest singular value 0 (to 1e-12); X x = X (x + y): **1/X does not exist**, the reverse path is not unique | a zero divisor has an inverse |
+| **P10** | the engine's tower layers (dense real W, then bias and ReLU): reverse = Wᵀ, not W⁻¹ | Wᵀ(W x) ≠ x for a generic W (relative error of order 1); W⁻¹(W x) = x; with ReLU a fraction of entries is zeroed and no inverse exists | the engine's reverse path is the inverse |
+| **P11** | `LKinetic.yang_mills_update` (read from the file): `grad_input` is accumulated from `self.W` after `self.W[i][j]` has been updated within the same loop | grad_input differs from the pre-update Wᵀ·grad by an amount of order lr | the update does not enter the returned gradient |
