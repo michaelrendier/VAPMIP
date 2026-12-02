@@ -4,6 +4,13 @@ All releases are preserved. Major versions: v2.0.0 = English out of the box; v3.
 
 ---
 
+## 2026-12-02: Driving the Boxkite (a registered plan) and the two-boxkites comparison
+
+- `docs/wiki/Driving-the-Boxkite.md`: Cody's note ("with two independent but parallel anchor points ... a person can literally drive a boxkite in the wind"), two readings of the anchors (e0/e8 = Fix(G2); the scalar kite's H and w), experiments D1-D5 with predictions written before any run, how it connects to C12 and the unit-circle arenas. **Nothing in it has been run.**
+- `docs/wiki/Driving-the-Boxkite_Two-Boxkites.pdf` (+ `Driving-the-Boxkite_tools/make_two_boxkites_pdf.py`): the de Marrais boxkite beside the project's scalar kite (pencil) and scaled kite (Mind's Eye); counts and both graphs computed from `ValaQuenta/modules/box_kite`.
+
+---
+
 ## 2026-11-22 (later): the user's emotional state battery
 
 - `user_state.py`: meters (VADER, go_emotions, 7-emotion model, arousal, profanity, NPS dialogue act, Empath domain cues, stance rules, irony/incongruity) each add evidence to a 15-layer object (7 dark poles, the cursor, 7 light poles; level 0-9; e0 = tanh(3 x net); a unique 14-digit code); `UserEmotionalState` warms across a conversation (cold prompt assigns, later prompts add, drift = slope of the net).
