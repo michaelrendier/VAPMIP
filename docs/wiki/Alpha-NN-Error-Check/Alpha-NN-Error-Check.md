@@ -69,3 +69,7 @@ Read as: the forward pass multiplies by X (the map x ↦ X·x); is the reverse p
 | Q4 | zero divisor: det L_X = 0, rank 12 of 16; the pseudo-inverse recovers x except for its null-space component, \|x − L⁺Lx\| = \|P_null x\| = 1.0699 |
 | Q5 | det(exp M) = exp(tr M) (1.1175 both): no singular matrix is a matrix exponential; the projection diag(1,0) is reached only as t → ∞ (det e^(−t) = 6.7e-3, 2.1e-9, 1.9e-22 at t = 5, 20, 50) |
 | Q6 | Z/6: only 1 and 5 have inverses; 2·3 = 0; 3 ↔ (1, 0), 2 ↔ (0, 2) under Z/6 ≅ Z/2 × Z/3 |
+
+## Addendum C: what does 0_RB map a zero divisor into, and what is the higher-dimensional zero-divisor object? (Cody; predictions R1–R5 in the header of `zero_divisor_object.py`, committed before the run; output `output_zero_divisor_object.txt`; :CALCULATED)
+
+0_RB is read from the records as Fix(G₂) = span(e₀, e₈) (`Boxkite-Relational-Atlas.md` §6). Results: **R1** all 84 diagonals have |x₀| + |x₈| = 0 exactly; **R3** the kernel of L_x has dimension exactly 4 for all 84 diagonals, with e₀, e₈ components ≤ 2.9e-15; **R2** the module lists 336 ordered annihilating pairs; **R4** the 4-dimensional kernel of one diagonal is a space of annihilators (200 random kernel vectors: max |xy| = 2.3e-14), i.e. a 3-sphere of unit annihilators; **R5** the 84 diagonals together with their annihilators span rank 14 of 16, with zero e₀, e₈ columns. All as predicted. Cited, not measured here: G₂ has dimension 14 (Moreno 1997; the tangent dimension 14 + 2 is measured in wiki 41); V(7,2) = SO(7)/SO(5) has dimension 11 = 14 − 3.

@@ -1,0 +1,7 @@
+diagonals: 84
+R1  max |x_0| + |x_8| over the 84 diagonals = 0.0e+00
+R3  kernel dimension of L_x over the 84 diagonals: min 4, max 4;   R2/R3  max |component on e0 or e8| over all kernel basis vectors: 2.9e-15
+R2  ordered annihilating pairs from the module: 336
+R4  kernel of one diagonal is 4-dimensional; 200 random vectors of it: max |x y| = 2.3e-14  (a 3-sphere of unit annihilators)
+R5  rank of the span of the 84 diagonals and their annihilators: 14 of 16;  the e0/e8 columns are zero: True
+    dimension count (cited, not measured): G2 = 14; SU(2) = S^3 = 3; V(7,2) = SO(7)/SO(5) = 21 - 10 = 11 = 14 - 3
