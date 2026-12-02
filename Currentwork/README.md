@@ -1,12 +1,14 @@
 # Currentwork — what is being worked on now
 
-Moved here 2026-11-21 (restructure). Everything in these three directories is live; history is in Git.
+Moved here 2026-11-21 (restructure). Everything in these five directories is live; history is in Git.
 
 | directory | what | read first |
 |---|---|---|
 | `Broca/` | scalar and scaled boxkite (branch `boxkite`): the structure side | `Broca/README.md` |
 | `Wernicke/` | the semantic orbweaver (branch `orbweaver`): the meaning side | `Wernicke/README.md` |
 | `SemPriCon/` | the prime-concept baseline (Chinese first), battery v3 | `SemPriCon/README.md`; wiki `../docs/wiki/Tuning-the-Semantic-Prime-Concept-Engine/` |
+| `UserState/` | the user-state work (usage store, conversation usage, scalar context reading) | `UserState/README.md` |
+| `NewSynsets/` | creating and updating synsets as the monad learns (`WordNet.bin`, edge reader, typo/variant tests, reading-level scale) | `NewSynsets/README.md`, `NewSynsets/NOTEPAD.md` |
 
 ## Old path → new path
 `VAPMIP/Broca/` → `VAPMIP/Currentwork/Broca/` · `VAPMIP/Wernicke/` → `VAPMIP/Currentwork/Wernicke/` · `VAPMIP/SemPriCon/` → `VAPMIP/Currentwork/SemPriCon/`.

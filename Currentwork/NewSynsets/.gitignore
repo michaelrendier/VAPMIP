@@ -1,0 +1,9 @@
+# Field state: never committed (the scripts that build it are)
+*.bin
+*.bin.tmp
+*.journal.jsonl
+# Samples of copyrighted text drawn from ~/Documents; they stay on this machine
+samples/
+out/
+__pycache__/
+*.pyc
