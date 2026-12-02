@@ -1,0 +1,7 @@
+Q1  X = diagonals(1,2)[0] normalised (a de Marrais zero divisor), |X| = 1.000: |X (1/X) - 1| = 0.00e+00; |(1/X) X - 1| = 0.00e+00
+Q2  200 random x: max |X^-1 (X x) - x|/|x| = 0.974;   max |(X^-1 X) x - x| = 0.0e+00
+    null vector y (X y = 0, |y| = 1): |X^-1 (X y)| = 1.45e-16   but |(X^-1 X) y - y| = 0.00e+00
+Q3  generic unit sedenion G: max |G^-1 (G x) - x|/|x| = 0.513;  singular values of L_G: min 0.675, max 1.243, det L_G = 4.955e-01; |L_G^-1 - L_(G^-1)|_max = 0.349
+Q4  zero divisor: det L_X = 0.00e+00;  rank 12 of 16;  |x - L^+ L x| = 1.0699;  |P_null x| = 1.0699  (the part of x the forward map destroyed)
+Q5  random 16x16 M: det(exp M) = 1.1175e+00;  exp(tr M) = 1.1175e+00.  Projection P = diag(1,0): exp(-t diag(0,1)) = diag(1, e^-t): det = e^-t for t = 5, 20, 50: 6.74e-03, 2.06e-09, 1.93e-22 -> 0 only as t -> infinity
+Q6  Z/6: inverses {0: [], 1: [1], 2: [], 3: [], 4: [], 5: [5]};  2*3 mod 6 = 0;  3 -> (3 mod 2, 3 mod 3) = (1, 0);  2 -> (2 mod 2, 2 mod 3) = (0, 2)

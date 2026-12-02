@@ -58,3 +58,14 @@ Read as: the forward pass multiplies by X (the map x ↦ X·x); is the reverse p
 | **P9** | at a sedenion zero divisor X (a diagonal of a de Marrais Assessor): L_X is singular and there is y ≠ 0 with X y = 0 | smallest singular value 0 (to 1e-12); X x = X (x + y): **1/X does not exist**, the reverse path is not unique | a zero divisor has an inverse |
 | **P10** | the engine's tower layers (dense real W, then bias and ReLU): reverse = Wᵀ, not W⁻¹ | Wᵀ(W x) ≠ x for a generic W (relative error of order 1); W⁻¹(W x) = x; with ReLU a fraction of entries is zeroed and no inverse exists | the engine's reverse path is the inverse |
 | **P11** | `LKinetic.yang_mills_update` (read from the file): `grad_input` is accumulated from `self.W` after `self.W[i][j]` has been updated within the same loop | grad_input differs from the pre-update Wᵀ·grad by an amount of order lr | the update does not enter the returned gradient |
+
+## Addendum B: how would a zero divisor's inverse get done? (Cody; predictions Q1–Q6 are in the header of `zero_divisor_inverse.py`, committed before the run; output `output_zero_divisor_inverse.txt`; :CALCULATED)
+
+| id | result |
+|---|---|
+| Q1 | the element 1/X := X̄/\|X\|² exists for a zero divisor and X(1/X) = (1/X)X = 1 exactly (difference 0) |
+| Q2 | (X⁻¹X)x = x for all x (difference 0), but X⁻¹(Xx) ≠ x (relative error up to 0.974); for the null vector y (Xy = 0): X⁻¹(Xy) = 0 and (X⁻¹X)y = y. **The brackets decide.** |
+| Q3 | a generic sedenion G is not a zero divisor (det L_G = 0.4955, singular values 0.675 … 1.243), but G⁻¹(Gx) ≠ x too (error 0.513) and L_G⁻¹ ≠ L_(G⁻¹) (difference 0.349): the sedenions are not alternative |
+| Q4 | zero divisor: det L_X = 0, rank 12 of 16; the pseudo-inverse recovers x except for its null-space component, \|x − L⁺Lx\| = \|P_null x\| = 1.0699 |
+| Q5 | det(exp M) = exp(tr M) (1.1175 both): no singular matrix is a matrix exponential; the projection diag(1,0) is reached only as t → ∞ (det e^(−t) = 6.7e-3, 2.1e-9, 1.9e-22 at t = 5, 20, 50) |
+| Q6 | Z/6: only 1 and 5 have inverses; 2·3 = 0; 3 ↔ (1, 0), 2 ↔ (0, 2) under Z/6 ≅ Z/2 × Z/3 |
