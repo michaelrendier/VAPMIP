@@ -51,3 +51,33 @@ Nothing is fitted. A prediction that lands is rerun with its control (L9's contr
 **Scalar scaling and phase scaling functions.** The scalar scaling function is λ ↦ λ^s with V_s the normalising constant (the unit ball's volume): V(λr) = λ^s V(r). Continued to complex dimension s = σ + it the same function has modulus λ^σ and **phase t·ln λ** (L8): the scalar phase scaling function. So the arena changer at an imaginary dimension *is* a phase gate, G_(t ln λ), and the phase operator is the arena changer turned by the quarter turn J in the log plane. The offset of the normalising constant itself on the critical line is arg V_(½+it) = −θ(t) − arctan(2t) (Addendum D of `Alpha-NN-Error-Check.md`).
 
 **Emergence check (§5).** The signature "a quantity that changes length where only isometries were in play" fires in the tower (L9: singular values 0.7648…1.1895 for a zero-divisor direction; the same loss appears for a generic imaginary direction, so it is the sedenions' failure of alternativity, not zero divisors alone). It does not need a new generator: G(φ) = c I + s L_û is built from SCALE and ADD of operators (a branch, not a graft). The zero-divisor-specific part: the 4-dimensional annihilator is contracted by exactly |cos φ|, the arena changer acting inside the phase operator on the kernel. **No new generator required.**
+
+## Addendum A: the table of phase offsets and gates (Cody's question; `phase_table.py`, predictions T1–T4 committed before the run; output `output_phase_table.txt`; :CALCULATED, 30 digits)
+
+Definitions: offset φ in radians, gate = e^(iφ). **Reading A** (the records, `tier8_sedenion`: "V_n IS the Lagrangian phase offset at the n-th CD stratum"): offset = unit n-ball volume V_n; for the boundary spheres, offset = area of S^(n−1) = n V_n. **Reading B** (standard geometry): the angle a figure accumulates (triangle: sum of angles; Gauss–Bonnet / Lambert). **Reading C**: the n-ball volume itself, at real and at complex dimension.
+
+| object | n | offset (rad) | gate | note |
+|---|---|---|---|---|
+| point | 0 | V₀ = 1 | 0.5403 + 0.8415i | |
+| line (segment [−1,1]) | 1 | V₁ = 2 | −0.4161 + 0.9093i | |
+| disk (plane circle) | 2 | V₂ = π | **−1** | the SIGN gate (antipode e^(iπ)) |
+| 3-ball | 3 | V₃ = 4π/3 | −½ − (√3/2)i | a primitive cube root of unity (g³ = 1 to 1.3e-30) |
+| 4-ball | 4 | π²/2 = 4.9348 | 0.2206 − 0.9754i | |
+| 5-ball | 5 | 8π²/15 = 5.2638 | 0.5239 − 0.8518i | the maximum of V_n (n* ≈ 5.257) |
+| 8-ball | 8 | π⁴/24 = 4.0587 | −0.6081 − 0.7939i | octonion stratum |
+| 16-ball | 16 | π⁸/8! = 0.23533 | 0.9724 + 0.2332i | sedenion stratum |
+| 24-ball | 24 | π¹²/12! = 0.0019296 | 0.999998 + 0.0019i | Leech stratum |
+| circle S¹ | | 2π | **1** | full turn |
+| 2-sphere S² | | 4π | **1** | two full turns (the spinor period) |
+| 3-sphere S³ | | 2π² = 19.739 | 0.6297 + 0.7769i | |
+| two points S⁰ | | 2 | −0.4161 + 0.9093i | |
+| Euclidean triangle | | π (angle sum; error 4e-16) | **−1** | Reading B |
+| spherical triangle, unit sphere | | π + area (checked 1.4e-15, random triangle) | −e^(i·area) | octant (three right angles): 3π/2, excess π/2 = 4π/8, gate −i |
+| ideal hyperbolic triangle | | 0 (deficit π; cited: Lambert, not computed here) | 1 | |
+| the n-ball volume, real n | any | arg V_n = 0 | 1 | V_n is real and positive: a pure scale |
+| n-ball volume, complex n = ½ + it | | arg V_s = −θ(t) − arctan(2t) (error 3.9e-31); at the first zeta zero 0.193233 | 0.9814 + 0.1920i | \|V_s\| = 8113.08 |
+| scaling phase, V(λr) at s = σ + it | | t ln λ (error 1.6e-30; λ = 2.5: 0.385147) | e^(it ln λ), modulus λ^σ | the phase scaling function |
+
+Step ratios between strata: V₁/V₀ = 2; **V₂/V₁ = V₄/V₂ = π/2 exactly** (the Phase 8 claim "R→C = C→H = π/2", confirmed by arithmetic: 0 and 2e-31); V₈/V₄ = π²/12 = 0.8225 (not π/2); V₁₆/V₈ = 0.05798; V₂₄/V₁₆ = 0.0082; V_n/V_(n−2) = 2π/n for n = 2…24 (2e-31). φ_ZD = V₂₄ − V₁₆ = −0.233401 rad, gate 0.9729 − 0.2313i.
+
+Limits: "the phase offset of a point/line/triangle/sphere" is not a standard-maths notion; the table gives three readings and says which row belongs to which. Reading A treats a volume as an angle (an arena choice: radians); Reading B is standard; the hyperbolic row is cited, not computed.

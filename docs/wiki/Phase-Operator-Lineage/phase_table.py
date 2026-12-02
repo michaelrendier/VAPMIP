@@ -12,6 +12,7 @@ import mpmath as mp
 HERE = Path(__file__).resolve().parent
 out = []; say = lambda *a: (print(" ".join(map(str, a))), out.append(" ".join(map(str, a))))
 mp.mp.dps = 30
+mp.mpf.__format__ = lambda self, spec: format(float(self), spec)      # code fault fixed: mpf has no 'e' format; the first run stopped at T1 before any check ran
 V = lambda n: mp.pi ** (mp.mpf(n) / 2) / mp.gamma(mp.mpf(n) / 2 + 1)
 S = lambda n: n * V(n)                                    # surface of the unit ball in R^n = area of S^(n-1)
 gate = lambda phi: mp.exp(1j * phi)

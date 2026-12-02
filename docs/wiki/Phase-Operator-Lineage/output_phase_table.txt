@@ -1,0 +1,40 @@
+READING A: offset = unit n-ball volume V_n (the records), gate = exp(i V_n)
+  n   object                         offset V_n (rad)        gate
+  0   point                          1.0                    +0.540302+0.841471i
+  1   line (segment [-1,1])          2.0                    -0.416147+0.909297i
+  2   disk (plane circle)            3.14159265359          -1.000000+0.000000i
+  3   3-ball                         4.18879020479          -0.500000-0.866025i
+  4   4-ball (quaternion)            4.93480220054          +0.220584-0.975368i
+  5   5-ball (the peak, n* = 5.257)  5.26378901391          +0.523880-0.851792i
+  6   6-ball                         5.16771278005          +0.439753-0.898119i
+  8   8-ball (octonion)              4.05871212642          -0.608109-0.793853i
+  16  16-ball (sedenion)             0.235330630359         +0.972437+0.233165i
+  24  24-ball (Leech)                0.0019295743094        +0.999998+0.001930i
+T1  gate(point) = e^i: 0.0e+00;  gate(line) = e^(2i): 0.0e+00;  gate(disk) = -1: 1.7e-31;  gate(3-ball)^3 - 1 = 1.3e-30, gate != 1: True, = exp(4 pi i/3): 0.0e+00
+  boundary spheres, offset = area of S^(n-1) = n V_n:
+  S^0  S^0 (two points)     area 2.0              gate -0.416147+0.909297i
+  S^1  S^1 (circle)         area 6.28318530718    gate +1.000000-0.000000i
+  S^2  S^2 (sphere)         area 12.5663706144    gate +1.000000-0.000000i
+  S^3  S^3                  area 19.7392088022    gate +0.629682+0.776853i
+  S^4  S^4                  area 26.3189450696    gate +0.375181+0.926951i
+    gate(S^1 = 2 pi) - 1 = 3.4e-31;  gate(S^2 = 4 pi) - 1 = 6.8e-31
+
+step ratios V_n/V_m between successive strata:
+  V_1/V_0 = 2.0
+  V_2/V_1 = 1.57079632679
+  V_4/V_2 = 1.57079632679
+  V_8/V_4 = 0.822467033424
+  V_16/V_8 = 0.057981601806
+  V_24/V_16 = 0.00819941843721
+T2  V_2/V_1 - pi/2 = 0.0e+00;  V_4/V_2 - pi/2 = 2.0e-31;  V_8/V_4 - pi^2/12 = 0.0e+00 (pi/2 would be 1.570796; it is 0.822467);  max |V_n/V_(n-2) - 2 pi/n| over n = 2..24: 2.0e-31
+    phi_ZD = V_24 - V_16 = -0.233401056049 rad;  gate +0.972885-0.231288i
+
+T3  Euclidean triangle (random): angle sum - pi = 4.4e-16; gate -1.000000-0.000000j
+    spherical triangle (random, unit sphere): angle sum 3.285494210; pi + area (L'Huilier) 3.285494210; difference 1.4e-15
+    octant (three right angles): angle sum 4.712388980385 = 3 pi/2 = 4.712388980385; excess 1.570796326795 = 4 pi/8 = 1.570796326795; gate -0.000000-1.000000j
+    ideal hyperbolic triangle: angle sum 0 (cited: Lambert; area = pi - sum = pi), deficit pi; gate 1.0+0.0j
+
+READING C: the n-ball volume itself
+T4  real dimension: arg V_n for n = 0..8 and 24: max |arg| = 0.0e+00 (V_n is real and positive: phase 0, gate 1)
+    complex dimension s = 1/2 + i*14.13472514 (the first zeta zero): |V_s| = 8113.0845; offset arg V_s = 0.193233051352 rad = -theta(t) - arctan(2t): difference 3.9e-31; gate exp(i arg V_s) = +0.981389+0.192033i
+    scaling phase: V_s(lambda r)/V_s(r) at lambda = 2.5: modulus 1.58113883 (lambda^(1/2) = 1.58113883), phase 0.385147030601 = t ln lambda (mod 2 pi): difference 1.6e-30
