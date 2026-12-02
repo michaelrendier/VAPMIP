@@ -73,3 +73,18 @@ Read as: the forward pass multiplies by X (the map x ↦ X·x); is the reverse p
 ## Addendum C: what does 0_RB map a zero divisor into, and what is the higher-dimensional zero-divisor object? (Cody; predictions R1–R5 in the header of `zero_divisor_object.py`, committed before the run; output `output_zero_divisor_object.txt`; :CALCULATED)
 
 0_RB is read from the records as Fix(G₂) = span(e₀, e₈) (`Boxkite-Relational-Atlas.md` §6). Results: **R1** all 84 diagonals have |x₀| + |x₈| = 0 exactly; **R3** the kernel of L_x has dimension exactly 4 for all 84 diagonals, with e₀, e₈ components ≤ 2.9e-15; **R2** the module lists 336 ordered annihilating pairs; **R4** the 4-dimensional kernel of one diagonal is a space of annihilators (200 random kernel vectors: max |xy| = 2.3e-14), i.e. a 3-sphere of unit annihilators; **R5** the 84 diagonals together with their annihilators span rank 14 of 16, with zero e₀, e₈ columns. All as predicted. Cited, not measured here: G₂ has dimension 14 (Moreno 1997; the tangent dimension 14 + 2 is measured in wiki 41); V(7,2) = SO(7)/SO(5) has dimension 11 = 14 − 3.
+
+## Addendum D: phase gate versus phase offset; the ½ line in that jurisdiction; the n-ball analog (Cody; predictions S1–S6 in the header of `critical_line_phase_offset.py`, committed before the run; output `output_critical_line_phase_offset.txt`; :CALCULATED)
+
+Records read first: `singularity_null/maths.py` (`phase_gate = exp(i φ_ZD)`, φ_ZD = V₂₄ − V₁₆; "σ=½ is the equatorial geodesic"), `tier8_sedenion/maths.py` ("V_n IS the Lagrangian phase offset at the n-th CD stratum"), Phase 8 ("σ=½ ⟺ H/4 ⟺ π/2"). V_s := π^(s/2)/Γ(s/2+1), the n-ball volume continued to complex s; θ(t) the Riemann–Siegel theta.
+
+| id | result (40 digits) |
+|---|---|
+| S1 | π^(−n/2) Γ(n/2) = 2/(n V_n) = 2/(area of the unit (n−1)-sphere) for n = 1…12, difference 2.9e-42 |
+| S2 | exp(iθ(t)) ζ(½ + it) is real (Hardy's Z): max imaginary part 2.9e-39 over 50 values of t in [1, 200]; at t = 14.134725 Z = −6.3e-16 (a zero) |
+| S3 | arg V_(½+it) = −θ(t) − arctan(2t) (mod 2π): max difference 3.6e-39 |
+| S4 | π/2 − arctan(2γ_n): 0.035359 (n = 1), 0.02378, 0.019989, 2.2787e-5 (n = 25000, γ = 21942.59) |
+| S5 | \|V_(½+it)\|: 1.4688 (t = 0, also V_½), 13.47, 8.11e3, 1.19e9, 1.21e19, 3.63e32 at t = 0, 5, 14.13, 30, 60, 100: exponential growth; the phase is the stable part |
+| S6 | φ_ZD = −0.233401056049 rad = −13.3729° = −0.0371469 turns; \|exp(iφ_ZD)\| = 1 |
+
+Reading: the Gamma factor of the completed zeta function is the reciprocal sphere area (S1); on the critical line ζ is a pure phase −θ(t) times a real number (S2); the phase of the n-ball volume continued to the same line is that offset plus arctan(2t), which tends to π/2 from below (S3, S4). The π/2 comes from the factor s/2 in Γ(s/2+1) = (s/2) Γ(s/2). Not shown: that this π/2 is the Phase 8 "H/4 = π/2" step between the algebras (the page's claim; not tested here). Unit note: V₂₄ − V₁₆ is a difference of volumes used as an angle; its value as an angle depends on the arena (radians here; the same offset is −0.0371 turns).

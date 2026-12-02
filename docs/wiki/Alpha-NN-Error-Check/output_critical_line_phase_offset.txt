@@ -1,0 +1,6 @@
+S1  max |pi^(-n/2) Gamma(n/2) - 2/(n V_n)| for n = 1..12: 2.87e-42;  example n = 3: pi^(-3/2)Gamma(3/2) = 0.159154943092;  2/(S_2) with S_2 = 4 pi: 0.159154943092
+S2  max |Im(exp(i theta(t)) zeta(1/2 + i t))| over 50 t in [1, 200]: 2.87e-39;  example t = 14.134725: Z = -6.2696e-16 (a zero: Z = 0)
+S3  max |arg V_(1/2+it) - (-theta(t) - arctan(2t))| (mod 2 pi) over the 50 t: 3.63e-39
+S4  pi/2 - arctan(2 gamma_n):  n=1: 0.035359,  n=2: 0.02378,  n=3: 0.019989,  n=25000 (gamma = 21942.5924): 2.2787e-5
+S5  |V_(1/2+it)|: t=0: 1.4688, t=5: 13.474, t=14.134725: 8113.1, t=30: 1.1909e+9, t=60: 1.2106e+19, t=100: 3.6339e+32;  V_(1/2) = 1.4688126
+S6  phi_ZD = V_24 - V_16 = -0.233401056049 rad = -13.372895 deg = -0.037146932 turns;  |exp(i phi_ZD)| = 1.0
