@@ -22,9 +22,30 @@
 
 Nothing is fitted; no tolerance is changed after a result. A prediction that lands is rerun with its control (P3's control is (a) against (b); P4's is the shuffle against no shuffle).
 
-## Results
+## Results (run 2026-12-02; scripts `alpha_nn_tower_check.py`, `alpha_nn_reverse_path.py`; raw output `output_*.txt` beside this page; :CALCULATED)
 
-*(not yet run)*
+| id | predicted | result | verdict |
+|---|---|---|---|
+| P0 | 7.96e-5, 8.06e-5, 7.80e-5, 9.95e-5; R,C,H within 3.3 %, O about 25 % above | 7.957747e-5, 8.057219e-5, 7.798592e-5, 9.947184e-5; R,C,H max/min 1.0332; O / mean(R,C,H) 1.2531 | as predicted |
+| P1 | \|xy\| = \|x\|\|y\| to 1e-12 | C 4.2e-16, H 4.3e-16, O 3.9e-16 | as predicted |
+| P2 | C ⊂ H, C ⊂ O by (re, im) agree | 0/1000 failures, max difference 0 (both) | as predicted |
+| P3 | naive H → O fails; sub-algebra (0,1,2,4) passes | (a) **1000/1000 fail**, max difference 8.94; (b) 0/1000 fail, 0.0; the table has e₁e₂ = e₄, the Quaternion class ij = k at index 3 | as predicted |
+| P4 | monitor empty after one pass, True with and without the shuffle | history lengths [0,0,0,0]; violation 0.0; is_conserved True in both | as predicted |
+| P5 | no cross-layer invariant (spread > 10 %) | spread (max−min)/mean: \|ψ\|² 1.089, J 1.505, J_monitor 1.605 | as predicted |
+| P6 | carry-only: 0 clean, 1e-3 injected | 0.0; injected 1.0e-3 at the H level and after | as predicted (control) |
+| P7 | X⁻¹(X x) = x in H and O; two layers reversed | 8.9e-16 (H), 8.9e-16 (O), 1.3e-15 (two O layers) | as predicted |
+| P8 | LᵀL = \|X\|² I; Lᵀ = L_X̄; reverse = transpose only for \|X\| = 1 | 8.9e-16; 0.0; unit X: \|Lᵀ − L⁻¹\| 1.4e-16, non-unit X: 1.398; Lᵀ/\|X\|² = L⁻¹ to 7.6e-17 | as predicted |
+| P9 | zero divisor: L_X singular, X x = X(x + y) | smallest singular values 0, 0, 5e-17, 1e-16; **rank 12 of 16** (null space 4); \|X x − X(x + y)\| 2.3e-16 with \|y\| = 1 | as predicted |
+| P10 | transpose ≠ inverse for a generic W; ReLU loses entries | \|Wᵀ(Wx) − x\|/\|x\| 6.74; \|W⁻¹(Wx) − x\|/\|x\| 1.0e-16; ReLU zeroed 2 of 8 | as predicted |
+| P11 | grad_input uses the post-update W | differs from the pre-update Wᵀ·grad by 2.75 % at lr 0.005 | as predicted |
+
+Unregistered extra (T4): a clean pass followed by a shuffled pass on the same tower gives violations [0.0, 0.0134, 0.0020, 0.0095] against the tolerance 0.01, so `is_conserved` turns False for one layer of three that changed; the monitor responds weakly and unreliably, and only across calls.
+
+### What this says (limits stated)
+* **The tower as built has no α_NN-style invariant.** Layer constants give almost the same α_NN at ℝ, ℂ, ℍ (3.3 %) and 25 % higher at 𝕆 (P0): the constants were close to equal, which fits an error-check intent, but α_NN = g²/(4πħ) is a function of constants and does not depend on the data (P5: nothing computed from the activations is equal across layers). The engine's monitor compares calls, not layers, and cannot see a change between levels (P4).
+* **The algebras themselves are consistent as a tower** if the embedding is the right one: C ⊂ H ⊂ O (via components 0,1,2,4) agrees to rounding (P1–P3b). The naive embedding disagrees on every pair (P3a). No code in `PtolemyDesktop/Archive` calls `from_vec` (grep, 2026-12-02), so the naive embedding is not used in the forward pass: it is a latent hazard, not an active mutation. The layers' forward pass never calls the algebra classes at all (read from the file).
+* **The reverse path.** In the engine's algebras the reverse of "multiply by X" is "multiply by 1/X = X̄/|X|²" exactly (P7), and it equals the transpose (what backpropagation uses) only when |X| = 1 (P8). At a sedenion zero divisor 1/X does not exist: L_X has a 4-dimensional null space and two inputs map to one output (P9). The tower's own reverse is the transpose of a real dense W, which is not the inverse (P10), and the update-then-propagate order in `yang_mills_update` mixes the updated weights into the returned gradient (P11).
+* **For a real error check** the unit-norm composition algebras give a check of your kind for free: if every layer is multiplication by a unit element, the reverse path is exactly 1/X = X̄ = the transpose, the norm is carried unchanged (P1), and a one-component mutation shows up as a difference of that size (P6). That is the positive control, not a result about the trained tower.
 
 ## Addendum A: "if the forward pass is X/1, is the reverse path 1/X?" (Cody, asked during the run; predictions written before this part was run)
 

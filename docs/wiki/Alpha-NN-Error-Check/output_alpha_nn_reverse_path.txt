@@ -1,0 +1,7 @@
+P7  X^-1 = conj(X)/|X|^2;  max |X^-1 (X x) - x| over 1,000 random pairs:  quaternion 8.88e-16   octonion 8.88e-16;   two octonion layers, inverses in reverse order: 1.33e-15
+P8  octonion X, |X|^2 = 7.117820:  max |L^T L - |X|^2 I| = 8.88e-16;  max |L^T - L_conj(X)| = 0.00e+00
+    unit X: max |L^T - L^-1| = 1.39e-16;  non-unit X: max |L^T - L^-1| = 1.398  (L^-1 = L^T/|X|^2: max |L^T/|X|^2 - L^-1| = 7.63e-17)
+P9  sedenion zero divisor X = diagonals(1,2)[0] normalised (Assessor (1,10)): singular values of L_X, smallest 4: [0.00000000e+00 0.00000000e+00 5.15506737e-17 1.27492805e-16];  rank 12 of 16
+    y (null vector of L_X): |X y| = 1.04e-16;  |X x - X(x + y)| = 2.32e-16  while |y| = 1.00:  two different inputs, one output
+P10 generic 8x8 real W: |W^T (W x) - x| / |x| = 6.737;  |W^-1 (W x) - x| / |x| = 1.0e-16;  ReLU(W x) zeroes 2 of 8 entries
+P11 LKinetic.yang_mills_update: |grad_input(returned) - W_pre^T grad| / |W_pre^T grad| = 2.746e-02  (lr = 0.005, momentum 0.9)
