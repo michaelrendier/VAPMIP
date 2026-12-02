@@ -1,0 +1,264 @@
+# NOT PLACED IN EITHER LIST, with the reason.
+# Locations only, one per line. ~ is the home directory; 'X.zip :: member' is a file inside a zip (not extracted).
+# Generated 2026-12-01 by build_prose_lists.py
+
+## NEEDS OCR: classified, but the PDF has no text layer (60)
+~/Documents/Collections/FlippingBook/patents/smeyer/SMeyer-CA2067735A1-Water_Fuel_Injection_System.pdf    # dissertation
+~/Documents/Collections/MirrorDirectory/Desktop/Desktop Archive/thesearecool/Blockchain-master/Andrew_Keys.pdf    # dissertation
+~/Documents/Collections/MirrorDirectory/Desktop/Desktop Archive/thesearecool/Blockchain-master/Bitcoin’s Security Model Revisited.pdf    # dissertation
+~/Documents/Collections/MirrorDirectory/Desktop/Desktop Archive/thesearecool/Blockchain-master/DIGIcash_Chaum.BlindSigForPayment.1982.PDF    # dissertation
+~/Documents/Collections/MirrorDirectory/Desktop/Desktop Archive/thesearecool/Blockchain-master/FINRA_Blockchain_Report.pdf    # dissertation
+~/Documents/Collections/MirrorDirectory/Desktop/Desktop Archive/thesearecool/Blockchain-master/Malleability of the blockchain’s entropy.pdf    # dissertation
+~/Documents/Collections/MirrorDirectory/Desktop/Desktop Archive/thesearecool/Blockchain-master/european parliment blockchain.pdf    # dissertation
+~/Documents/Collections/MirrorDirectory/Desktop/Desktop Archive/thesearecool/Blockchain-master/file.2016_rubykaigi.pdf    # dissertation
+~/Documents/Collections/MirrorDirectory/Desktop/Desktop Archive/thesearecool/Blockchain-master/infinity an-intelligent-decentralized-cloud.pdf    # dissertation
+~/Documents/Collections/MirrorDirectory/Desktop/Desktop Archive/thesearecool/Blockchain-master/intro_to_distributed_sys.pdf    # dissertation
+~/Documents/Collections/MirrorDirectory/Desktop/Desktop Archive/thesearecool/technical-whitepapers-master/technical-whitepapers-master/base/BPF_Tracing_and_more.pdf    # dissertation
+~/Documents/Collections/MirrorDirectory/Desktop/Desktop Archive/thesearecool/technical-whitepapers-master/technical-whitepapers-master/base/DevOps_Toolchain.pdf    # dissertation
+~/Documents/Collections/MirrorDirectory/Desktop/Desktop Archive/thesearecool/technical-whitepapers-master/technical-whitepapers-master/base/Linux_BPF_Superpowers.pdf    # dissertation
+~/Documents/Collections/MirrorDirectory/Desktop/Desktop Archive/thesearecool/technical-whitepapers-master/technical-whitepapers-master/base/Linux_System_Performance_2016.pdf    # dissertation
+~/Documents/Computing-Electronics/Inference Engineering.pdf    # dissertation
+~/Documents/Crafts-Skills/chainmaile/AspectRatio.pdf    # dissertation
+~/Documents/Crafts-Skills/chainmaile/TheArtofChainmail4thEd.pdf    # dissertation
+~/Documents/Herbs-Medicine-Health/herbs/herbal pdf books/Magic.Mushrooms.Around.The.World,.By.Jochen.Gartz.pdf    # dissertation
+~/Documents/Herbs-Medicine-Health/herbs/herbal pdf books/The_Salvia_divinorum_Research_and_Information_Center.pdf    # dissertation
+~/Documents/Herbs-Medicine-Health/herbs/herbal pdf books/materia medica/Culbreath_medica materia and pharmacology/Culbrth1.pdf    # dissertation
+~/Documents/Herbs-Medicine-Health/herbs/herbal pdf books/materia medica/Culbreath_medica materia and pharmacology/Culbrth10.pdf    # dissertation
+~/Documents/Herbs-Medicine-Health/herbs/herbal pdf books/materia medica/Culbreath_medica materia and pharmacology/Culbrth11.pdf    # dissertation
+~/Documents/Herbs-Medicine-Health/herbs/herbal pdf books/materia medica/Culbreath_medica materia and pharmacology/Culbrth2.pdf    # dissertation
+~/Documents/Herbs-Medicine-Health/herbs/herbal pdf books/materia medica/Culbreath_medica materia and pharmacology/Culbrth3.pdf    # dissertation
+~/Documents/Herbs-Medicine-Health/herbs/herbal pdf books/materia medica/Culbreath_medica materia and pharmacology/Culbrth4.pdf    # dissertation
+~/Documents/Herbs-Medicine-Health/herbs/herbal pdf books/materia medica/Culbreath_medica materia and pharmacology/Culbrth5.pdf    # dissertation
+~/Documents/Herbs-Medicine-Health/herbs/herbal pdf books/materia medica/Culbreath_medica materia and pharmacology/Culbrth6.pdf    # dissertation
+~/Documents/Herbs-Medicine-Health/herbs/herbal pdf books/materia medica/Culbreath_medica materia and pharmacology/Culbrth7.pdf    # dissertation
+~/Documents/Herbs-Medicine-Health/herbs/herbal pdf books/materia medica/Culbreath_medica materia and pharmacology/Culbrth8.pdf    # dissertation
+~/Documents/Herbs-Medicine-Health/herbs/herbal pdf books/materia medica/Culbreath_medica materia and pharmacology/Culbrth9.pdf    # dissertation
+~/Documents/Herbs-Medicine-Health/herbs/herbal pdf books/materia medica/FyfeMed.pdf    # dissertation
+~/Documents/Herbs-Medicine-Health/herbs/herbal pdf books/materia medica/Lloyd_herbal medica/USP_Drug_History_Lloyd.pdf    # dissertation
+~/Documents/Herbs-Medicine-Health/herbs/plinysnaturalhis00plinrich.pdf    # dissertation
+~/Documents/Herbs-Medicine-Health/hiv-cure.pdf    # dissertation
+~/Documents/Herbs-Medicine-Health/the-herb-book.pdf    # dissertation
+~/Documents/Patents/11_669_803_Cationic_Steroid_Antimicrobia.pdf    # dissertation
+~/Documents/Patents/antibiotics/US2503215.pdf    # dissertation
+~/Documents/Patents/antibiotics/injectable_penicillin_compositions.pdf    # dissertation
+~/Documents/Patents/antibiotics/isolation_of_penicillin.pdf    # dissertation
+~/Documents/Patents/antibiotics/penicillin_salts_amino_salicylates.pdf    # dissertation
+~/Documents/Patents/antibiotics/process_of_preparing_penicillins.pdf    # dissertation
+~/Documents/Patents/antibiotics/production_of_penicillin_salts.pdf    # dissertation
+~/Documents/Patents/antibiotics/purification_of_penicillin_solutions.pdf    # dissertation
+~/Documents/Patents/cannabinoids/US20130059018-Phytocannabinoids_in_the_treatment_of_cancer.pdf    # dissertation
+~/Documents/Patents/cannabinoids/cannabinoids_as_antioxidants_and_neuroprotectants.pdf    # dissertation
+~/Documents/Patents/earthbattery/pat155209.pdf    # dissertation
+~/Documents/Patents/earthbattery/pat160152.pdf    # dissertation
+~/Documents/Patents/earthbattery/pat2806895.pdf    # dissertation
+~/Documents/Patents/earthbattery/pat329724.pdf    # dissertation
+~/Documents/Patents/earthbattery/pat4153757.pdf    # dissertation
+~/Documents/Patents/earthbattery/pat4457988.pdf    # dissertation
+~/Documents/Patents/earthbattery/pat495582.pdf    # dissertation
+~/Documents/Patents/earthbattery/pat690151.pdf    # dissertation
+~/Documents/Patents/espacenetDocument.pdf    # dissertation
+~/Documents/Patents/hhogen/SMeyer-CA1213671A1-Electrical_Particle_Generator.pdf    # dissertation
+~/Documents/Patents/hhogen/hydrotechapps/US20070151846.pdf    # dissertation
+~/Documents/Patents/hhogen/hydrotechapps/US20090188449.pdf    # dissertation
+~/Documents/Patents/hhogen/hydrotechapps/US7191737.pdf    # dissertation
+~/Documents/Patents/hhogen/hydrotechapps/pat329724.pdf    # dissertation
+~/Documents/Patents/hhogen/xogen/apparatus_for_converting_a_fluid_into_at_least_two_gasses_through_electrolysis.pdf    # dissertation
+
+## NEEDS CONVERSION: Publisher/Works files that no text tool here reads (4)
+~/Documents/Herbs-Medicine-Health/herbs/herbal pdf books/Dr. John Weir Perry The Far Side of Madness.wps
+~/Documents/History-Local/Whiskey Town - Isleen & Sue Norton/1900/whiskytown 1900's.pub
+~/Documents/History-Local/Whiskey Town - Isleen & Sue Norton/1900/whiskytown 1900_s.pub
+~/Documents/History-Local/Whiskey Town - Isleen & Sue Norton/picture/ILENE NORTON.pub
+
+## NON-ENGLISH (the monad speaks English) (3)
+~/Documents/Herbs-Medicine-Health/Organic/[Drugs ES]Aprendiendo de las drogas[mdma, opio, hongos, cannabis, cocaina, cafe, alcohol]-Escohotado.pdf
+~/Documents/Herbs-Medicine-Health/Organic/[LSD DE]LSD-mein Sorgenkind,Hofmann.pdf
+~/Documents/Herbs-Medicine-Health/Organic/[Psilocybin DE]Drogen info- halluzinogene und zauberpilze.pdf
+
+## EARLIER VERSIONS of a listed text (the other version is listed) (30)
+~/Documents/Collections/MirrorDirectory/Desktop/SpaceClaude/19_Dimensional_Scalar_WordNet_Context_Propagation.pdf
+~/Documents/Collections/MirrorDirectory/Desktop/SpaceClaude/19_Dimensional_Scalar_WordNet_Context_Propagation_v4.0.pdf
+~/Documents/Collections/MirrorDirectory/Desktop/SpaceClaude/19_Dimensional_Scalar_WordNet_Context_Propagation_v4.0_2026-10-13.pdf
+~/Documents/Collections/MirrorDirectory/Desktop/SpaceClaude/FinalPapers/FourthAgePapers/archive/2026-11-20/AdditionMatrixOrbits.pdf
+~/Documents/Collections/MirrorDirectory/Desktop/SpaceClaude/FinalPapers/FourthAgePapers/archive/2026-11-20/AxisNShape.pdf
+~/Documents/Collections/MirrorDirectory/Desktop/SpaceClaude/FinalPapers/FourthAgePapers/archive/2026-11-20/BoundaryLever.pdf
+~/Documents/Collections/MirrorDirectory/Desktop/SpaceClaude/FinalPapers/FourthAgePapers/archive/2026-11-20/CMB_FractalBoundary.pdf
+~/Documents/Collections/MirrorDirectory/Desktop/SpaceClaude/FinalPapers/FourthAgePapers/archive/2026-11-20/CollatzShift.pdf
+~/Documents/Collections/MirrorDirectory/Desktop/SpaceClaude/FinalPapers/FourthAgePapers/archive/2026-11-20/DM_GalacticCavity.pdf
+~/Documents/Collections/MirrorDirectory/Desktop/SpaceClaude/FinalPapers/FourthAgePapers/archive/2026-11-20/HyperindexingSystem.pdf
+~/Documents/Collections/MirrorDirectory/Desktop/SpaceClaude/FinalPapers/FourthAgePapers/archive/2026-11-20/InertiaEntropy.pdf
+~/Documents/Collections/MirrorDirectory/Desktop/SpaceClaude/FinalPapers/FourthAgePapers/archive/2026-11-20/MindsEyePapersHands.pdf
+~/Documents/Collections/MirrorDirectory/Desktop/SpaceClaude/FinalPapers/FourthAgePapers/archive/2026-11-20/PhiSpiral.pdf
+~/Documents/Collections/MirrorDirectory/Desktop/SpaceClaude/FinalPapers/FourthAgePapers/archive/2026-11-20/PiFromAbove.pdf
+~/Documents/Collections/MirrorDirectory/Desktop/SpaceClaude/FinalPapers/FourthAgePapers/archive/2026-11-20/ScalarContextPropagation.pdf
+~/Documents/Collections/MirrorDirectory/Desktop/SpaceClaude/FinalPapers/FourthAgePapers/archive/2026-11-20/Telperion.pdf
+~/Documents/Collections/MirrorDirectory/Desktop/SpaceClaude/FinalPapers/FourthAgePapers/archive/2026-11-20/UmbrellaNoether.pdf
+~/Documents/Collections/MirrorDirectory/Desktop/SpaceClaude/Forward_Propagation_of_Information_DRAFT.pdf
+~/Documents/Collections/MirrorDirectory/Desktop/SpaceClaude/FourthAgePapers_removed_drafts_2026-10-18/COMMERCIAL_TERMS.md
+~/Documents/Philosophy-Religion/Master Key of Reality/1 - Ascension of the Gods.DOC
+~/Documents/Philosophy-Religion/Master Key of Reality/10 - Energy and Magic.DOC
+~/Documents/Philosophy-Religion/Master Key of Reality/11 - The Three Principles.DOC
+~/Documents/Philosophy-Religion/Master Key of Reality/2 - Belief and Knowledge.DOC
+~/Documents/Philosophy-Religion/Master Key of Reality/3 - The Inversion of Thought.DOC
+~/Documents/Philosophy-Religion/Master Key of Reality/4 - Conscious Evolution.DOC
+~/Documents/Philosophy-Religion/Master Key of Reality/5 - The Structure of Consciousness.DOC
+~/Documents/Philosophy-Religion/Master Key of Reality/6 - The Evolution of Consciousness.rtf
+~/Documents/Philosophy-Religion/Master Key of Reality/7 - Structure of the Multiverse.rtf
+~/Documents/Philosophy-Religion/Master Key of Reality/8 - Consciousness in the Multiverse.DOC
+~/Documents/Philosophy-Religion/Master Key of Reality/9 - The Master Key of Reality.DOC
+
+## ZERO-BYTE FILES outside the empty/ folder (0)
+
+## SACRED TEXTS MIRROR (20 000 pages, MIXED scholarly studies, primary texts, myths): listed by book, to be split book by book; # shows the page title (152)
+~/Documents/Collections/SacredTexts/Sacred Texts 7/afr/das/    # Drums and Shadows Index [32 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/afr/dbn/    # The Negro, by W.E.B. Du Bois Index [18 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/afr/fiwa/    # Fetichism in West Africa Index [22 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/afr/fjort/    # Notes on the Folklore of the Fjort Index [51 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/afr/fssn/    # Folk Stories from Southern Nigeria Index [44 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/afr/hausa/    # Hausa Folk-lore Index [27 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/afr/hearn/    #  [2 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/afr/ife/    # Myths of Ife - Index [10 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/afr/jas/    # Jamaica Anansi Stories Index [318 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/afr/mind/    # At the Back of the Black Man's Mind Index [26 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/afr/mlb/    # Myths and Legends of the Bantu Index [25 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/afr/piby/    # The Holy Piby Index [33 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/afr/ppj/    # Psychic Phenomena of Jamaica: Psychic Phenomena of Jamaica: Index [11 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/afr/rasta/    #  [1 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/afr/rps/    # The Royal Parchment Scroll of Black Supremacy Index [56 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/afr/rsa/    # The Religious System of the Amazulu - Index [14 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/afr/saft/    # South-African Folk-tales Index [50 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/afr/sbf/    # Specimens of Bushman Folklore Index [92 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/afr/tpk/    # The Promised Key Index [21 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/afr/vao/    # Voodoo and Obeahs Index [11 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/afr/we/    # Wonderful Ethiopians of the Ancient Cushite Empire Index [24 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/afr/wmp/    # Woman's Mysteries of a Primitive People Index [21 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/afr/xft/    # Xhosa Folk-lore Index [41 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/afr/yl/    # Yoruba Legends - Index [45 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/afr/yor/    # Yoruba-Speaking Peoples Index [15 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/alc/antimony.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/alc/arr/    # Alchemy Rediscovered and Restored Index [30 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/alc/catena1.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/alc/coelum.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/alc/emerald.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/alc/emerglor.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/alc/eudoxus.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/alc/freher.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/alc/goldtrac.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/alc/harcanum.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/alc/hermmuse/    # Hermetic Museum Main Index [1 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/alc/hm1/    # The Hermetic Museum, Vol. I Index [17 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/alc/hm2/    # The Hermetic Museum, Vol. II Index [17 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/alc/hortulan.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/alc/img/    #  [0 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/alc/kellystn.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/alc/maryprof.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/alc/mass.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/alc/mirror.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/alc/paracel1.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/alc/paracel2.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/alc/paracel3.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/alc/philadel.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/alc/rbacon2.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/alc/tschoudy.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/alc/turba.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/alc/turba2.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/ame/911/    # 9/11/2001 at sacred-texts.com [46 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/ame/amish/    # The Amish, by A.M. Aurand [1938] Index [18 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/ame/cig/    # Coffee in the Gourd Index [18 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/ame/elpg/    # Early Life of the Pennsylvania Germans Index [8 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/ame/fpg/    # Folk-Lore of the Pennsylvania Germans Index [4 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/ame/lol/    # Myths and Legends of our Own Land Index [268 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/ame/pow/    # Pow-Wows Index [173 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/ame/row/    # The Realness of Witchcraft in America Index [12 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/ane/adapa.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/ane/beheb.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/ane/chad/    # The Chaldean Account of the Deluge Index [2 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/ane/enuma.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/ane/eog/    # The Epic of Gilgamish Index [17 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/ane/gilgdelu.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/ane/ham/    # The Code of Hammurabi Index [10 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/ane/hamurabi.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/ane/iai/    # Ishtar and Izdubar Index [52 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/ane/ishtar.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/ane/mba/    # Myths of Babylon and Assyria Index [34 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/ane/rbaa.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/ane/seven.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/ane/stc/    # The Seven Tablets of Creation Index [17 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/ane/sum/    # Sumerian Mythology Index [14 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/aor/bacon/    # Roger Bacon [2 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/aor/bruno/    # Giordano Bruno [20 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/aor/darrow/    # Clarence Darrow on Religion [4 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/aor/darwin/    # Works of Charles Darwin [72 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/aor/dv/    # The Literary Works of Da Vinci Index [1774 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/aor/einstein/    # Albert Einstein on Religion [4 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/aor/ing/    # The Dresden Edition of the Works of Robert G. Ingersoll [93 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/aor/paine/    # Works of Thomas Paine [61 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/aor/twain/    # Mark Twain on Religion [6 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/asia/alp/    # Armenian Legends and Poems Index [99 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/asia/cm/    # Chuchee Mythology - Index [63 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/asia/flhl/    # Folk-lore of the Holy Land Index [44 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/asia/ftft/    # Forty-four Turkish Fairy Tales Index [50 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/asia/geft/    # Georgian Folk Tales Index [44 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/asia/jss/    # A Journey in Southern Siberia Index [33 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/asia/kort/    # Koryak Texts Index [33 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/asia/mps/    # The Man in the Panther's Skin Index [58 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/asia/odpr/    # Origins of the Druze People and Religion Index [22 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/asia/pfs/    # Philippine Folklore Stories Index [18 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/asia/pft/    # Philippine Folk Tales Index [70 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/asia/rsv/    # The Religions of South Vietnam in Faith and Fact Index [43 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/asia/rty/    # An Inquiry into the Religious Tenets of the Yezeedes Index [3 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/asia/sby/    # Sacred Books and Traditions of the Yezidiz Index [48 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/asia/tai/    # Myths and Legends of The Andamans Index [3 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/asia/tes/    # Tales of Eastern Siberia Index [86 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/asia/tft/    # Tibetan Folk Tales Index [55 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/astro/aia/    # Introduction to Astrology Index [49 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/astro/argr/    # Astrology and Religion Among the Greeks and Romans Index [14 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/astro/how/    # Harmonies of the World Index [14 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/astro/ml/    # Moon Lore Index [23 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/astro/ptb/    # Ptolemy's Tetrabiblos Index [80 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/astro/slaa/    # Sun Lore of All Ages Index [17 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/atl/ataw/    # Atlantis, the Antediluvian World Index [43 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/atl/critias.txt
+~/Documents/Collections/SacredTexts/Sacred Texts 7/atl/dtp/    # A Dweller on Two Planets index [57 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/atl/dzyan/    #  [1 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/atl/hif/    # How I Found The Lost Atlantis Index [10 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/atl/rag/    # Ragnarok: The Age of Fire and Gravel Index [37 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/atl/soa/    # The Story of Atlantis Index [42 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/atl/ssm/    # Sacred Symbols of Mu Index [16 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/atl/tll/    # The Lost Lemuria Index [27 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/atl/vril/    # Vril, The Power of the Coming Race Index [30 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/aus/alt/    # Australian Legendary Tales Index [38 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/aus/awa/    # The Aborigines of Western Australia Index [23 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/aus/cat/    #  [1 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/aus/mla/    # Some Myths and Legends of the Australian Aborigines Index [23 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/aus/ntca/    # The Native Tribes of North Central Australia Index [29 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/aus/ntna/    # Native Tribes of the Northern Territory of Australia Index [19 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/aus/peck/    # Australian Legends Index [40 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/aus/tet/    # The Euahlayi Tribe Index [21 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/bhi/abdulbaha/    #  [13 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/bhi/aqdas.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/bhi/bab/    #  [1 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/bhi/bahaullah/    #  [9 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/bhi/cnote.txt
+~/Documents/Collections/SacredTexts/Sacred Texts 7/bhi/comp/    #  [7 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/bhi/esw.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/bhi/format.txt
+~/Documents/Collections/SacredTexts/Sacred Texts 7/bhi/hoj/    #  [1 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/bhi/iqa.htm
+~/Documents/Collections/SacredTexts/Sacred Texts 7/bhi/other/    #  [5 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/bhi/shogi/    #  [15 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/bib/apo/    # The Apocrypha Index [191 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/bib/bap/    # Biblical Antiquities of Philo Index [82 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/bib/boe/    # Book of Enoch Index [115 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/bib/cv/    # Bible--Critical Views [61 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/bib/ebd/    # Easton's Bible Dictionary [398 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/bib/fbe/    # Forgotten Books of Eden Index [298 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/bib/gnt/    # Greek New Testament Index [288 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/bib/jps/    # Tanach (JPS) Index [98 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/bib/jub/    # Book of Jubilees Index [90 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/bib/kjv/    # King James Version Index [1256 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/bib/log/    # The Legends of Genesis Index [11 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/bib/maps/    # Bible Maps Index [2 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/bib/osrc/    # Bible Data Files [1 pages]
+~/Documents/Collections/SacredTexts/Sacred Texts 7/bib/poly/    # Polyglot Bible chapter pages in several languages, 10362 files: NOT English prose
+~/Documents/Collections/SacredTexts/Sacred Texts 7/bib/sepnote.htm
