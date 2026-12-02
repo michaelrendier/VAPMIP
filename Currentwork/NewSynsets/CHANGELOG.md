@@ -8,3 +8,4 @@
 - `ingest_pilot.py`: full cycle with replay check (byte-identical). `granularity.py`: reading-level scale.
 - README, NOTEPAD, TODO, CHANGELOG, `.gitignore`.
 - (later) `exposure_usage_stats.py`, `astro_exposure.py`: exposure/usage statistics; NOTEPAD, TODO updated. Fixed: domain-owned rule echoed domain size.
+- 2026-12-02 `frame_lab.py`: fixed vs dynamic frames, pathway-word domain test, seven-strut independence (Brown corpus). Failed measure kept in NOTEPAD (exact-pattern precision).

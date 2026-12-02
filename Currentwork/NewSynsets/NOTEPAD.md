@@ -1,5 +1,25 @@
 # NewSynsets NOTEPAD (newest first)
 
+## 2026-12-02: which sentence-frame method? (frame_lab.py, out/frame_lab.json; Brown corpus, hand-tagged, independent of this repo; train/test split by document; monad3_c.bin untouched)
+Cody's rules for this step: pathway words point into sub-domains of context ("is a" shrinks the neighbourhood); Tone, Tense, Conjugation, phonetics, semantics, usage, granularity = seven struts, ideally two orthogonal functions each; dynamic on-the-fly frames preferred, fixed ones to be tried too; Hands is updateable (the non-updateable setting was only to protect the first bins).
+**EXP1, frames (short sentences, 4-8 symbols; learned = dissertation-like 243 held-out, fiction = narrative-like 640):**
+| generator | coverage of real held-out sentences (learned / fiction) | every 3-class window attested in held-out text | next-class bits/symbol (learned / fiction) |
+|---|---|---|---|
+| FIXED: the 3 frames of ptol.c | 0.4 % / 0.8 % | 100 % | n/a |
+| G0 chain on classes | 94 % / 89 % | 94 % / 92 % | 2.579 / 2.708 |
+| G1 state = previous symbol, pathway words by identity | 88 % / 75 % | 95 % / 92 % | 2.493 / 2.601 |
+| G2 last two symbols | 60 % / 40 % | 97 % / 94 % | 2.477 / 2.675 |
+| G3 G1 + semantic field of last content word | 61 % / 45 % | 93 % / 91 % | 2.577 / 2.717 |
+| null: random classes | - | 21 % / 21 % | - |
+- Fixed frames are always well formed and match about 1 real short sentence in 150. Dynamic chains keep 91-97 % well-formed windows (null 21 %) and cover 40-94 %.
+- Keeping the identity of the pathway word (G1) beats class-only (G0): -0.085 and -0.107 bits per symbol (3-4 %). Two-symbol state (G2) is the best-formed but coverage falls (sparse). Adding the content word's field to the frame state (G3) is WORSE than G1 at this corpus size (2.5 k states vs 225): the semantic domain does not belong in the frame model; it belongs in the word choice (EXP2).
+- The first 'precision' measure (exact class-pattern attested) was abandoned: the held-out set has 231-600 distinct patterns, so any correct generator scores ~1 %. Kept in the notes as a failed measure; the trigram window measure replaced it.
+- Recommendation from this test: dynamic generation, state = last pathway word (G1), falling back to class state (G0) when unseen; use G2 only where its state was seen. Keep the three fixed frames as a fallback for short answers and as a regression baseline.
+**EXP2, do pathway words point into a semantic domain?** I(next content word's lexname ; connector | last content word's lexname): real 0.77 bits vs permutation null 0.49 (max 0.50); learned 0.83 vs 0.57; fiction 1.09 vs 0.87. Excess over null 0.22-0.27 bits. 'to' leads to verb fields (social, communication, cognition, motion). After is/was + a/an (415 cases): the next content word is an adjective 43 % of the time (all connectors: 16 %).
+**EXP3, are the seven struts independent?** (7,000 Brown sentences; normalised mutual information, null ~0.001)
+tense x conjugation 0.85 (one function, two readouts); phonetics x usage 0.21; phonetics x granularity 0.21 (shared syllable count: FK grade is built from syllables, so this one is by construction); usage x granularity 0.17; conjugation x usage 0.14; tense x usage 0.12; everything involving tone <= 0.02; semantics x anything <= 0.05.
+- Tone and semantics are independent of the rest. Tense and conjugation are NOT two orthogonal functions: they are one rule-based strut. Phonetics and granularity overlap through syllables. Usage is only a genre proxy here.
+
 ## 2026-12-01 (later): exposure (dissertation) and usage (narrative) statistics (exposure_usage_stats.py, astro_exposure.py; out/exposure_usage.json)
 Cody's definitions: dissertation weight = HOW MANY TIMES the word has been read/seen; narrative weight = HOW OFTEN the writer USES it. Also decided: pooled reading level; monad3_c.bin untouched (only the daemon); defined edges in, neighbourhood vectors out.
 - **Exposure (dissertation sample, 1.20 M tokens, 102 docs):** 44,252 types; 17,368 seen once (39 %); 26,884 twice or more; 8,925 >=10; 1,463 >=100; 121 >=1,000; 10 >=10,000. Top 100 types = 43.6 % of tokens, top 1,000 = 69.7 %, top 10,000 = 93.7 %. Types in >=10 documents: 4,561.

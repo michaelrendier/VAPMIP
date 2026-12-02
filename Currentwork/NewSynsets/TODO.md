@@ -28,3 +28,9 @@
 - [ ] Neighbourhood vectors + sense disambiguation from text searches (Cody: output side; "where the context is flowing, what shape it fits into").
 - [ ] Archaic/dialect tokens tagged by the register of the text that carries them.
 - [ ] Reading-level scale is pooled (decided); remove the per-register option from granularity.py notes.
+
+## Added 2026-12-02
+- [ ] Frame model G1 with back-off to G0 inside a lab generator that fills words (WordNet.bin senses), then test full sentences.
+- [ ] Triples (sense, connector, next content) counted in WordNet.bin: E per sense; the connector-conditioned neighbourhood.
+- [ ] Decide the seven struts' paired functions (tense+conjugation = one strut; phonetics vs granularity share syllables). Tone with VADER and phonetics with CMUdict are instruments only.
+- [ ] Re-test EXP1 with a bigger tagged corpus than Brown (G3 is sparse at 1 M words).
