@@ -21,3 +21,10 @@
 - [ ] Journal size: usage batches are 13 MB for 2.7 M tokens; plan for 0.5 GB at 100 M tokens (compress / roll over).
 - [ ] Write learned rows to a COPY of `monad3_c.bin` (`live_vocabulary.repack_monad3c`), reload in `ptol`, check `ptol -M word` shows the new gamma.
 - [ ] Reading level confounds register with difficulty (use = 8.5 narrative, 12.8 dissertation). Decide whether the scale is per register.
+
+## Added 2026-12-01 (later)
+- [ ] Store usage per WRITER (own writing vs each author) so "how often do I use this word" is a rate for one voice; own corpus needs to grow (29.6 k tokens now).
+- [ ] Exposure = non-saturating counts + document spread per domain (domain tags: philosophy, practical, ...). Add a dust/astro reading corpus if Cody wants the Brian May case measured.
+- [ ] Neighbourhood vectors + sense disambiguation from text searches (Cody: output side; "where the context is flowing, what shape it fits into").
+- [ ] Archaic/dialect tokens tagged by the register of the text that carries them.
+- [ ] Reading-level scale is pooled (decided); remove the per-register option from granularity.py notes.

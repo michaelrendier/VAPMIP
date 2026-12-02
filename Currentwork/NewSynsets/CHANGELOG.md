@@ -7,3 +7,4 @@
 - `typo_variants.py` + tests. Found and fixed in the pilot: WordNet has no closed-class words (every "the" looked like a typo); contractions mapped wrongly (don't -> don); archaic/foreign tokens "corrected" (thee -> the) -> document-spread rule.
 - `ingest_pilot.py`: full cycle with replay check (byte-identical). `granularity.py`: reading-level scale.
 - README, NOTEPAD, TODO, CHANGELOG, `.gitignore`.
+- (later) `exposure_usage_stats.py`, `astro_exposure.py`: exposure/usage statistics; NOTEPAD, TODO updated. Fixed: domain-owned rule echoed domain size.

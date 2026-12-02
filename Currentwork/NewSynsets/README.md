@@ -25,6 +25,7 @@
 | `typo_variants.py`, `typo_pilot.py` | keyboard-neighbour typo model (US QWERTY), variants (inflection, UK/US, hyphen, contraction), unplaced |
 | `ingest_pilot.py` | the whole cycle on the samples into `WordNet.pilot.bin`, with the replay check |
 | `granularity.py` | reading-level scale and `best_way_to_say` |
+| `exposure_usage_stats.py`, `astro_exposure.py` | exposure (dissertation: times seen) and usage (narrative: rate per million) statistics |
 | `tests/` | pytest: store (T1–T8), typo/variants (K, V, F) |
 
 **Not committed** (`.gitignore`): `*.bin`, `*.journal.jsonl`, `samples/` (copyrighted text from `~/Documents`), `out/`. The scripts that make them are committed.
