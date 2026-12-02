@@ -81,3 +81,26 @@ Definitions: offset φ in radians, gate = e^(iφ). **Reading A** (the records, `
 Step ratios between strata: V₁/V₀ = 2; **V₂/V₁ = V₄/V₂ = π/2 exactly** (the Phase 8 claim "R→C = C→H = π/2", confirmed by arithmetic: 0 and 2e-31); V₈/V₄ = π²/12 = 0.8225 (not π/2); V₁₆/V₈ = 0.05798; V₂₄/V₁₆ = 0.0082; V_n/V_(n−2) = 2π/n for n = 2…24 (2e-31). φ_ZD = V₂₄ − V₁₆ = −0.233401 rad, gate 0.9729 − 0.2313i.
 
 Limits: "the phase offset of a point/line/triangle/sphere" is not a standard-maths notion; the table gives three readings and says which row belongs to which. Reading A treats a volume as an angle (an arena choice: radians); Reading B is standard; the hyperbolic row is cited, not computed.
+
+## Addendum B: is the phase operator an orthogonal model? Offset and gate as two depictions of one object (Cody; predictions O1–O8 and follow-ups F1–F3 committed before their runs; `phase_orthogonality.py`, `phase_orthogonality_followup.py`; outputs beside this page; :CALCULATED)
+
+The object: G_φ = exp(φJ), J² = −1. Offset φ ∈ ℝ (Lie-algebra coordinate); gate e^(iφ) (group element). "Orthogonal" tested in seven senses.
+
+| id | sense | result | verdict |
+|---|---|---|---|
+| O1 | velocity ⟂ position: Re(ḡ·dg/dφ) = 0; arena direction ⟂ phase direction (∇ln\|z\| · ∇arg z = 0) | 0.0; 1.3e-9 | the identity holds. **Tolerance missed as registered** (1e-12): the second check used central differences at h = 1e-6, whose noise floor is about 1e-9; analytically ∇u = (x,y)/\|z\|², ∇θ = (−y,x)/\|z\|², dot product 0 |
+| O2 | matrix orthogonality | plane: GᵀG − I ≤ 2.2e-16, Jᵀ = −J, J² = −I. Tower, defect max over φ: e₁ **0.000**; random imaginary **0.513**; zero divisor **1.000**. At φ = 0 and **φ = π (the SIGN gate) the defect is 0 for all three** (≤ 1.5e-32); at π/2: 0.000, 0.513, 1.000 | as predicted |
+| O3 | information: gate = offset mod 2π | log(e^(iφ)) − iφ = −2πi·n(φ), error 1.1e-16 over 3001 φ: the gate loses exactly the integer winding. Unwrapping a sampled path from its gates: step 3.0 error 3e-12; **step 3.3 (> π) aliased, error 2507** | as predicted |
+| O4 | characters | ⟨e^(inφ), e^(imφ)⟩ = 2πδ_nm (5.2e-16); ∫cos·sin = 0 | as predicted |
+| O5 | Hilbert–Schmidt | plane: tr(G_aᵀG_b) = 2cos(a−b) (2.2e-16); Gram of I, J, −I, −J: I ⟂ J, I ⟂ −J, J ⟂ −I. **Tower: tr(L_aᵀL_b)/16 = cos(a−b) for all three directions** (1.1e-16, 1.4e-16, 1.4e-16) | plane as predicted; **tower prediction failed** (I predicted the zero-divisor and random directions would deviate by > 1e-3): F3 explains it |
+| O6 | critical line: arg ζ(½+it) against −θ(t) | **registered relation failed** (nπ; worst 3.14) because I omitted the initial sign: ζ(½) = −1.46 < 0. Corrected (F1): arg ζ(½+it_n) − (−θ(t_n)) = (n+1)π (mod 2π) at the midpoints between zeros n and n+1, n = 1..29, error 1.3e-29 | prediction failed as registered; corrected relation holds |
+| O7 | homomorphism, element level | e^(0.7u)e^(0.5u) = e^(1.2u) to 1.6e-16 (e₁), 1.6e-16 (random), 1.1e-16 (zero divisor) | as predicted |
+| O8 | arena changer | AᵀA = λ²I (0.0); [A, G_φ] = 0.0 | as predicted (conformal and commuting) |
+| F2 | defect law | L_u is skew-symmetric (0.0) in every direction; **sv(G(φ))² = 1 + sin²φ (s² − 1)**, s the singular values of L_u, to 1.1e-15 / 1.3e-15 / 2.2e-16. Zero divisor: s ∈ {0, 1, √2} (min 0.0000, max 1.4142) so sv(G) ∈ {\|cos φ\|, 1, √(1 + sin²φ)}; random: s ∈ [0.4370, 1.3450]; e₁: s = 1 | as predicted |
+| F3 | HS blind to the defect | tr(LᵀL) = 16.000000000000 for every unit direction | as predicted |
+
+### What it says
+* **The phase operator is an orthogonal model where the algebra is a composition algebra** (ℝ, ℂ, ℍ, 𝕆): G_φ ∈ SO(n), generator skew and orthogonal, the offset–gate relation is a rotation. Orthogonality shows up in four independent senses at once: velocity ⟂ position, orthogonal matrix, orthogonal characters e^(inφ), HS-orthogonal gates a quarter turn apart.
+* **Offset and gate are not independent.** The gate is the offset modulo 2π; what the gate loses is the winding number, and a sampled path is recovered from its gates only while each step is below π. They are one object in two coordinates: the Lie-algebra coordinate and the group element (exp and its multivalued log).
+* **They see different things.** On the critical line the gate ζ/|ζ| carries a sign flip at every zero, the smooth offset −θ(t) does not: arg ζ = −θ(t) + (n+1)π after n zeros (F1).
+* **In the tower the orthogonality fails only pointwise, and by a law.** The defect is sin²φ·(L_uᵀL_u − I): zero for a composition unit, and for a zero divisor it contracts the 4-dimensional kernel by \|cos φ\| and stretches another part to √(1 + sin²φ). The SIGN gate (φ = π, G = −I) is orthogonal in every jurisdiction. The HS inner product is blind to the defect (tr LᵀL = 16 always), so the relation between gates, ⟨G_a, G_b⟩ = cos(a−b), survives where pointwise orthogonality does not.

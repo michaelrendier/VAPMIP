@@ -1,0 +1,17 @@
+O1  max |Re(conj(g) dg/dphi)| over 2001 phi: 0.0e+00;  max |<grad u, grad theta>| |z|^2 over 1,000 random z (finite differences, h = 1e-6): 1.3e-09
+O2  2x2: max |G^T G - I| over 200 phi = 2.2e-16;  |J^T + J| = 0e+00;  |J^2 + I| = 0e+00
+    tower, e1 (control): defect at phi = 0: 0.0e+00;  at pi/4: 0.000;  at pi/2: 0.000;  at pi (SIGN gate): 0.0e+00;  at 3pi/2: 0.000;  max over 200 phi: 0.000
+    tower, random imaginary: defect at phi = 0: 0.0e+00;  at pi/4: 0.257;  at pi/2: 0.513;  at pi (SIGN gate): 7.8e-33;  at 3pi/2: 0.513;  max over 200 phi: 0.513
+    tower, zero-divisor: defect at phi = 0: 0.0e+00;  at pi/4: 0.500;  at pi/2: 1.000;  at pi (SIGN gate): 1.5e-32;  at 3pi/2: 1.000;  max over 200 phi: 1.000
+O3  log(exp(i phi)) - i phi + 2 pi n(phi): max |.| = 1.1e-16 over 3001 phi in [-30, 30]  (the gate keeps phi mod 2 pi; the integer winding n is what it loses)
+    unwrapping a sampled path from its gates: step 0.5: error 1.4e-13; step 3.0 (< pi): 3.0e-12; step 3.3 (> pi): 2506.99 (aliased)
+O4  max |<e^(in phi), e^(im phi)> - 2 pi delta| for n, m in -5..5: 5.2e-16;  int cos sin dphi = 0.0e+00
+O5  2x2: max |tr(G_a^T G_b) - 2 cos(a - b)| = 2.2e-16;  Gram matrix of I, J, -I, -J (HS): [[2.0, 0.0, -2.0, 0.0], [0.0, 2.0, 0.0, -2.0], [-2.0, 0.0, 2.0, 0.0], [0.0, -2.0, 0.0, 2.0]]
+    tower, e1 (control): max |tr(L_a^T L_b)/16 - cos(a - b)| over 5 pairs = 1.11e-16
+    tower, random imaginary: max |tr(L_a^T L_b)/16 - cos(a - b)| over 5 pairs = 1.42e-16
+    tower, zero-divisor: max |tr(L_a^T L_b)/16 - cos(a - b)| over 5 pairs = 1.42e-16
+O6  midpoints t_n between the first 30 zeros: max |arg zeta(1/2 + i t_n) - (-theta(t_n)) - n pi| (mod 2 pi) = 3.14;  e.g. n = 1, t = 17.5784: arg zeta = 0.138448, -theta = 0.138448, difference 0.000000 (pi = 3.141593);  n = 2, t = 23.0164: difference 3.141593 (2 pi = 6.283185 ~ 0 mod 2 pi)
+O7  element law, e1 (control): |e^(0.7u) e^(0.5u) - e^(1.2u)| = 1.6e-16
+O7  element law, random imaginary: |e^(0.7u) e^(0.5u) - e^(1.2u)| = 1.6e-16
+O7  element law, zero-divisor: |e^(0.7u) e^(0.5u) - e^(1.2u)| = 1.1e-16
+O8  arena changer: |A^T A - lambda^2 I| = 0.0e+00;  [A, G_phi] = 0.0e+00

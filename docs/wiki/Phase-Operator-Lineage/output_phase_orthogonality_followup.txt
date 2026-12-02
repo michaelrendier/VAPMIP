@@ -1,0 +1,7 @@
+F1  n = 1..29: max |arg zeta + theta - (n+1) pi| (mod 2 pi) = 1.26e-29
+F2  e1: |L_u^T + L_u| = 0.0e+00;  max |sv(G)^2 - (1 + sin^2 phi (s^2 - 1))| over four phi = 2.2e-16;  singular values of L_u: min 1.0000, max 1.0000
+F3  e1: tr(L_u^T L_u) = 16.000000000000
+F2  random imaginary: |L_u^T + L_u| = 0.0e+00;  max |sv(G)^2 - (1 + sin^2 phi (s^2 - 1))| over four phi = 1.1e-15;  singular values of L_u: min 0.4370, max 1.3450
+F3  random imaginary: tr(L_u^T L_u) = 16.000000000000
+F2  zero-divisor: |L_u^T + L_u| = 0.0e+00;  max |sv(G)^2 - (1 + sin^2 phi (s^2 - 1))| over four phi = 1.3e-15;  singular values of L_u: min 0.0000, max 1.4142
+F3  zero-divisor: tr(L_u^T L_u) = 16.000000000000
