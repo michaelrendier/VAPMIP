@@ -1,0 +1,21 @@
+L1  log-polar ASS maps against the complex-plane maps over 10,000 z: gate 2.4e-15  arena 7.4e-15  inversion 4.4e-14;   control (the wrong reading: circle inversion compared with the holomorphic z -> R^2/z): max difference 38.06
+L2  max errors over 10,000 z:  I G I = G 1.8e-15;   G A = A G 4.0e-15;   I A_s I = A_(1/s) 5.0e-16;   holomorphic inversion: G_phi -> G_(-phi) 1.8e-15
+L3 diagnosis: ASS.ADD / ASS.SCALE cast to float, so the third comparison above is float-vs-float: lhs.add = 1.2857142857142856, rhs.add = 1.2857142857142858 (difference 2.2e-16); with the exact constructors ASS(add, scale, sign):
+    SCALE(s) ADD(a) = ADD(s a) SCALE(s) with Fractions: True  (add = 9/7, scale = 3)
+L3  exact (Fraction) ASS relations:  SIGN ADD(a) SIGN^-1 = ADD(-a): True;  I_u ADD(a) I_u^-1 = ADD(-a): True;  SCALE(s) ADD(a) = ADD(s a) SCALE(s): False
+L4  gate exp(i phi_ZD): radians 0.972885400882-0.231287692606j, turns 0.972885400882-0.231287692606j, half-turns 0.972885400882-0.231287692606j;  max difference 0.0e+00;  offset: -0.233401 rad = -0.037147 turns = -0.074294 half-turns
+L5  circle toolset: pi-unit circles:  Add: circumference = pi -> r = 0.500000, lattice (a,b) = (-1.0, 0);  Scale: area = pi -> r = 1.000000, lattice (a,b) = (0.0, 0);  Sign: diameter = pi -> r = 1.570796, lattice (a,b) = (-1.0, 1)
+    six named arenas -> radii and lattice vectors: diameter 1: r = 0.500000 (-1.0, 0); diameter pi: r = 1.570796 (-1.0, 1); radius 1: r = 1.000000 (0.0, 0); radius pi: r = 3.141593 (0.0, 1); circumference 1: r = 0.159155 (-1.0, -1); circumference pi: r = 0.500000 (-1.0, 0);  distinct circles: 5
+L6  two reflections (mirror angles 0 and 0.35): max |R R - Rot(0.7)| = 0.0e+00;  det gate = 1.000000;  det arena (s=3.0) = 9.0;  nullity of (gate - I) = 0;  nullity of (arena - I) = 0;  inversion fixes |z| = R: max |I z - z| = 2.8e-16
+L7  matrix_flow classes: J (phase generator): centre; aI, a = 1 (arena generator): star; aI + bJ, a = 0.3, b = 1: unstable spiral; boost K: saddle
+L8  s = (0.5+14.134725j): V_s(lambda r)/V_s(r) with lambda = 2.5: modulus 1.581138830084 (lambda^sigma = 1.581138830084), phase 0.385146900731 (t ln lambda mod 2 pi = 0.385146900731)
+    arena change at dimension s = lambda^sigma * gate G_(t ln lambda): |ratio - that| = 8.1e-16
+    log plane w = ln z:  max |J A_lambda J^-1 - G_(ln lambda)| = 0.0e+00;  max |J J w + w| = 0.0e+00  (J^2 = -1: the point reflection, the SIGN)
+
+L9  tower: G(phi) = L_(cos phi + sin phi u); phi = 0.7, psi = 0.5
+    e1 (control, octonion unit):  |u u + 1| = 0.0e+00;  element law |e^(0.7u) e^(0.5u) - e^(1.2u)| = 1.6e-16;  orthogonality defect 2.08e-17;  operator group-law defect 1.11e-16;  |L_u^2 + I| = 0.00e+00;  rank at phi = pi/2: 16;  singular values equal to |cos 0.7| = 0.7648: 0;  [L_3, G] = 0.0e+00
+        singular values of G(0.7): min 1.0000, max 1.0000, distinct (rounded 4): [np.float64(1.0)]
+    random unit pure-imaginary:  |u u + 1| = 1.2e-16;  element law |e^(0.7u) e^(0.5u) - e^(1.2u)| = 1.6e-16;  orthogonality defect 2.61e-01;  operator group-law defect 1.94e-01;  |L_u^2 + I| = 6.29e-01;  rank at phi = pi/2: 16;  singular values equal to |cos 0.7| = 0.7648: 0;  [L_3, G] = 0.0e+00
+        singular values of G(0.7): min 0.7689, max 1.1869, distinct (rounded 4): [np.float64(0.7689), np.float64(1.0), np.float64(1.1869)]
+    zero-divisor direction (e1+e10)/sqrt2:  |u u + 1| = 2.2e-16;  element law |e^(0.7u) e^(0.5u) - e^(1.2u)| = 1.1e-16;  orthogonality defect 4.15e-01;  operator group-law defect 3.09e-01;  |L_u^2 + I| = 1.00e+00;  rank at phi = pi/2: 12;  singular values equal to |cos 0.7| = 0.7648: 4;  [L_3, G] = 0.0e+00
+        singular values of G(0.7): min 0.7648, max 1.1895, distinct (rounded 4): [np.float64(0.7648), np.float64(1.0), np.float64(1.1895)]

@@ -24,6 +24,30 @@
 
 Nothing is fitted. A prediction that lands is rerun with its control (L9's control is û = e₁; L1's is a deliberately wrong inversion with a flipped θ).
 
-## Results
+## Results (run 2026-12-02; `phase_operator_lineage.py`, raw output `output_phase_operator_lineage.txt`; :CALCULATED)
 
-*(not yet run)*
+| id | predicted | result | verdict |
+|---|---|---|---|
+| L1 | log-polar ASS maps = plane maps to 1e-12 | gate 2.4e-15, arena 7.4e-15, inversion 4.4e-14; control (wrong reading, holomorphic inversion) differs by 38.06 | as predicted |
+| L2 | I commutes with G; I A_s I = A_(1/s); holomorphic inversion flips G; G A = A G | 1.8e-15, 5.0e-16, 1.8e-15, 4.0e-15 | as predicted |
+| L3 | three exact ASS relations | first two **True**; the third printed **False**: `ASS.ADD` and `ASS.SCALE` cast their arguments to float, so the comparison was float against float (add 1.2857142857142856 against 1.2857142857142858); with the exact constructors `ASS(add, scale, sign)` it is **True** (add 9/7, scale 3) | prediction failed as registered; cause is the float cast in the two class constructors (a nuance of the engine, not the maths); failure kept |
+| L4 | gate invariant; offset scales with the arena | gate identical (difference 0); −0.233401 rad = −0.037147 turns = −0.074294 half-turns | as predicted |
+| L5 | lattice (−1,0), (0,0), (−1,1); 5 distinct circles | Add (C = π): r = ½ (−1,0); Scale (A = π): r = 1 (0,0); Sign (d = π): r = π/2 (−1,1); six named arenas, 5 distinct circles (C = π is d = 1) | as predicted |
+| L6 | rotation = 2 reflections; det; fixed sets | 0.0; det gate +1, det arena 9 (s = 3); nullities 0, 0; inversion fixes the circle to 2.8e-16 | as predicted |
+| L7 | centre / star / unstable spiral / saddle | J: centre; aI: star; aI + bJ: unstable spiral; K: saddle | as predicted |
+| L8 | the scalar phase scaling function | at s = ½ + 14.134725 i, λ = 2.5: V_s(λr)/V_s(r) has modulus 1.581138830084 (= λ^½) and phase 0.385146900731 (= t ln λ mod 2π); \|ratio − λ^σ G_(t ln λ)\| = 8e-16; in the log plane J A_λ J⁻¹ = G_(ln λ) exactly (0.0) and J² = −1 (0.0) | as predicted |
+| L9 | tower | **e₁ (control):** orthogonality defect 2e-17, operator group law 1e-16, L_û² = −I, all singular values 1. **Random û:** defect 0.261, group-law defect 0.194, \|L_û² + I\| 0.629, singular values 0.7689…1.1869. **Zero-divisor û:** defect 0.415, group-law defect 0.309, \|L_û² + I\| 1.0, **exactly 4 singular values = \|cos 0.7\| = 0.7648**, rank 12 at φ = π/2, singular values 0.7648…1.1895. Element law e^(φû)e^(ψû) = e^((φ+ψ)û) holds to 1.6e-16 in all three; real-scalar commutation 0 in all | as predicted |
+
+### Report (skill §9)
+
+| operation | tier | descends from | status |
+|---|---|---|---|
+| arena changer A_λ (r → λr) | 0: SCALE; in u = ln r it is ADD(ln λ) | SCALE | irreducible (L1, L3) |
+| phase operator G_φ (z → e^(iφ) z) | 1: ROTATE = ADD(φ) on θ; two REFLECTs in the plane; **= J · A_(e^φ) · J⁻¹ in the log plane** | ADD on θ; REFLECT∘REFLECT; SCALE turned by J | derived (L1, L6, L8) |
+| quarter turn J (w → iw) | 1: J² = −1 = SIGN (point reflection in (u, θ)) | SIGN, REFLECT | derived (L8, L6) |
+| circle inversion I_R | 1: REFLECT in u (mirror u = ln R), θ untouched | SIGN∘ADD on u | derived (L1, L2) |
+| phase operator in the tower, G(φ) = cI + s L_û | operator ADD of SCALEd operators | SCALE, ADD (composed), then the sedenion table | derived; **not an isometry** outside ℝ, ℂ, ℍ, 𝕆 (L9) |
+
+**Scalar scaling and phase scaling functions.** The scalar scaling function is λ ↦ λ^s with V_s the normalising constant (the unit ball's volume): V(λr) = λ^s V(r). Continued to complex dimension s = σ + it the same function has modulus λ^σ and **phase t·ln λ** (L8): the scalar phase scaling function. So the arena changer at an imaginary dimension *is* a phase gate, G_(t ln λ), and the phase operator is the arena changer turned by the quarter turn J in the log plane. The offset of the normalising constant itself on the critical line is arg V_(½+it) = −θ(t) − arctan(2t) (Addendum D of `Alpha-NN-Error-Check.md`).
+
+**Emergence check (§5).** The signature "a quantity that changes length where only isometries were in play" fires in the tower (L9: singular values 0.7648…1.1895 for a zero-divisor direction; the same loss appears for a generic imaginary direction, so it is the sedenions' failure of alternativity, not zero divisors alone). It does not need a new generator: G(φ) = c I + s L_û is built from SCALE and ADD of operators (a branch, not a graft). The zero-divisor-specific part: the 4-dimensional annihilator is contracted by exactly |cos φ|, the arena changer acting inside the phase operator on the kernel. **No new generator required.**
