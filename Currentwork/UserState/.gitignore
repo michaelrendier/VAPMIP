@@ -8,3 +8,7 @@ kafka_paras.jsonl
 kafka_raw.jsonl
 kafka_raw.log
 usage_model.joblib
+schocken_paras.jsonl
+schocken_raw.jsonl
+schocken_raw.log
+schocken_paras_v0.jsonl

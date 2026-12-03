@@ -15,7 +15,7 @@ context = large primes, kept in SEPARATE numbers):
   6. separability: LETTER_PRIMES (<=71) disjoint CONTEXT_PRIMES (>71) ->
         spelling_code(w) * context_code(v) factors cleanly into (word, context)
 
-Run:  ../../../ValaQuenta/.venv/bin/python3 semantic_hash_roundtrip.py
+Run:  ../../../../ValaQuenta/.venv/bin/python3 semantic_hash_roundtrip.py
 """
 from __future__ import annotations
 import math
