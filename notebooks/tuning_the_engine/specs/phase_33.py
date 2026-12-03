@@ -50,7 +50,7 @@ L.check("sedenions: norm fails to compose by an O(1) amount (page: 7.196609 on i
 vecs, pairs = zd_vectors(); (ka, kb) = next(iter(pairs))
 x, y = np.array(vecs[ka])/np.sqrt(2), np.array(vecs[kb])/np.sqrt(2)
 L.check("a unit ZD pair has |x|=|y|=1 and |xy|=0: the norm does not compose (the cause the harness comment names)", abs(np.linalg.norm(x) - 1) < 1e-12 and np.linalg.norm(np.array(cd_mul(list(x), list(y)))) < 1e-12)
-import ValaQuenta.modules.box_kite.maths as B
+import ValaQuenta.engines.sedenion_algebra.box_kite.maths as B
 col = B.associator_census(); print(col)
 L.check("seven octahedral chart-bubbles glue only at e₀ and e₈ (box-kite finding, Phase 25)", B.fixed_point_gluing()['orphan_count'] == 2 and str(B.fixed_point_gluing()['indices_in_no_assessor']) == '[0, 8]')"""),
 
@@ -70,7 +70,7 @@ L.check("scale-squared, not scale-invariant: σ_RB grows with r²", abs((2*r_)**
 red = set(range(8, 16)); blue = set(range(8))
 pairs8 = {frozenset((k, k ^ 4)) for k in range(16)}
 L.check("the 8 XOR-4 pairs stay entirely inside RED or BLUE (4 + 4), never straddling bit 3", len(pairs8) == 8 and all(p <= red or p <= blue for p in pairs8) and sum(p <= red for p in pairs8) == 4 and sum(p <= blue for p in pairs8) == 4)
-from ValaQuenta.modules.scale import maths as SM
+from ValaQuenta.engines.foundations.scale import maths as SM
 print([n for n in dir(SM) if "polar" in n.lower()])
 pd = getattr(SM, "polar_decompose", None)
 L.check("the Scale module's own polar_decompose exists (so no new tool was needed)", pd is not None)

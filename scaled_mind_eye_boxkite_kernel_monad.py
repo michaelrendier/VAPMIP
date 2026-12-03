@@ -10,7 +10,7 @@ it a structural constant -- the thing both languages speak."
 Reuse discipline, same as 19D_boxkite_context_monad.py before it: nothing
 here reimplements chart reading, steering, or the fixed-point measure --
 all three already exist, tested, in rotary_rerun_monad.py,
-19D_boxkite_context_monad.py, and ValaQuenta/modules/box_kite/maths.py.
+19D_boxkite_context_monad.py, and ValaQuenta/engines/sedenion_algebra/box_kite/maths.py.
 This file adds exactly one thing: the HUB-ANCHORED FIBER SEQUENCE those
 pieces were missing.
 
@@ -79,7 +79,7 @@ GaugeHands = _19d_gauge.GaugeHands
 GaugeStep = _19d_gauge.GaugeStep
 GaugeSteeringFailed = _19d_gauge.GaugeSteeringFailed
 
-from ValaQuenta.modules.box_kite import maths as bk
+from ValaQuenta.engines.sedenion_algebra.box_kite import maths as bk
 
 
 # ═══════════════════════════════════════════════════════════════════════════

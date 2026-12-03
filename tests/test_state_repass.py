@@ -24,7 +24,7 @@ class Stub:
 def test_slot_labels_come_from_the_box_kite():
     sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), '..'))      # the sibling ValaQuenta checkout
     try:
-        from ValaQuenta.modules.box_kite import maths as B
+        from ValaQuenta.engines.sedenion_algebra.box_kite import maths as B
     except Exception as e: pytest.skip('ValaQuenta checkout not beside this repo: %r' % (e,))
     for a in SR.AXES: assert SR.dark_slot(a) ^ SR.light_slot(a) == 8                          # dark|light of one axis: one edge label
     hub = SR.SLOT[SR.HUB]

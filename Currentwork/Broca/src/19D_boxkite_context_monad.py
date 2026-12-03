@@ -24,7 +24,7 @@ fixed:
   THE MIND'S EYE'S OWN BOX-KITE is the De Marrais object, straight --
   `marrais_boxkite_catalog.txt`, 42 Assessors, 7 struts, PSL(2,7),
   exactly what plain `MindsEye`/`BoxKite` already bind to
-  (`ValaQuenta.modules.box_kite.maths`, no WordNet layer at all). This is
+  (`ValaQuenta.engines.sedenion_algebra.box_kite.maths`, no WordNet layer at all). This is
   the object for SENTENCE CONSTRUCTION as a continuous operation --
   `GaugeEye` extends `MindsEye` directly, NOT `NineteenDMindsEye`. The
   first draft of this file inherited from `NineteenDMindsEye` and dragged
@@ -49,7 +49,7 @@ WHAT'S ACTUALLY NEW:
   docstring already describes the reading contract this needs: "takes
   one instant of the field and says what is simultaneously true across
   it... all of it at once, none of it ordered." `local_curvature()`
-  (ValaQuenta/modules/box_kite/maths.py, ESTABLISHED, not reinvented)
+  (ValaQuenta/engines/sedenion_algebra/box_kite/maths.py, ESTABLISHED, not reinvented)
   is the continuous companion to the existing discrete `is_zero_divisor`
   chart_of() reading -- both read off the SAME live instant, together.
 
@@ -58,7 +58,7 @@ WHAT'S ACTUALLY NEW:
   thing after another." `emit_pathway()` already produces a `path` -- a
   fixed lineage order. `GaugeHands.emit_steered()` produces a path too,
   but walks it by following Gamma's own curvature
-  (ValaQuenta/modules/prime_gauge_field/maths.py, the SAME
+  (ValaQuenta/engines/operators/prime_gauge_field/maths.py, the SAME
   Gamma(s)=(s-1)/(s+1) this session verified exactly as a harmonic
   source-sink field) as a gradient-descent compass -- the continuous-
   operator version of exactly what Hands already does discretely.
@@ -90,8 +90,8 @@ NineteenDContext = _19d.NineteenDContext
 NineteenDMindsEye = _19d.NineteenDMindsEye
 _resolve_vector = _19d._resolve_vector
 
-from ValaQuenta.modules.box_kite import maths as bk
-from ValaQuenta.modules.prime_gauge_field import maths as pgf
+from ValaQuenta.engines.sedenion_algebra.box_kite import maths as bk
+from ValaQuenta.engines.operators.prime_gauge_field import maths as pgf
 
 
 # ═══════════════════════════════════════════════════════════════════════════
@@ -99,7 +99,7 @@ from ValaQuenta.modules.prime_gauge_field import maths as pgf
 # ═══════════════════════════════════════════════════════════════════════════
 class GaugeEye(MindsEye):
     """Extends plain MindsEye directly -- its own BoxKite binding is
-    ALREADY the De Marrais object (ValaQuenta.modules.box_kite.maths),
+    ALREADY the De Marrais object (ValaQuenta.engines.sedenion_algebra.box_kite.maths),
     no WordNet layer involved. Everything MindsEye already does
     (snapshot, lit_struts, evaluate, generations_present) is untouched.
     This adds ONE operation: reading the A-Matrix Basin Windspeed --

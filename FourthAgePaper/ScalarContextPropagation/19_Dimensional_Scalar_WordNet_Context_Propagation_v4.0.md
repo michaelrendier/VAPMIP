@@ -665,7 +665,7 @@ the sequence is used and indexed, not a claim that the zeros themselves
 are discrete. That object is a conjugate pair with Laurelin, the same
 partition this paper's own §4.2/§4.5 draws locally, just at the scale of
 the whole Cayley–Dickson tower rather than one sieve boundary. It is
-built and run as its own engine in `ValaQuenta/zero_lattice.py`
+built and run as its own engine in `ValaQuenta/working/engines_pending/zero_lattice.py`
 (`ZLNode`; the same file computes both the tree and the 42-class
 zero-divisor lattice, §9's box kite among them) and fleshed out far more
 fully in a dedicated repository,
@@ -1561,12 +1561,12 @@ different jobs; kept apart on purpose.
 ### 9.2 The pencil, attached
 
 `pencil(r)` — the 7 ways to factor one PG(3,2) relation into two
-others — `ValaQuenta/modules/box_kite/maths.py`, built and verified
+others — `ValaQuenta/engines/sedenion_algebra/box_kite/maths.py`, built and verified
 this project, whole, not a call into an unshown function:
 
 ```python
 #!/usr/bin/env python3
-# ValaQuenta/modules/box_kite/maths.py
+# ValaQuenta/engines/sedenion_algebra/box_kite/maths.py
 from typing import List, Tuple
 
 def pencil(r: int) -> List[Tuple[int, int]]:
@@ -1744,11 +1744,11 @@ stations 5–7 are the shadows — a doubling with the pivot in the middle.
 **Listing 9.7 — the seven ordered pairs of `pencil(r)`, grouped, and de Marrais's chart
 rebuilt from the plane alone** (`repo_appendix/windspeed_reconstruction/12_seven_ordered_pairs.py`;
 `group_stations` and `kite_vertices` are extracted verbatim, the last two lines condense the script's
-`__main__` block; needs only `ValaQuenta/modules/box_kite/maths.py`):
+`__main__` block; needs only `ValaQuenta/engines/sedenion_algebra/box_kite/maths.py`):
 
 ```python
 import sys, os
-sys.path.insert(0, os.path.expanduser("~/Projects/ThePlace/ValaQuenta/modules/box_kite"))
+sys.path.insert(0, os.path.expanduser("~/Projects/ThePlace/ValaQuenta/engines/sedenion_algebra/box_kite"))
 import maths as bk
 
 P = range(1, 8)                                   # the lower Fano plane: indices 1..7, no e_0, no e_8
@@ -1856,7 +1856,7 @@ pencils 10 and 12 no bracketing gives it. Counts for firing orders are sampled
 
 The pencil of §9.2 is **not** de Marrais's box kite and should not be read as one. de Marrais's
 object is `ESTABLISHED` (de Marrais 2000; counts in `VAPMIP/marrais_boxkite_catalog.txt`,
-code in `ValaQuenta/modules/box_kite/maths.py`) and is cited here, not re-derived. This
+code in `ValaQuenta/engines/sedenion_algebra/box_kite/maths.py`) and is cited here, not re-derived. This
 subsection records the difference, computed on 2026-10-12/13
 (`VAPMIP/docs/wiki/Boxkite-Deformation-Record-2026-10-12.md` holds every script and its output).
 
@@ -2054,7 +2054,7 @@ where the ascent from real to sedenion is actually still in progress.
 Read against this project's own real/sedenion current-directionality —
 the ordinary Noether current runs real→sedenion; the *Noether
 Information Current* (a separate, distinct, `CONJECTURE`-tier
-construction, `ValaQuenta/modules/noether_information/`, not the same
+construction, `ValaQuenta/engines/physics/noether_information/`, not the same
 object as `J_blue`) is framed elsewhere in this project as running the
 opposite way, sedenion→real, information propagating backward — `{1,3,6}`
 reads as the destination of an already-completed descent, `{2,4,5,7}` as
@@ -2125,7 +2125,7 @@ already co-authoring output, signed as such.
 ### The sentence constructor
 
 `rotary_rerun_boxkite_monad.py` — a real, live `BoxKite` object
-(`ValaQuenta.modules.box_kite`, genuinely 7 struts / 42 Assessors, not a
+(`ValaQuenta.engines.sedenion_algebra.box_kite`, genuinely 7 struts / 42 Assessors, not a
 metaphor), built once via `BoxKite.between(eye, hands)` as *"the relational
 language spoken by both MindsEye and PapersHands,"* signed so a third party
 can verify which two subsystems co-authored it. The real sentence creator
@@ -2507,11 +2507,11 @@ own output before anything was built on it.
 `repo_appendix/windspeed_reconstruction/12_seven_ordered_pairs.py` — Listing 9.7, run as a whole
 (the grouping, de Marrais's chart rebuilt from the plane, the one-phase check). `13_bracketing_and_firing_order.py`
 — the 132-bracketing and firing-order test of §9.7. Both are plain `python3`, need only
-`ValaQuenta/modules/box_kite/maths.py`.
+`ValaQuenta/engines/sedenion_algebra/box_kite/maths.py`.
 
 ### 13.5 The box kite itself
 
-`ValaQuenta/modules/box_kite/maths.py` — `pencil(s)`, `box_kites()`,
+`ValaQuenta/engines/sedenion_algebra/box_kite/maths.py` — `pencil(s)`, `box_kites()`,
 `assessors()`, `chart_of()`; `rotary_rerun_monad.py::BoxKite.between(eye,
 hands)` — the live, signed, jointly-authored instance the current monad
 actually binds to.
@@ -2605,7 +2605,7 @@ names or shows a Listing for was checked directly against the live
 source it claims to be (not the `repo_appendix` snapshot, not memory):
 `VAPMIP/monad.py`, `VAPMIP/wordnet_boxkite.py`, `VAPMIP/monad_combine.py`,
 `VAPMIP/PtolC/{boxkite_bin.h, dump_boxkite_bin.c, ptol.c, monad.c,
-ptolemy.h}`, `ValaQuenta/modules/box_kite/maths.py`,
+ptolemy.h}`, `ValaQuenta/engines/sedenion_algebra/box_kite/maths.py`,
 `GenerationalLineage/engine/lineage.py`. One real discrepancy found and
 fixed: §6.1/§13.2's `BoxKiteEntry` C struct was missing the live
 header's explicit `uint8_t _pad[3]` field and used literal `32`/`19`

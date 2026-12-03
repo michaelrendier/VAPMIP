@@ -24,7 +24,7 @@ guided (not duplicated) by the wide README. Convention **B** from
 **Not a notebook — setup prose.** Confirmed the wrinkle is real: every one
 of the 5 notebooks' first code cell does
 `sys.path.insert(0, os.path.expanduser("~/Projects/ThePlace/VAPMIP"))` (or
-`.../ValaQuenta/modules/box_kite`) — hardcoded to this machine's home
+`.../ValaQuenta/engines/sedenion_algebra/box_kite`) — hardcoded to this machine's home
 directory, not relative to the repo. Existing §2.3 of `README.md` already
 states the install steps; it does not yet flag this path issue. Carry
 forward, and either (a) state it as an honest limitation (matches the

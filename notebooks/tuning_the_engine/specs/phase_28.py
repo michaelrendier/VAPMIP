@@ -49,7 +49,7 @@ subs = [(i, sub) for i in range(1, 16) for sub in [tuple(b for b in range(4) if 
 L.check("15 nonempty subsets of {3,5,17,257} = the 15 points of PG(3,2)", len(subs) == 15)
 div_forced = [s for i, s in subs if 3 in s and len(s) > 1]
 L.check("forcing the division bit (257) and requiring a non-trivial rest leaves 2³ − 1 = 7", len(div_forced) == 7 == 2**3 - 1)
-import ValaQuenta.modules.box_kite.maths as B
+import ValaQuenta.engines.sedenion_algebra.box_kite.maths as B
 L.check("…and PG(3,2) skeleton_counts agree (15 points)", B.skeleton_counts()['points'] == 15)
 L.check("any cap in [257, 65537) admits exactly four generations (the primes 3,5,17,257 below it)", sum(1 for f in F if f < 65537) == 4)"""),
 

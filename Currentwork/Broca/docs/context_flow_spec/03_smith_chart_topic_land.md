@@ -13,7 +13,7 @@ adequate response that takes advantage of vocabulary-ingested knowledge.
 
 | Need | Existing identifier | Where |
 |---|---|---|
-| Fold Z → Γ | `mobius_fold(Z, Z0) = (Z−Z0)/(Z+Z0)` | `ValaQuenta/modules/scale/maths.py` |
+| Fold Z → Γ | `mobius_fold(Z, Z0) = (Z−Z0)/(Z+Z0)` | `ValaQuenta/engines/foundations/scale/maths.py` |
 | Unfold | `unfold_is_arctanh_exp`, `Z = Z₀·(1+Γ)/(1−Γ)` | same |
 | Any two relationships → point | `custom_ring_chart(obj, ring1_fn, ring2_fn, Z0, …)` | same |
 | Many objects → points + integer cells | `custom_ring_chart_series(...)` → `readings`, `cells` keyed by `(round(r1), round(r2))` | same |

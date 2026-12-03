@@ -159,7 +159,7 @@ L.prose("Theorem: a lossless canonical address cannot be a semantic neighbourhoo
 
 ("md", """## 26.5 · The common mode is e₀, not e₀ + e₈
 Page: mean `fixed_point_weight` (e₀ alone) 0.6435; mean `outside_share` (e₀+e₈) 0.6537; difference 0.0102. Recompute over the book addresses with the same functions from the box-kite module."""),
-("code", """import ValaQuenta.modules.box_kite.maths as B
+("code", """import ValaQuenta.engines.sedenion_algebra.box_kite.maths as B
 fp = np.array([B.fixed_point_weight(list(v)) for v in V0]); es = [B.energy_split(list(v)) for v in V0]
 print("energy_split keys:", list(es[0]))
 w0 = V0**2/np.sum(V0**2, axis=1, keepdims=True)

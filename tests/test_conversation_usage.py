@@ -26,7 +26,7 @@ def test_gamma_is_zero_on_the_lemniscate_and_grows_with_the_drift():
 def test_gamma_matches_the_scale_engine():
     sys.path.insert(0, os.path.join(H, '..'))
     try:
-        from ValaQuenta.modules.scale import maths as SC
+        from ValaQuenta.engines.foundations.scale import maths as SC
     except Exception as e: pytest.skip('ValaQuenta checkout not beside this repo: %r' % (e,))
     w, b = 4.0, 7.0; a = math.sqrt(w * b)
     pt = SC.broca_wernicke_ring_chart(None, lambda o: b, lambda o: w, complex(a, a))

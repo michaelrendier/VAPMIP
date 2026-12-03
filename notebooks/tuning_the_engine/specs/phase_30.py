@@ -80,7 +80,7 @@ L.check("|v|² = 1.0000 for every address (unit-normalised upstream: no absolute
 
 ("md", """## 4 · The Hamiltonian split — inertia + kinetic — and the redundant GAP diagnostic
 Raw (unnormalised) terms mirroring `H_RB = Γ^a·D_a + Γ_ij·β`: `inertia = v[0]²`, `kinetic = local_curvature(v)` (associator defect at dominant directions). Page: inertia mean 0.6435, min 0.0583, max 1.0; kinetic mean 8.3735, min 0, max 12; corr = −0.1751. And the entropy-ceiling diagnostic: `GAP = H_ceiling − H`, `H_ceiling = H_binary(tension) + tension·log₂15`, GAP = 0 on a uniform synthetic control, corr(tension, GAP) = 0.9498."""),
-("code", """import ValaQuenta.modules.box_kite.maths as B
+("code", """import ValaQuenta.engines.sedenion_algebra.box_kite.maths as B
 inertia = V[:, 0]**2
 kin = np.array([B.local_curvature(list(v)) for v in V])
 cr = float(np.corrcoef(inertia, kin)[0, 1])

@@ -6,7 +6,7 @@ a reader who goes looking for "what happens after the address" will
 find.
 
 - **`rotary_rerun_boxkite_monad.py`** — the real, live `BoxKite` object
-  (`ValaQuenta.modules.box_kite`, genuinely 7 struts / 42 Assessors),
+  (`ValaQuenta.engines.sedenion_algebra.box_kite`, genuinely 7 struts / 42 Assessors),
   built via `BoxKite.between(eye, hands)`, *"the relational language
   spoken by both MindsEye and PapersHands"* — signed so a third party
   can verify which two subsystems co-authored it.

@@ -1,5 +1,5 @@
 import sys, os, math
-sys.path.insert(0, os.path.expanduser("~/Projects/ThePlace/ValaQuenta/modules/box_kite"))
+sys.path.insert(0, os.path.expanduser("~/Projects/ThePlace/ValaQuenta/engines/sedenion_algebra/box_kite"))
 import maths as bk
 
 # Observer position, stated: orientation = native (continuous great-circle

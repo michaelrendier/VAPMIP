@@ -60,7 +60,7 @@ def _table():
     """
     global _TAB
     if _TAB is None:
-        from ValaQuenta.modules.box_kite.maths import cd_multiplication_table
+        from ValaQuenta.engines.sedenion_algebra.box_kite.maths import cd_multiplication_table
         _TAB, _ = cd_multiplication_table(4)
     return _TAB
 
@@ -112,7 +112,7 @@ def octonion_basis():
     global _OCT
     if _OCT is not None:
         return _OCT
-    from ValaQuenta.modules.angular_rank.maths import left_mul_matrix
+    from ValaQuenta.engines.sedenion_algebra.angular_rank.maths import left_mul_matrix
     seen, out = [], []
     for i in range(1, 16):
         for j in range(i + 1, 16):
@@ -297,7 +297,7 @@ def _diagonals():
     """The 84 zero-divisor diagonals as ``(i, j, sign)``. Cached."""
     global _DIAG
     if _DIAG is None:
-        from ValaQuenta.modules.angular_rank.maths import left_mul_matrix
+        from ValaQuenta.engines.sedenion_algebra.angular_rank.maths import left_mul_matrix
         out = []
         for i in range(1, 16):
             for j in range(i + 1, 16):
@@ -317,7 +317,7 @@ def _octonion_of(z):
     """Which of the seven octonions a diagonal carries. Cached over all 84."""
     global _LABEL
     if _LABEL is None:
-        from ValaQuenta.modules.angular_rank.maths import left_mul_matrix
+        from ValaQuenta.engines.sedenion_algebra.angular_rank.maths import left_mul_matrix
         O = octonion_basis()
         _LABEL = {}
         for d in _diagonals():

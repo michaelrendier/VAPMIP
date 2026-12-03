@@ -176,7 +176,7 @@ L.check("SC-03: is_zero_divisor reads True only at depth exactly 1.0 (with the A
 import scaled_mind_eye_boxkite_kernel_monad as K, inspect
 ks = inspect.getsource(K.MindEyeBoxKiteKernel.throw_fiber)
 L.check("the kernel's throw_fiber STILL writes psi[a], psi[b] (page: 'Not changed'; retracted as a defect 2026-10-13: span{e₀,e_a,e_b,e_s} is a closed quaternion subalgebra, a coherent object in a different domain)", "psi[a] = depth / math.sqrt(2.0)" in ks and "psi[b] = depth / math.sqrt(2.0)" in ks and "b + 8" not in ks and "psi[b+8]" not in ks)
-import ValaQuenta.modules.box_kite.maths as BK
+import ValaQuenta.engines.sedenion_algebra.box_kite.maths as BK
 L.check("{e₀, e_a, e_b, e_{a⊕b}} is closed under multiplication (a quaternion subalgebra ℍ) for a, b ≤ 7 — the page's reading of the as-written fiber", all(abs(np.array(cd_mul(list(e(i, 16)), list(e(j, 16)))) - 0).argmax() in (0, 1, 2, 3, 4, 5, 6, 7) for i in (1, 2) for j in (1, 2, 3)) and sign_tab[(1, 2)][0] == 3 and sign_tab[(2, 4)][0] == 6)"""),
 ("code", """for c in ["§7 'one part of the idea at a time' is a HYPOTHESIS, not a result: a sentence-building process that fixes one part and lets related parts move would act through a chain of G₂ stabilisers (11 to place one vertex, stabiliser 3 moving its 4 partners with rank 3); whether the words' data can drive it is untested",
           "The 15 unused Walsh coefficients and the Hadamard-row structure of the tension law are the natural 16-channel readout for the oscilloscope idea — untested",

@@ -254,7 +254,7 @@ simulated): **56.87 ms, exact round-trip.**
 the plain Horner bijection benchmarked above is "the quaint, first project
 out the gate" (earliest commit touching HyperWebster: 2026-04-24, six weeks
 before "The Lagrangian of Information Propagation," 2026-06-12 — the oldest
-substantial maths in the whole project). `ValaQuenta/modules/hyperwebster/
+substantial maths in the whole project). `ValaQuenta/engines/language_and_semantics/hyperwebster/
 maths.py`'s `SemanticWord`/`monad_address()` additionally folds the Horner
 index into Cayley-Dickson (ℝ/ℂ/ℍ/𝕆) coordinates and a SHA-256 label used
 *only* as a lookup key alongside the still-fully-reversible `horner_idx`

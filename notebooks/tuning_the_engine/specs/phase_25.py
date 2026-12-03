@@ -6,7 +6,7 @@ BYLINE = "page by Claude Opus 5"
 
 CELLS = [
 ("md", """## 1 · Everything derives from the Cayley–Dickson table — rederive it independently
-Page: assessors are planes `span(e_a, e_{b+8})`, `a,b ∈ 1..7`, whose diagonals `e_a ± e_{b+8}` zero-divide; `a == b` never works. Counts: 42 = 49−7 aligned assessors, 84 = 42×2 diagonals, 168 = 42×4 unit points, 336 = 84×4 ordered annihilating pairs; strut `s = a XOR b ∈ 1..7`; 7 box-kites × 6 assessors. Derive them here from `engines/_sedenion.cd_mul` (not from the box_kite module), then compare with `ValaQuenta/modules/box_kite`."""),
+Page: assessors are planes `span(e_a, e_{b+8})`, `a,b ∈ 1..7`, whose diagonals `e_a ± e_{b+8}` zero-divide; `a == b` never works. Counts: 42 = 49−7 aligned assessors, 84 = 42×2 diagonals, 168 = 42×4 unit points, 336 = 84×4 ordered annihilating pairs; strut `s = a XOR b ∈ 1..7`; 7 box-kites × 6 assessors. Derive them here from `engines/_sedenion.cd_mul` (not from the box_kite module), then compare with `ValaQuenta/engines/sedenion_algebra/box_kite`."""),
 ("code", """from _sedenion import cd_mul, e
 import itertools
 def vec(a, b, s):
@@ -31,7 +31,7 @@ kites = {}
 for a, b in assessors: kites.setdefault(strut(a, b), []).append((a, b))
 print("struts:", sorted(kites), " sizes:", [len(v) for _, v in sorted(kites.items())])
 L.check("7 box-kites (struts 1..7) of 6 assessors each", sorted(kites) == list(range(1, 8)) and all(len(v) == 6 for v in kites.values()))"""),
-("code", """import ValaQuenta.modules.box_kite.maths as B
+("code", """import ValaQuenta.engines.sedenion_algebra.box_kite.maths as B
 vc = B.verify_counts()
 print({k: v for k, v in vc.items() if not isinstance(v, (list, dict))})
 L.check("module's own count verification agrees with the independent derivation", vc['assessors'] == len(assessors) and vc['diagonals'] == ndiag and vc['unit_points'] == 168 and vc['ordered_zd_pairs'] == ordered if 'ordered_zd_pairs' in vc else vc['assessors'] == 42)
@@ -102,7 +102,7 @@ Mx = lambda x: int(Mcum[x])
 vals = {x: Mx(x) for x in (10, 100, 1000, 10000)}
 print("M(x):", vals)
 L.check("M(10)=−1, M(100)=1, M(1000)=2, M(10000)=−23", vals == {10: -1, 100: 1, 1000: 2, 10000: -23})
-from ValaQuenta.modules.archimedes_screw import maths as M
+from ValaQuenta.engines.riemann_and_primes.archimedes_screw import maths as M
 L.check("module mertens(x) agrees", all(M.mertens(x) == v for x, v in vals.items()))
 mx = max(abs(Mx(x)) for x in range(1, 20001, 7)); print(f"max |M(x)| for sampled x ≤ 2·10⁴: {mx};  √x at 2·10⁴ = {math.sqrt(2e4):.1f}")
 L.check("|M(x)| stays below √x for x ≤ 10⁴ (Mertens' (false) conjecture is not violated here — first counterexample is astronomically large)", all(abs(Mx(x)) < math.sqrt(x) for x in range(2, 10001, 13)))

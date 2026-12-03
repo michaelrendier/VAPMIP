@@ -325,7 +325,7 @@ class BoxKiteUnavailable(RuntimeError):
 class BoxKite:
     """The relational language spoken by both MindsEye and PapersHands.
 
-    Built once from ValaQuenta/modules/box_kite. Carries a `signature` — a
+    Built once from ValaQuenta/engines/sedenion_algebra/box_kite. Carries a `signature` — a
     monotonic identity for this construction — so a subsystem can tell that the
     structure it bound to has been rebuilt underneath it.
 
@@ -338,7 +338,7 @@ class BoxKite:
 
     def __init__(self, parents: Tuple[int, int] = (0, 0)) -> None:
         try:
-            from ValaQuenta.modules.box_kite import maths as bk
+            from ValaQuenta.engines.sedenion_algebra.box_kite import maths as bk
         except Exception as exc:                     # noqa: BLE001
             raise BoxKiteUnavailable(str(exc)) from exc
 

@@ -255,7 +255,7 @@ def _cd_conj_batch(X):
 def _cd_mul_j2_batch(A, B):
     """Batched cd_mul_j2 — builds a whole dim x dim operator in one recursive
     tree walk instead of dim separate scalar calls. Same trick used in
-    ValaQuenta/modules/udeo_crypto/UDEO_RSA_DEMO.py's _cd_mul_batch, adapted
+    ValaQuenta/engines/number_theory_and_crypto/udeo_crypto/UDEO_RSA_DEMO.py's _cd_mul_batch, adapted
     to the J2 (reverse) doubling rule."""
     n = A.shape[0]
     if n == 1:

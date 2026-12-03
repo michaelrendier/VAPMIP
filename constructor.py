@@ -68,7 +68,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(__file__)))
 from sentence_context import build_sentence_context, neighborhood_corpus
 from wordnet_boxkite import context_vector, RELATION_METHODS
 from tools.make_phonetic_bin import read_bin as read_phonetic_bin, syllable_count
-from ValaQuenta.modules.scale.maths import mobius_fold
+from ValaQuenta.engines.foundations.scale.maths import mobius_fold
 from context_hash_v2 import (
     code_omega, code_depth_exponent, gamma_radial,
     omega_of_indices, log_code_of, radical_distance, fold_log_code, LN_P_HYP,

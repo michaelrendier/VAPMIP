@@ -6,7 +6,7 @@ BYLINE = "page by Claude Sonnet 5"
 
 CELLS = [
 ("md", """`scaled_mind_eye_boxkite_kernel_monad.py` holds the hub-anchored fiber loop: `0_RB` = HUB (`e₀`/`e₈`), `L_(I|O)` = FIBER (`throw_fiber`), UFT = DIAL (`GaugeEye.continuous_snapshot`). The page records a live run: `fixed_point_weight` 0.640000 at every one of the seven struts; windspeed `+12` on struts 4–7 (GROUPING bit) and `0` on 1–3; 8 real events (1 hub + 7 fibers) in Aulë's log."""),
-("code", """import scaled_mind_eye_boxkite_kernel_monad as K, rotary_rerun_monad as RR, ValaQuenta.modules.box_kite.maths as bk
+("code", """import scaled_mind_eye_boxkite_kernel_monad as K, rotary_rerun_monad as RR, ValaQuenta.engines.sedenion_algebra.box_kite.maths as bk
 events = []
 K._stream_event = lambda ch, ev, payload=None, *a, **k: events.append((ch, ev, payload))      # capture instead of writing to Aulë's real aule.log
 kern = K.MindEyeBoxKiteKernel()

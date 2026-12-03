@@ -21,7 +21,7 @@ names or shows a Listing for was checked directly against the live
 source it claims to be (not the `repo_appendix` snapshot, not memory):
 `VAPMIP/monad.py`, `VAPMIP/wordnet_boxkite.py`, `VAPMIP/monad_combine.py`,
 `VAPMIP/PtolC/{boxkite_bin.h, dump_boxkite_bin.c, ptol.c, monad.c,
-ptolemy.h}`, `ValaQuenta/modules/box_kite/maths.py`,
+ptolemy.h}`, `ValaQuenta/engines/sedenion_algebra/box_kite/maths.py`,
 `GenerationalLineage/engine/lineage.py`. One real discrepancy found and
 fixed: §6.1/§13.2's `BoxKiteEntry` C struct was missing the live
 header's explicit `uint8_t _pad[3]` field and used literal `32`/`19`
