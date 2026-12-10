@@ -21,6 +21,15 @@ Documentation: `UPDATE_JOB_2026-11-21.md` (steps 1–6 done 2026-11-21; step 7, 
 
 ---
 
+## ADD — Monad speaks English: semantic neighbourhoods and the sentence-creation equation (Cody, 2026-12-10)
+
+Speaking English is two parts: (1) find the idea to communicate; (2) find the properly contextualised usage of a specific word that matches the idea. The Monad needs **actual semantic neighbourhoods to start from**. Three questions, asked in this order for every word to be produced:
+- [ ] **a) What are we talking about?** The topic. A topic is a **boundary enclosing which words matter**: words outside it are factored out, words inside it are the candidates (the neighbourhood).
+- [ ] **b) What part of the sentence are we on?** Position and role in the sentence under construction (the slot to be filled).
+- [ ] **c) Which English word comes closest to the desired result of the sentence?** Choose from the neighbourhood of (a), in the slot of (b), by closeness to the result the sentence is meant to produce.
+- [ ] **The sentence-creation equation**: the multidimensional machinery taken from English Literature (the way a sentence is composed in several dimensions at once: topic, position, result), written as one equation over (a), (b), (c). To be specified with the author before it is built; do not guess its terms.
+- [ ] Starting neighbourhoods: see `NewSynsets` (defined edges in, neighbourhoods out; the vocabulary-versus-usage rule: singletons stay in the vocabulary, only sentences give usage). Open: how a topic boundary is drawn from those neighbourhoods.
+
 ## ADD — Amygdala analogue for the scaled boxkite Mind's Eye (noted 2026-10-22; not SemPriCon)
 
 An amygdala analogue for the scaled boxkite Mind's Eye: threat detection and the fight-or-flight response. In PtolemyDesktop the amygdala role is Aulë plus the system-monitoring process harness. When the Mind's Eye runs WITHOUT the desktop (for example in an Android app) there is no such harness, so it needs the same automatic, built-in functional tooling: **threat detection** and a specific **fight-or-flight response**. Methodology is being designed on the fly; treat the details as open.
