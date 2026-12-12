@@ -1,0 +1,30 @@
+{
+ "entry": "turing",
+ "nodes": 1809,
+ "edges": 2049,
+ "foci": [
+  "turing.n.01",
+  "philosopher.n.01",
+  "paper.n.01"
+ ],
+ "verdicts": {
+  "SAME": 1523,
+  "AMBIGUOUS": 7,
+  "SEPARATE": 3897,
+  "ERROR": 0
+ },
+ "same": {
+  "size": 1523,
+  "cut": 0.31966813079551,
+  "rand_cut": 0.26769155685700335,
+  "leak": 0.10293404659137517,
+  "rand_leak": 0.10377695496397317
+ },
+ "same_or_ambiguous": {
+  "size": 1530,
+  "cut": 0.29624206930209857,
+  "rand_cut": 0.256564177647633,
+  "leak": 0.09451265389806615,
+  "rand_leak": 0.10713402281935813
+ }
+}

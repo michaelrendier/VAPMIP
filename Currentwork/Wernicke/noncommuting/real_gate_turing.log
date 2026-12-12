@@ -1,0 +1,9 @@
+turing nodes 1809 foci ['turing.n.01', 'philosopher.n.01', 'paper.n.01']
+  0/1809  0s  SAME so far 1
+  400/1809  34s  SAME so far 328
+  800/1809  67s  SAME so far 669
+  1200/1809  100s  SAME so far 1009
+  1600/1809  133s  SAME so far 1349
+verdict counts over node x focus: {'SAME': 1523, 'AMBIGUOUS': 7, 'SEPARATE': 3897, 'ERROR': 0} elapsed 151s
+  Broca gate = SAME            gate size  1523 (84.2% of nodes): cut share 0.3197 vs random 0.2677 (sd 0.0244) | leakage 0.103 vs random 0.104 | identity err 0.0e+00
+  Broca gate = SAME or AMBIGUOUS gate size  1530 (84.6% of nodes): cut share 0.2962 vs random 0.2566 (sd 0.0208) | leakage 0.095 vs random 0.107 | identity err 0.0e+00
