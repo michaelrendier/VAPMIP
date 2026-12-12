@@ -14,3 +14,4 @@ Finding that is NOT a miss: the harness output has 0 tokens the text/ copy lacks
 | M5 | editorial angle brackets `<other>` read as a tag | olivi | 3 | OPEN: detector FALSE POSITIVE (it is content); html2text kept them correctly |
 | M6 | a bare URL inside prose | ayn-rand | 1 | OPEN: patterns.py `urls` removes it downstream |
 | M7 | pages where `preamble`/`main-text` is absent (supplements, non-entry pages) | not in sample | - | untested: harness falls back to the whole page, so navigation chrome WOULD survive; add a chrome list when a supplement is sampled |
+| M8 | LaTeX macro names as words (`mathsf`, ...) after html2text | SEP, seen as 'she called mathsf dark' in a shortest-path demo (word_paths/dijkstra_word_path.py) | not counted | OPEN: found by USING the output, not by the detectors; add a latex-macro detector (`latex_residue` only matches a backslash) |
