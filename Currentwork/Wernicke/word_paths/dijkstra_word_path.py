@@ -4,7 +4,7 @@ Cody: the gate is Dijkstra's shortest path, not a walk over WordNet nodes: edge 
 ('compression is intelligence': the cheapest sentence is the most probable one; 3Blue1Brown Sanderson's series, as listed on his site; I have not seen the videos).
 Graph: nodes = words (count >= 3), edges = bigrams actually observed inside a sentence (no smoothing, no invented edges).  Layered Dijkstra: state = (word, steps so far), so a path from
 START to END has exactly K transitions.  Corpora (read from ~/Documents, counts only): 10 horror books, 10 fantasy books, 10 kids books, 24 SEP entries (non-fiction, via the Swartz Harness).
-Cited (read, title pages checked): E. W. Dijkstra, 'A Note on Two Problems in Connexion with Graphs', Numer. Math. 1, 269-271 (1959) = the algorithm; C. E. Shannon, 'A Mathematical Theory of Communication', BSTJ 27 (1948) = the cost -log2 p.
+Algorithm (chosen by the author): E. W. Dijkstra, 'A Note on Two Problems in Connexion with Graphs', Numer. Math. 1, 269-271 (1959).
 Output: the cheapest K-step word chain for the same START/END in each corpus, with its bits.  The corpus IS the baseline: nothing else is a parameter."""
 import heapq, math, random, re, sys, zipfile, collections
 from pathlib import Path
