@@ -68,21 +68,16 @@ def auc(d, pos, neg):
     return float((r[p].sum() - n1 * (n1 + 1) / 2) / (n1 * n0))
 TASKS = {"M1 NC vs all else": (cls == "NC", cls != "NC"), "M2 NC vs PLAY": (cls == "NC", cls == "PLAY"), "M3 NC vs NEU": (cls == "NC", cls == "NEU"), "M4 NC vs POS": (cls == "NC", cls == "POS"), "M5 CONF vs NEU": (cls == "CONF", cls == "NEU")}
 rng = np.random.default_rng(2026); BOOT = 200; res = {}
+def auc_s(d, s, pos):
+    r = rankdata(d[s]); p = pos[s]; n1 = p.sum(); n0 = len(p) - n1
+    return float((r[p].sum() - n1 * (n1 + 1) / 2) / (n1 * n0))
 def boot(d1, d2s, pos, neg):
-    """AUC with CI for d1, plus paired differences to each d in d2s (dict)."""
-    idx = np.where(pos | neg)[0]; base = {"d": auc(d1, pos, neg)}; B = {"d": []}; D = {k: [] for k in d2s}
+    """AUC of d1 with 95% CI (resampling comments with replacement), plus paired differences to each d in d2s (same resamples)."""
+    idx = np.where(pos | neg)[0]; B = []; D = {k: [] for k in d2s}
     for _ in range(BOOT):
-        s = rng.choice(idx, len(idx)); p = np.zeros(len(cls), bool); n = np.zeros(len(cls), bool)
-        # resample with replacement via weights
-        w = np.bincount(s, minlength=len(cls)); 
-        a1 = auc_w(d1, pos, neg, w); B["d"].append(a1)
-        for k, d2 in d2s.items(): D[k].append(a1 - auc_w(d2, pos, neg, w))
-    return base["d"], np.percentile(B["d"], [2.5, 97.5]), {k: (np.mean(v), np.percentile(v, [2.5, 97.5])) for k, v in D.items()}
-def auc_w(d, pos, neg, w):
-    idx = np.where(((pos | neg) & (w > 0)))[0]; r = rankdata(d[idx]); wi = w[idx].astype(float); p = pos[idx]
-    # weighted Mann-Whitney via weighted ranks approximated by repeating: use weighted sums of ranks of unique items
-    order = np.argsort(d[idx]); cw = np.cumsum(wi[order]) - wi[order] / 2; rk = np.empty(len(idx)); rk[order] = cw + 0.5
-    n1 = (wi * p).sum(); n0 = (wi * ~p).sum(); return float(((wi * rk)[p].sum() - n1 * (n1 + 1) / 2 + 0) / (n1 * n0)) if False else float(((wi * (rk))[p].sum() - n1 * n1 / 2) / (n1 * n0))
+        s = rng.choice(idx, len(idx)); a1 = auc_s(d1, s, pos); B.append(a1)
+        for k, d2 in d2s.items(): D[k].append(a1 - auc_s(d2, s, pos))
+    return auc(d1, pos, neg), np.percentile(B, [2.5, 97.5]), {k: (np.mean(v), np.percentile(v, [2.5, 97.5])) for k, v in D.items()}
 dl = {k: dist(v) for k, v in LISTS.items()}
 print("\nAUC of the state distance (95% CI), per list and task")
 print("%-18s" % "task" + "".join("%-30s" % k for k in LISTS)); table = {}
@@ -107,3 +102,11 @@ C = np.corrcoef(Z.T); print("\naxis correlation (z-scores)\n      " + " ".join("
 for i, a in enumerate(AX): print("%-5s " % a + " ".join("%5.2f" % C[i, j] for j in range(len(AX))))
 print("\nfraction of comments with a non-zero raw score per axis:", {a: round(float((M[:, i] != 0).mean()), 3) for i, a in enumerate(AX)})
 json.dump({"table": table}, open(HERE / "axis_lists_test.json", "w"), indent=1)
+
+# ── ADDED AFTER THE PRE-REGISTERED RUN (not part of PREREG.md): validity of each meter against the thing it is meant to measure ──
+print("\nVALIDITY CHECKS (added after the run): AUC of |z| of the axis alone, target set vs NEU")
+gold_love = np.array([any(votes[c][l] >= 2 for l in ("love", "caring", "gratitude", "admiration")) and cls[k] != "NC" for k, c in enumerate(ids)])
+for name, ax, pos in (("ACh vs CONF (confusion)", "ACh", cls == "CONF"), ("CB vs PLAY (amusement)", "CB", cls == "PLAY"), ("OXT vs love/caring/gratitude/admiration", "OXT", gold_love),
+                      ("CORT vs NC", "CORT", cls == "NC"), ("5HT vs NC", "5HT", cls == "NC"), ("DA vs POS", "DA", cls == "POS")):
+    neg = cls == "NEU"; sgn = np.abs(Z[:, AX.index(ax)])
+    print("  %-42s |z| AUC %.3f   signed-z AUC (high pole = target) %.3f   signed-z AUC (low pole = target) %.3f" % (name, auc(sgn, pos, neg), auc(Z[:, AX.index(ax)], pos, neg), auc(-Z[:, AX.index(ax)], pos, neg)))

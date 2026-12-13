@@ -41,7 +41,8 @@ _HERE = os.path.dirname(os.path.abspath(__file__))
 # ── the statistics engine: ValaQuenta/engines/statistics_and_signal/bell_curve/maths.py (stdlib only; loaded by path, no package side effects) ──
 def _load_bell_curve():
     for root in (os.path.join(_HERE, '..', 'ValaQuenta'), os.environ.get('VALAQUENTA_PATH', '')):
-        p = os.path.join(root, 'modules', 'bell_curve', 'maths.py') if root else ''
+        # 2026-12-12: ValaQuenta moved the engine from modules/bell_curve to engines/statistics_and_signal/bell_curve; the old path stays as a candidate (it failed on import until now)
+        p = next((q for q in (os.path.join(root, 'engines', 'statistics_and_signal', 'bell_curve', 'maths.py'), os.path.join(root, 'modules', 'bell_curve', 'maths.py')) if root and os.path.exists(q)), '')
         if p and os.path.exists(p):
             spec = importlib.util.spec_from_file_location('bell_curve_maths', p)
             m = importlib.util.module_from_spec(spec)
