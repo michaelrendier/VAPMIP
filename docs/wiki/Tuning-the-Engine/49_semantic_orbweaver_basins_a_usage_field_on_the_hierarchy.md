@@ -117,3 +117,31 @@ usage_field(node p, relation channel r, basin value b)          THEORETICAL, not
 ### Pointers
 
 `Currentwork/Wernicke/typical_steps/` (PREREG files and RESULTS; commits `387a36c`, `51948c2`, `253985c`); `Currentwork/Wernicke/taxonomy_field/` (`PREREG_4_priors.md` `1bb354c`, `priors_stage1_output.md`, `explore_output.md`, `exponent_output.md`, `placebo_output.md`, `node_prior.py`); `FourthAgePaper/ScalarContextPropagation/` §9.1; `RiemannHypothesisProof/paper/PAPER.md`; `PtolemyDesktop/PtolC/monad.c`; `docs/wiki/Neurochemical-Recipe-Book.md`; `docs/wiki/Sedenion-Window.md`; Phases 44, 47 and 48. Cited, not fetched: P. Resnik (1995), information content over a taxonomy (IJCAI); the Locally Typical Sampling paper is fetched and verified (`ContextPlease/claude/references/locally_typical_sampling_2023/`).
+
+---
+
+### Addendum, same day (Cody, 2026-12-13, later): the neurotransmitter selection brought up to date, two statements of the mechanism, and one more measurement
+
+**The selection, as of the 2026-12-12 sessions** (`PRIMER_2026-12-12_WERNICKE_USERSTATE_AXES.md`; `Currentwork/UserState/axis_test/`; `DSM5_NEUROTRANSMITTERS.md`). The assignment quoted above from the Recipe Book (2026-11-22, `neuro_recipes.py`) is **no longer the working set**; the seven is not settled and Cody's rule is to pick on design grounds. What stands:
+* The code's seven (`user_state.py`): OPI GLU GABA DA 5HT NE OXT. The Gemini primer's seven: DA 5HT NE OXT GLU GABA CB1. DSM-5 support: DA and 5HT strong; the cannabinoid receptors one explicit passage; opioids one or two; NE weak; GABA and GLU indirect; oxytocin none. Supported but in neither seven: **acetylcholine**, **hypocretin/orexin**, **cortisol/HPA**. Cody keeps the cannabinoid receptors (CB1/CB2): the funny, arbitrary, harmless irrational lives there; sane against irrational matters more than the emotions.
+* The tested lists share **DA, 5HT, ACh, CB, CORT, GABA** and differ only in the seventh: A +ORX, B +GLU, C +OXT (NE scored for context). `PREREG.md` was committed before the run. :CALCULATED on 58,011 GoEmotions comments (the human labels are the answer key only):
+  * the three lists are indistinguishable on "needs calming" (AUC 0.595 / 0.593 / 0.592) and all sit at chance on calming against harmless play (0.488 / 0.488 / 0.487): **an unsigned distance from the norm cannot tell play from threat**;
+  * ORX is non-zero in 3 % of comments; GLU is non-zero in 96 % and collinear with NE (+0.57) and GABA (−0.56); OXT correlates 0.42–0.47 with DA and 5HT;
+  * **signed, each meter detects what it was written to detect:** CB high → amusement 0.880; ACh low → confusion 0.774; OXT high → love, caring, gratitude, admiration 0.715; CORT high → needs calming 0.707; 5HT low → needs calming 0.698; DA high → positive 0.673. Direction carries the information: play is CB up with ACh and CORT quiet, threat is CORT up with 5HT down.
+* **What follows for this page.** The silk assignment of the Recipe Book covers OPI, GLU, GABA, DA, 5HT, NE and OXT only; **ACh, CB, CORT and ORX have no silk and no place in the hub-and-three-pairs (Fano) layout**, and no pairing of antagonists has been fixed for the six shared axes. That assignment, and the struts as the common index of axes and silks, remain Cody's assumption to settle once the seven is chosen. The next test the record names is signed and preregistered.
+
+**Two statements of the mechanism (Cody, 2026-12-13), recorded in his terms.**
+1. *The emotional state of the user selects specific types of words to use: not words semantically nearby in meaning or function, but positive words, negative words, damaging words, words that show anger or irrationality. The emotional state is the type of semantic domain.* (The domain cuts across the hierarchy; it is not a WordNet neighbourhood.)
+2. *Use the 19D WordNet semantic neighbourhoods to run Dijkstra's shortest path for the probabilities of the granular next hops, within the first standard deviation of the word-selection domains, between WordNet and the recorded exposures (read and used): the trees that form from the future possibility of the next word from these words.* (Dijkstra is Cody's choice, E. W. Dijkstra 1959; see `ContextPlease/claude/references/INDEX.md`.)
+
+**Entry 8 — what an unexposed edge should cost (exploratory, nothing registered; `Wernicke/typical_steps/good_turing_check.py`).** Dijkstra over the exposures alone has no path where a bigram was never read (the 12-12 demo: `he → afraid` has none in non-fiction), and Phase 44 prices the unread with a constant, λ = N/(N+200). Good–Turing (I. J. Good, 1953; cited, not fetched) estimates the mass of the unseen from the counts themselves: the number of events seen once over the number of events, N1/N. Read from the training counts alone, it predicts the share of held-out bigram events never read in training. :CALCULATED
+
+| corpus | train bigram events | Good–Turing N1/N | observed held-out share never read | of which a word itself is new |
+|---|---|---|---|---|
+| horror | 409,761 | 33.0 % | 35.3 % | 5.7 % |
+| fantasy | 444,484 | 32.9 % | 34.8 % | 5.6 % |
+| kids | 296,439 | 30.6 % | 31.4 % | 3.7 % |
+| non-fiction (SEP) | 283,292 | 32.3 % | 38.5 % | 6.1 % |
+
+About a third of next-word events are unread, and the training counts predict that to within 0.8–6.2 points with no constant. What it does not do: say which unread continuation, nor hold at the level of one context (not tested). The structural prior of entry 5 is the candidate for that allocation.
+
