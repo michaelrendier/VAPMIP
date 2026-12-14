@@ -1,0 +1,14 @@
+== horror: 10 texts
+  horror             S0 ancestral       KSδ 0.137 KSz 0.040 KSd 0.089 REP4 0.000 dead 0.005 fb 0.000
+  horror             S1 argmax          KSδ 0.835 KSz 0.436 KSd 0.257 REP4 0.818 dead 0.000 fb 0.000
+  horror             a: LTS τ=0.95      KSδ 0.138 KSz 0.042 KSd 0.074 REP4 0.000 dead 0.010 fb 0.000
+  horror             a: LTS τ=0.2       KSδ 0.389 KSz 0.168 KSd 0.052 REP4 0.005 dead 0.000 fb 0.000
+  horror             b: |z|≤1           KSδ 0.360 KSz 0.184 KSd 0.065 REP4 0.000 dead 0.015 fb 0.156
+  horror             b+LTS τ=0.95       KSδ 0.367 KSz 0.190 KSd 0.065 REP4 0.000 dead 0.010 fb 0.150
+  horror             b+LTS τ=0.2        KSδ 0.506 KSz 0.291 KSd 0.032 REP4 0.001 dead 0.005 fb 0.092
+  horror             c: |d-μ|≤σ         KSδ 0.147 KSz 0.038 KSd 0.263 REP4 0.000 dead 0.000 fb 0.008
+  horror             c+LTS τ=0.95       KSδ 0.146 KSz 0.036 KSd 0.265 REP4 0.000 dead 0.000 fb 0.010
+  horror             c+LTS τ=0.2        KSδ 0.341 KSz 0.132 KSd 0.269 REP4 0.000 dead 0.000 fb 0.003
+  horror             b0: |s-μ|≤σ        KSδ 0.413 KSz 0.218 KSd 0.060 REP4 0.000 dead 0.015 fb 0.188
+  horror             τ=1.0 (sanity)     KSδ 0.136 KSz 0.046 KSd 0.078 REP4 0.000 dead 0.025 fb 0.000
+wrote /home/rendier/Projects/ThePlace/VAPMIP/Currentwork/Wernicke/typical_steps/results_quick.json
