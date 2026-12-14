@@ -1,0 +1,46 @@
+|---|---|---|---|---|---|---|
+| admiration | 3 | 4 | 5 | 6 | SRC | admiration.n.01 / admiration.n.01 |
+| amusement | 4 | 5 | 6 | 6 | SRC | amusement.n.01 / amusement.n.01 |
+| anger | 3 | 4 | 5 | 6 | SRC | anger.n.01 / anger.n.01 |
+| annoyance | 2 | 4 | 3 | 5 | SRC | annoyance.n.04 / annoyance.n.04 |
+| approval | 3 | 4 | 4 | 6 | SRC | approval.n.02 / approval.n.02 |
+| caring | 4 | 5 | 6 | 7 | SRC | lovingness.n.01 / lovingness.n.01 |
+| confusion | 3 | 4 | 5 | 5 | SRC | confusion.n.02 / confusion.n.03 |
+| curiosity | 3 | 6 | 6 | 6 | SRC | curiosity.n.01 / curio.n.01 |
+| desire | 2 | 3 | 6 | 5 | SRC | desire.n.01 / desire.n.01 |
+| disappointment | 5 | 6 | 6 | 7 | SRC | disappointment.n.01 / disappointment.n.01 |
+| disapproval | 3 | 4 | 5 | 6 | SRC | disapproval.n.01 / disapproval.n.01 |
+| disgust | 3 | 4 | 5 | 6 | SRC | disgust.n.01 / disgust.n.01 |
+| embarrassment | 3 | 4 | 4 | 5 | SRC | embarrassment.n.01 / embarrassment.n.01 |
+| excitement | 1 | 4 | 2 | 4 | SRC | excitation.n.03 / excitation.n.03 |
+| fear | 3 | 4 | 5 | 6 | SRC | fear.n.01 / fear.n.01 |
+| gratitude | 2 | 3 | 6 | 5 | SRC | gratitude.n.01 / gratitude.n.01 |
+| grief | 4 | 5 | 4 | 5 | SRC | grief.n.01 / grief.n.01 |
+| joy | 3 | 4 | 4 | 6 | SRC | joy.n.01 / joy.n.01 |
+| love | 3 | 4 | 5 | 5 | SRC | love.n.01 / love.n.01 |
+| nervousness | 2 | 2 | 4 | 3 | tie | nervousness.n.02 / nervousness.n.03 |
+| optimism | 2 | 2 | 4 | 3 | tie | optimism.n.02 / optimism.n.02 |
+| pride | 2 | 3 | 6 | 5 | SRC | pride.n.01 / pride.n.01 |
+| realization | 5 | 6 | 6 | 6 | SRC | realization.n.02 / realization.n.02 |
+| relief | 4 | 5 | 3 | 3 | SRC | easing.n.02 / easing.n.01 |
+| remorse | 4 | 5 | 7 | 7 | SRC | compunction.n.01 / compunction.n.01 |
+| sadness | 2 | 3 | 5 | 4 | SRC | sadness.n.01 / gloominess.n.03 |
+| surprise | 3 | 4 | 5 | 4 | SRC | surprise.n.01 / surprise.n.01 |
+
+**Nearer to the agitation seeds (SRC):** admiration, amusement, anger, annoyance, approval, caring, confusion, curiosity, desire, disappointment, disapproval, disgust, embarrassment, excitement, fear, gratitude, grief, joy, love, pride, realization, relief, remorse, sadness, surprise
+**Nearer to the feeling seeds (FEEL):** 
+**Tied:** nervousness, optimism
+
+The earlier assigned set (axis_test/PREREG.md) was NC = anger, annoyance, disgust, fear, nervousness; PLAY = amusement; POS = admiration, approval, gratitude, joy, love, optimism, pride, relief, caring.
+# calm_down_test: RESULTS (PREREG.md committed bfb406d before this ran)
+
+comments 58011; group sizes: user 50, resp 29, feel 71, noun 2; S meter lemmas 27, comments with any S match 10.
+
+Lexicons used: **G_user** calm down, chill out, cool it, cool off, hush up, simmer down; **G_resp** appease, conciliate, console, gruntle, lenify, lull, mollify, pacify, placate, reassure, solace, soothe, tranquilize, tranquillise, tranquillize; **G_feel** aplomb, assuredness, calm, calmness, collected, composed, composure, discomposure, disposition, equanimity, equanimous, placidity, sang-froid, self-collected, self-possessed, serene, serenity, temperament; **G_noun** appeasement, calming, mollification, pacification, placation, propitiation, social control; **S** (27) agitating, agitation, agitative, arousal, discomfit, discompose, disconcert, excitant, excitative, excitatory, fidgetiness, hype up, mental condition, mental state, perturbation, pother, provoking, psych up, psychological condition, psychological state, stewing, swither, tailspin, tizzy, turn-on, unease, untune
+
+## T1: what the action looks like in language (lift = share of the label set among comments with the group / its share overall)
+
+| group | n | anger or annoyance lift [95 %] | caring, gratitude or approval lift [95 %] | verdict |
+|---|---|---|---|---|
+| user | 50 | 1.23 [0.25, 2.23] | 1.69 [0.98, 2.53] | P1 fails |
+| resp | 29 | 0.85 [0.00, 2.13] | 1.46 [0.49, 2.43] | P2 fails |
