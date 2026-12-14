@@ -1,0 +1,53 @@
+== horror: 10 texts
+  horror             S0 ancestral       KSδ 0.281 KSz 0.139 KSd 0.324 REP4 0.002 dead 0.033 fb 0.000
+  horror             S1 argmax          KSδ 0.744 KSz 0.481 KSd 0.672 REP4 0.759 dead 0.000 fb 0.000
+  horror             a: LTS τ=0.95      KSδ 0.293 KSz 0.133 KSd 0.337 REP4 0.001 dead 0.024 fb 0.000
+  horror             a: LTS τ=0.2       KSδ 0.400 KSz 0.125 KSd 0.281 REP4 0.005 dead 0.035 fb 0.000
+  horror             b: |z|≤1           KSδ 0.218 KSz 0.129 KSd 0.261 REP4 0.006 dead 0.029 fb 0.154
+  horror             b+LTS τ=0.95       KSδ 0.236 KSz 0.130 KSd 0.274 REP4 0.009 dead 0.037 fb 0.160
+  horror             b+LTS τ=0.2        KSδ 0.251 KSz 0.232 KSd 0.240 REP4 0.013 dead 0.028 fb 0.142
+  horror             c: |d-μ|≤σ         KSδ 0.336 KSz 0.162 KSd 0.409 REP4 0.000 dead 0.000 fb 0.000
+  horror             c+LTS τ=0.95       KSδ 0.349 KSz 0.165 KSd 0.417 REP4 0.000 dead 0.001 fb 0.001
+  horror             c+LTS τ=0.2        KSδ 0.426 KSz 0.138 KSd 0.416 REP4 0.001 dead 0.002 fb 0.001
+  horror             b0: |s-μ|≤σ        KSδ 0.209 KSz 0.155 KSd 0.252 REP4 0.008 dead 0.031 fb 0.177
+  horror             τ=1.0 (sanity)     KSδ 0.281 KSz 0.141 KSd 0.330 REP4 0.000 dead 0.031 fb 0.000
+== fantasy: 10 texts
+  fantasy            S0 ancestral       KSδ 0.300 KSz 0.126 KSd 0.302 REP4 0.001 dead 0.029 fb 0.000
+  fantasy            S1 argmax          KSδ 0.798 KSz 0.554 KSd 0.786 REP4 0.742 dead 0.004 fb 0.000
+  fantasy            a: LTS τ=0.95      KSδ 0.307 KSz 0.121 KSd 0.308 REP4 0.000 dead 0.024 fb 0.000
+  fantasy            a: LTS τ=0.2       KSδ 0.405 KSz 0.120 KSd 0.279 REP4 0.009 dead 0.013 fb 0.000
+  fantasy            b: |z|≤1           KSδ 0.235 KSz 0.147 KSd 0.240 REP4 0.004 dead 0.019 fb 0.154
+  fantasy            b+LTS τ=0.95       KSδ 0.246 KSz 0.147 KSd 0.247 REP4 0.003 dead 0.016 fb 0.155
+  fantasy            b+LTS τ=0.2        KSδ 0.252 KSz 0.237 KSd 0.216 REP4 0.008 dead 0.020 fb 0.150
+  fantasy            c: |d-μ|≤σ         KSδ 0.344 KSz 0.150 KSd 0.383 REP4 0.001 dead 0.000 fb 0.000
+  fantasy            c+LTS τ=0.95       KSδ 0.357 KSz 0.149 KSd 0.390 REP4 0.000 dead 0.001 fb 0.000
+  fantasy            c+LTS τ=0.2        KSδ 0.417 KSz 0.142 KSd 0.395 REP4 0.002 dead 0.000 fb 0.000
+  fantasy            b0: |s-μ|≤σ        KSδ 0.223 KSz 0.168 KSd 0.231 REP4 0.005 dead 0.020 fb 0.164
+  fantasy            τ=1.0 (sanity)     KSδ 0.299 KSz 0.125 KSd 0.304 REP4 0.000 dead 0.026 fb 0.000
+== kids: 10 texts
+  kids               S0 ancestral       KSδ 0.271 KSz 0.082 KSd 0.251 REP4 0.000 dead 0.022 fb 0.000
+  kids               S1 argmax          KSδ 0.592 KSz 0.568 KSd 0.228 REP4 0.752 dead 0.000 fb 0.000
+  kids               a: LTS τ=0.95      KSδ 0.280 KSz 0.077 KSd 0.256 REP4 0.000 dead 0.019 fb 0.000
+  kids               a: LTS τ=0.2       KSδ 0.400 KSz 0.111 KSd 0.224 REP4 0.018 dead 0.023 fb 0.000
+  kids               b: |z|≤1           KSδ 0.257 KSz 0.118 KSd 0.211 REP4 0.011 dead 0.023 fb 0.153
+  kids               b+LTS τ=0.95       KSδ 0.265 KSz 0.118 KSd 0.214 REP4 0.012 dead 0.022 fb 0.155
+  kids               b+LTS τ=0.2        KSδ 0.266 KSz 0.212 KSd 0.189 REP4 0.021 dead 0.014 fb 0.145
+  kids               c: |d-μ|≤σ         KSδ 0.327 KSz 0.108 KSd 0.343 REP4 0.000 dead 0.000 fb 0.001
+  kids               c+LTS τ=0.95       KSδ 0.336 KSz 0.104 KSd 0.344 REP4 0.001 dead 0.000 fb 0.001
+  kids               c+LTS τ=0.2        KSδ 0.426 KSz 0.100 KSd 0.355 REP4 0.004 dead 0.000 fb 0.001
+  kids               b0: |s-μ|≤σ        KSδ 0.251 KSz 0.131 KSd 0.201 REP4 0.011 dead 0.025 fb 0.174
+  kids               τ=1.0 (sanity)     KSδ 0.275 KSz 0.083 KSd 0.252 REP4 0.001 dead 0.016 fb 0.000
+== non-fiction (SEP): 24 texts
+  non-fiction (SEP)  S0 ancestral       KSδ 0.216 KSz 0.056 KSd 0.172 REP4 0.001 dead 0.015 fb 0.000
+  non-fiction (SEP)  S1 argmax          KSδ 0.721 KSz 0.406 KSd 0.729 REP4 0.725 dead 0.001 fb 0.000
+  non-fiction (SEP)  a: LTS τ=0.95      KSδ 0.219 KSz 0.054 KSd 0.181 REP4 0.002 dead 0.025 fb 0.000
+  non-fiction (SEP)  a: LTS τ=0.2       KSδ 0.370 KSz 0.076 KSd 0.137 REP4 0.006 dead 0.015 fb 0.000
+  non-fiction (SEP)  b: |z|≤1           KSδ 0.236 KSz 0.135 KSd 0.161 REP4 0.011 dead 0.017 fb 0.144
+  non-fiction (SEP)  b+LTS τ=0.95       KSδ 0.246 KSz 0.135 KSd 0.165 REP4 0.013 dead 0.025 fb 0.150
+  non-fiction (SEP)  b+LTS τ=0.2        KSδ 0.268 KSz 0.148 KSd 0.143 REP4 0.035 dead 0.010 fb 0.166
+  non-fiction (SEP)  c: |d-μ|≤σ         KSδ 0.242 KSz 0.063 KSd 0.217 REP4 0.000 dead 0.002 fb 0.001
+  non-fiction (SEP)  c+LTS τ=0.95       KSδ 0.252 KSz 0.064 KSd 0.226 REP4 0.000 dead 0.002 fb 0.001
+  non-fiction (SEP)  c+LTS τ=0.2        KSδ 0.381 KSz 0.077 KSd 0.207 REP4 0.006 dead 0.002 fb 0.001
+  non-fiction (SEP)  b0: |s-μ|≤σ        KSδ 0.240 KSz 0.137 KSd 0.160 REP4 0.013 dead 0.017 fb 0.148
+  non-fiction (SEP)  τ=1.0 (sanity)     KSδ 0.215 KSz 0.054 KSd 0.172 REP4 0.002 dead 0.019 fb 0.000
+wrote /home/rendier/Projects/ThePlace/VAPMIP/Currentwork/Wernicke/typical_steps/results_content_words.json

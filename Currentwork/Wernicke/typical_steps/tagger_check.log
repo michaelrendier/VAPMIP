@@ -1,0 +1,35 @@
+## horror: 10 texts, 33657 sentences, 489611 tokens (9 s)
+class shares: NOUN 18.3%, VERB 14.7%, PRON 11.6%, ADP 11.2%, DET 10.5%, PROPN 6.8%, ADJ 6.2%, ADV 6.0%, AUX 5.3%, CONJ 3.5%, TO 2.3%, MODAL 1.0%, PART 0.8%, NUM 0.7%, WH 0.6%, EX 0.3%, INTJ 0.1%, X 0.0%
+content classes 52.7% of tokens, connecting classes 47.3%
+   more/ADJ than/ADP likely/ADV he'd/ADJ become/VERB so/ADV bored/ADJ as/ADP the/DET hours/NOUN crawled/VERB by/ADP that/DET one/NUM day/NOUN he'd/VERB simply/ADV forget/VERB to/TO breathe/VERB
+   then/ADV maybe/ADV people/NOUN would/MODAL get/VERB to/TO wondering/VERB why/WH such/DET a/DET fine/ADJ young/ADJ lad/NOUN had/AUX perished/VERB in/ADP his/PRON prime/NOUN
+   because/ADP tommy/NOUN is/AUX an/DET archaic/ADJ british/ADJ slang/ADJ term/NOUN referring/VERB to/TO army/VERB rations/NOUN leading/VERB to/TO the/DET term/NOUN tommies/NOUN as/ADP a/DET word/NOUN used/VERB to/TO identify/VERB british/ADJ
+   the/DET oxford/PROPN unabridged/PROPN dictionary/PROPN while/ADP not/ADV identifying/VERB the/DET term/NOUN itself/PRON at/ADP least/ADJ suggests/NOUN that/ADP tommyknockers/NOUN are/AUX the/DET ghosts/NOUN of/ADP miners/NOUN who/PRON died/VERB of/ADP starvation/NOUN
+
+
+## fantasy: 10 texts, 32293 sentences, 526026 tokens (9 s)
+class shares: NOUN 17.6%, VERB 15.1%, PRON 12.2%, ADP 11.4%, DET 10.1%, PROPN 6.9%, ADJ 6.2%, ADV 6.0%, AUX 5.1%, CONJ 3.5%, TO 2.7%, MODAL 1.2%, PART 0.6%, WH 0.5%, NUM 0.5%, EX 0.3%, INTJ 0.0%, X 0.0%
+content classes 52.2% of tokens, connecting classes 47.8%
+   he/PRON grunted/VERB as/ADP he/PRON heaved/VERB another/DET shovelful/NOUN of/ADP soft/ADJ mud/NOUN from/ADP beneath/ADP the/DET wheel/NOUN of/ADP their/PRON foundered/VERB travel/NOUN wagon/NOUN
+   and/CONJ the/DET hole/NOUN immediately/ADV filled/VERB up/PART with/ADP water/NOUN
+   before/ADP long/ADJ pug's/PROPN emerging/VERB powers/NOUN have/AUX produced/VERB two/NUM miracles/NOUN and/CONJ won/VERB him/PRON a/DET duke's/PROPN favour/NOUN and/CONJ a/DET princess's/PROPN heart/NOUN
+   but/CONJ suddenly/ADV the/DET peace/NOUN in/ADP crydee/PROPN is/AUX shattered/VERB as/ADP mysterious/ADJ alien/NOUN invaders/NOUN swarm/VERB through/ADP the/DET kingdom/NOUN
+
+
+## kids: 10 texts, 24343 sentences, 353898 tokens (6 s)
+class shares: NOUN 17.4%, VERB 14.7%, ADP 11.3%, DET 11.0%, PRON 10.7%, ADV 6.6%, PROPN 6.6%, ADJ 6.0%, AUX 5.4%, CONJ 3.7%, TO 2.5%, MODAL 1.4%, PART 1.0%, NUM 0.7%, WH 0.6%, EX 0.4%, INTJ 0.1%, X 0.0%
+content classes 52.0% of tokens, connecting classes 48.0%
+   get/VERB down/PART tim/PROPN said/VERB julian/ADJ let/PROPN anne/PROPN have/AUX a/DET look/NOUN anne/PROPN was/AUX his/PRON young/ADJ sister/NOUN
+   she/PRON put/VERB her/PRON head/NOUN out/ADP of/ADP the/DET window/NOUN
+   chapter/NOUN one/NUM only/ADV one/NUM newspaper/NOUN carried/VERB the/DET story/NOUN in/ADP detail/NOUN under/ADP the/DET headline/NOUN treasures/PROPN stolen/PROPN from/PROPN museum/PROPN
+   several/ADJ celtic/PROPN works/NOUN of/ADP art/NOUN were/AUX stolen/VERB from/ADP the/DET british/ADJ museum/PROPN yesterday/NOUN one/NUM of/ADP them/PRON worth/VERB more/ADJ than/ADP
+
+
+## non-fiction (SEP): 24 texts, 11881 sentences, 327928 tokens (6 s)
+class shares: NOUN 25.2%, ADP 14.4%, DET 11.7%, ADJ 10.9%, VERB 10.0%, PROPN 5.7%, AUX 4.9%, ADV 4.6%, PRON 3.8%, CONJ 3.5%, TO 2.6%, MODAL 1.3%, NUM 0.5%, WH 0.4%, EX 0.2%, PART 0.2%, X 0.1%, INTJ 0.0%
+content classes 57.0% of tokens, connecting classes 43.0%
+   we/PRON also/ADV believe/VERB that/ADP we/PRON are/AUX individuals/NOUN whose/PRON psychology/NOUN and/CONJ bodies/NOUN are/AUX distinct/ADJ from/ADP others/NOUN
+   for/ADP example/NOUN our/PRON own/ADJ thoughts/NOUN and/CONJ feelings/NOUN can/MODAL of/ADP course/NOUN be/AUX communicated/VERB to/TO others/NOUN but/CONJ in/ADP some/DET special/ADJ way/NOUN they/PRON seem/VERB to/TO be/AUX ours/NOUN
+   this/DET semantics/NOUN pre/VERB dates/VERB the/DET development/NOUN of/ADP dependence/NOUN logic/ADJ proper/NOUN and/CONJ it/PRON was/AUX originally/ADV developed/VERB by/ADP wilfrid/PROPN hodges/PROPN in/ADP the/DET context/NOUN of/ADP if/PROPN logic/ADJ
+   there/EX also/ADV exists/VERB a/DET game/NOUN theoretic/ADJ semantics/NOUN for/ADP dependence/NOUN logic/NOUN based/VERB on/ADP games/NOUN of/ADP imperfect/ADJ information/NOUN and/CONJ roughly/ADV analogous/ADJ to/TO the/DET game/NOUN theoretic/ADJ semantics/NOUN
+

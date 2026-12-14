@@ -9,11 +9,15 @@ import collections, json, math, random, re, sys, time, zipfile
 from pathlib import Path
 import numpy as np
 import scipy.sparse as sp
+import constructors as K
 from scipy.special import ndtri
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "swartz_harness"))
 QUICK = "--quick" in sys.argv
+REP = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--rep=")), "words")      # words | content_words | classes | content_classes (round 2: PREREG_2_constructors.md)
+assert REP in ("words", "content_words", "classes", "content_classes"), REP
+MINCOUNT = 3 if REP.endswith("words") else 1                                                  # words with train count >= 3 (round 1); classes: the whole tag set
 N_CHAINS, L, BOOT, SEED, TAUS = (200 if QUICK else 2000), 30, (20 if QUICK else 100), 2026, (0.95, 0.2)
 TOK = re.compile(r"[a-z]+(?:'[a-z]+)?|[.!?]")
 BOOKS = Path.home() / "Documents/Literature-Fiction/eBooks"
@@ -50,7 +54,7 @@ def sentences(text):
 class Model:
     def __init__(self, train_sents):
         uni = collections.Counter(w for s in train_sents for w in s)
-        self.vocab = sorted(w for w, c in uni.items() if c >= 3)
+        self.vocab = sorted(w for w, c in uni.items() if c >= MINCOUNT)
         self.ix = {w: i for i, w in enumerate(self.vocab)}
         V = len(self.vocab)
         bi = collections.Counter()
@@ -224,6 +228,8 @@ def ks(x, y):
 def real_steps(model, sents):
     """Held-out steps: context read (has successors) and the bigram read in training (covered). Counts the unread ones."""
     out = {"s": [], "delta": [], "z": [], "d": []}
+    uni_s, top1 = [], []                                        # round 2: unigram surprisal of the next symbol and whether argmax P(.|prev) was it, over the SAME covered steps
+    pu = model.unigram / model.unigram.sum()
     tot = unread = oov = 0
     for w in sents:
         for a, b in zip(w, w[1:]):
@@ -240,7 +246,12 @@ def real_steps(model, sents):
             j = int(hit[0])
             for k in out:
                 out[k].append(r[k][j])
-    return {k: np.array(v) for k, v in out.items()}, {"steps": tot, "covered": len(out["s"]), "unread_bigram": unread, "out_of_vocab": oov}
+            uni_s.append(-math.log2(pu[ib])); top1.append(int(r["cols"][int(np.argmax(r["p"]))] == ib))
+    cov = {"steps": tot, "covered": len(out["s"]), "unread_bigram": unread, "out_of_vocab": oov}
+    if out["s"]:
+        ce, cu = float(np.mean(out["s"])), float(np.mean(uni_s))
+        cov.update({"CE_model": ce, "CE_uni": cu, "F": (cu - ce) / cu, "top1": float(np.mean(top1)), "unread_share": unread / max(tot - oov, 1)})
+    return {k: np.array(v) for k, v in out.items()}, cov
 
 
 def boot_ks(g, real, key, rng):
@@ -264,8 +275,8 @@ def spearman(x, y):
 def run_corpus(name, texts):
     t0 = time.time()
     tr, he = [], []
-    for t in texts:
-        ss = sentences(t)
+    per_text = [sentences(t) for t in texts] if REP == "words" else [K.rep_sentences(tt, REP) for tt in K.tag_corpus(name, texts)]
+    for ss in per_text:
         k = int(len(ss) * 0.9)
         tr += ss[:k]; he += ss[k:]
     model = Model(tr)
@@ -273,7 +284,8 @@ def run_corpus(name, texts):
     half_a, cov_a = real_steps(model, he[0::2])
     half_b, cov_b = real_steps(model, he[1::2])
     floor = {k: ks(half_a[k], half_b[k]) for k in ("delta", "z", "d")}
-    res = {"corpus": name, "train_sents": len(tr), "heldout_sents": len(he), "vocab": len(model.vocab), "coverage": cov, "mu_s": model.mu_s, "sd_s": model.sd_s, "mu_d": model.mu_d, "sd_d": model.sd_d,
+    top = sorted(zip(model.vocab, model.unigram), key=lambda x: -x[1])[:15]
+    res = {"rep": REP, "unigram_top15": [(w, float(n / model.unigram.sum())) for w, n in top], "corpus": name, "train_sents": len(tr), "heldout_sents": len(he), "vocab": len(model.vocab), "coverage": cov, "mu_s": model.mu_s, "sd_s": model.sd_s, "mu_d": model.mu_d, "sd_d": model.sd_d,
            "noise_floor_KS": floor, "real": {k: {"mean": float(np.nanmean(v)), "sd": float(np.nanstd(v)), "median": float(np.nanmedian(v))} for k, v in real.items()}}
     # H2: coverage of the bands on held-out real steps
     res["band_coverage_real"] = {"raw |s-mu|<=sd": float(np.mean(np.abs(real["s"] - model.mu_s) <= model.sd_s)), "|z|<=1": float(np.mean(np.abs(real["z"]) <= 1)),
@@ -307,5 +319,6 @@ if __name__ == "__main__":
     for name, texts in todo:
         print(f"== {name}: {len(texts)} texts", flush=True)
         out.append(run_corpus(name, texts))
-    (HERE / ("results_quick.json" if QUICK else "results.json")).write_text(json.dumps(out, indent=1, ensure_ascii=False, default=float))
-    print("wrote", HERE / ("results_quick.json" if QUICK else "results.json"))
+    fn = HERE / (f"results_quick_{REP}.json" if QUICK else f"results_{REP}.json")
+    fn.write_text(json.dumps(out, indent=1, ensure_ascii=False, default=float))
+    print("wrote", fn)

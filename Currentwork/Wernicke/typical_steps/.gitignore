@@ -1,0 +1,4 @@
+tagcache/
+*.pkl
+quick.log
+quick.time
