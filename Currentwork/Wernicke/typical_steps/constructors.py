@@ -38,12 +38,15 @@ def tag_corpus(name, texts):
 
 
 def rep_sentences(tagged_text, rep):
-    """rep: content_words | classes | content_classes (words use round 1's own sentences())."""
+    """rep: content_words | classes | content_classes | classes_o2 | classes_o3 (words use round 1's own sentences())."""
     out = []
     for sent in tagged_text:
         if rep.startswith("content"):
             sent = [(w, c) for w, c in sent if c in CONTENT]
         sym = [w if rep.endswith("words") else c for w, c in sent]
+        if rep.startswith("classes_o"):                          # round 3: the state is the last k classes, so a transition is P(next class | previous k classes); every token kept
+            k = int(rep[-1])
+            sym = ["|".join(sym[i:i + k]) for i in range(len(sym) - k + 1)]
         if len(sym) >= 2:
             out.append(sym)
     return out

@@ -16,7 +16,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "swartz_harness"))
 QUICK = "--quick" in sys.argv
 REP = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--rep=")), "words")      # words | content_words | classes | content_classes (round 2: PREREG_2_constructors.md)
-assert REP in ("words", "content_words", "classes", "content_classes"), REP
+assert REP in ("words", "content_words", "classes", "content_classes", "classes_o2", "classes_o3"), REP
 MINCOUNT = 3 if REP.endswith("words") else 1                                                  # words with train count >= 3 (round 1); classes: the whole tag set
 N_CHAINS, L, BOOT, SEED, TAUS = (200 if QUICK else 2000), 30, (20 if QUICK else 100), 2026, (0.95, 0.2)
 TOK = re.compile(r"[a-z]+(?:'[a-z]+)?|[.!?]")
@@ -71,6 +71,16 @@ class Model:
         self.M = self.P.copy()
         self.M.data = np.sqrt(self.M.data)                      # sqrt P: Bhattacharyya coefficient = M[a] . M[b]
         self.unigram = np.array([uni[w] for w in self.vocab], dtype=np.float64)
+        # information baseline: the unigram of the TARGET symbol. For the order-k class chains (round 3) a state is "c1|c2|..", its target is the LAST class, so the baseline is the class marginal
+        # (the same for every order, which makes F comparable across C, o2, o3); for every other representation it is the symbol's own unigram.
+        if REP.startswith("classes_o"):
+            marg = collections.Counter()
+            for w, n in zip(self.vocab, self.unigram):
+                marg[w.split("|")[-1]] += n
+            tot = sum(marg.values())
+            self.pu_target = np.array([marg[w.split("|")[-1]] / tot for w in self.vocab])
+        else:
+            self.pu_target = self.unigram / self.unigram.sum()
         self.H = np.zeros(V)                                    # conditional entropy of each row, bits
         for a in range(V):
             lo, hi = self.P.indptr[a], self.P.indptr[a + 1]
@@ -229,7 +239,7 @@ def real_steps(model, sents):
     """Held-out steps: context read (has successors) and the bigram read in training (covered). Counts the unread ones."""
     out = {"s": [], "delta": [], "z": [], "d": []}
     uni_s, top1 = [], []                                        # round 2: unigram surprisal of the next symbol and whether argmax P(.|prev) was it, over the SAME covered steps
-    pu = model.unigram / model.unigram.sum()
+    pu = model.pu_target
     tot = unread = oov = 0
     for w in sents:
         for a, b in zip(w, w[1:]):
