@@ -1,0 +1,102 @@
+## Phase 48: Sense and Semantic Disambiguation — the Path So Far (2026-12-13)
+
+*Claude Sonnet 5.5, at Cody's direction: write down the sense-disambiguation work as it was travelled, in order, with what each attempt returned, and record the distinction he drew on 2026-12-13 between sense disambiguation and semantic disambiguation. Labels: ESTABLISHED (cited), OURS, THEORETICAL, OPEN; the suffix `:CALCULATED` marks a number a script of ours printed. Nothing on this page is a fix: it is the record of why one is wanted.*
+
+---
+
+### The phase
+
+Every count the Monad keeps about usage lands on a *word*, and every structure it keeps about meaning lives on a *synset*. Between the two is a choice: which synset did this token mean? Five times since 2026-10-13 that choice has been made some way and measured. This page lists them in order, shows the one counting rule that makes no choice at all (Listing 1), and records what Cody asked for next.
+
+**The distinction (Cody, 2026-12-13).** *Sense* disambiguation picks one synset for one token. *Semantic* disambiguation is different: the convergence and the gradient the Monad follows must be based in **semantic neighbourhoods**, and those neighbourhoods must be based on the **statistical variation recorded from the ingested corpus**, counting **both kinds of exposure: reading and usage**. A neighbourhood is not a WordNet distance and not a single sense pick. (Cody's design of 2026-12-11, design only and not built: the read-count stays with the synsets, and the use-count rides on the word's prime as a decimal, kept both as a lifetime total and as a per-response counter.)
+
+---
+
+### The path, in order
+
+| # | date | attempt | what it returned | where |
+|---|------|---------|------------------|-------|
+| 1 | 2026-10-13 | An extended-Lesk of our own: the gloss of a sense plus the glosses of its related synsets, against the glosses of the context words' senses; tagger trained offline on UD English-EWT (UPOS 0.9389 on its test set; 0.8729 with the unigram+bigram backoff). Four illustrative prompts. | `bank`, `plant` (power), `first reactor`, `neutron`, `fission` right. **Failed** on "neutron generation in different reactor types": `reactor` → `reactor.n.01` (electrical), `generation` → `coevals.n.01`; wanted `nuclear_reactor.n.01` and `generation.n.06`. Six words give almost no gloss overlap, and the topical tie is not in the glosses either. The tagger called "produces" a noun. :CALCULATED | `ContextPlease/claude/scratchpad/2026-10-13_nltk_extraction_pipeline/` |
+| 1b | 2026-10-13 | Same pipeline plus a **topic bag**: a search-engine overview of "neutron generation" ingested (links stripped) into a 114-lemma bag; sense score = overlap of the sense's bag with the topic bag. | `reactor` → `nuclear_reactor.n.01` (21 against 2), `generation` → `generation.n.06` (3 against 2: a thin margin), `neutron` right. **Wrong:** `type` → `type.n.06` (a printing block; 2 against 1 is noise). Generic words need a margin rule or a most-frequent-sense fallback. :CALCULATED | same directory, `topic_bag.py` |
+| 2 | 2026-10-13 | Lesk (ESTABLISHED: NLTK's `lesk`) against most-frequent-sense against **personalised PageRank** (ESTABLISHED method, our graph: the 19 `RELATION_METHODS`, undirected) on seven hand-picked sentences. | Each method got **2 of 7**. The graph has 117,659 synsets and 285,946 directed edges, builds in 13.9 s and answers in about 50–80 ms a query. Reading: taxonomy-only edges lack the topical tie (neutron – reactor – generation); an associative or gloss edge family is needed. The sentences are a sketch, not a benchmark. :CALCULATED | `scratchpad/2026-10-13_wsd_lesk_vs_ppr/` (`wsd.py`, `output.txt`) |
+| 3 | 2026-10-17 | The **straight ruleset** (Cody: no training, deterministic): regex tokenizer, closed-class tables, WordNet 3.0 lookups, ordered disambiguation rules; the same input always gives the same output. It also reports a **granularity indicator**: WordNet depth, sense count and hyponym count, with the share of technical or unknown words. | Built and run on Cody's own prompts; failures are used to fix, not to disqualify. | `VAPMIP/Currentwork/Wernicke/extractor/` (`extract_v0.py`, `README.md`) |
+| 4 | 2026-12-11 | **Basin "rain"**: gathering a basin's answer words by WordNet radius **without** sense disambiguation. | One hop is about 3,900 lemmas, two hops about 14,900, three hops about 34,000 (a third of WordNet). Closeness beats band-matched random only near (×2.03 at hop 0, ×1.48 at hop 1, ×0.97 at hop 2, ×0.64 at hop 3); a same-size top-frequency list beats WordNet closeness (×3.46 against ×2.44 at 300 words). :CALCULATED | `VAPMIP/Currentwork/Wernicke/basin_rain/RESULTS_2026-12-11.md` |
+| 5 | 2026-12-12 | **Tone** against VADER and SentiWordNet. | Agreement 94–96 % for fear, sadness, love, rage. The anomalies chased to their source were polysemy with no disambiguation: `love`, `respect`, `heart` read anger as joy; `scene` and `fit` read joy as anger (WordNet's emotional-outburst senses). :CALCULATED | `VAPMIP/Currentwork/Wernicke/tone/RESULTS_2026-12-12.md` |
+| 6 | 2026-12-13 | **No choice at all**: split a word's count equally over its noun synsets and add each share to the synset and its ancestors (Listing 1), to measure usage at WordNet nodes per basin. | Works as a count; cannot tell the senses apart, as the transcript below shows. The measurements it supported are exploratory, and say so. :CALCULATED | `VAPMIP/Currentwork/Wernicke/taxonomy_field/` (`equal_split.py`, `explore.py`, `explore_output.md`) |
+
+---
+
+### Listing 1 — counting without a sense choice (OURS)
+
+Extracted verbatim from `VAPMIP/Currentwork/Wernicke/taxonomy_field/equal_split.py` (docstring removed); `tests/test_phase48_listing.py` re-extracts it, compares it with this page, and runs it cold.
+
+```python
+import collections
+from nltk.corpus import wordnet as wn
+
+
+def equal_split(nouns):
+    direct, cum = collections.Counter(), collections.Counter()
+    for word in nouns:
+        lemma = wn.morphy(word, "n")
+        synsets = wn.synsets(lemma, "n") if lemma else []
+        for s in synsets:
+            share = 1 / len(synsets)
+            direct[s] += share
+            for a in {s} | set(s.closure(lambda x: x.hypernyms() + x.instance_hypernyms())):
+                cum[a] += share
+    return direct, cum
+```
+
+Literal session (Convention D; `VAPMIP/.venv/bin/python`, WordNet 3.0 through NLTK; twelve tokens of the word `field`):
+
+```text
+>>> direct, cum = equal_split(["field"] * 12)
+>>> len(wn.synsets("field", "n"))
+17
+>>> tract = wn.synset("tract.n.01")
+>>> round(cum[tract], 3)
+2.118
+>>> for c in sorted(tract.hyponyms(), key=lambda s: -cum[s])[:3]:
+...     print("%-22s %.3f" % (c.name(), cum[c]))
+playing_field.n.02     0.706
+battlefield.n.01       0.706
+field.n.01             0.706
+```
+
+The word has 17 noun senses, so each gets 1/17. Three of them sit under `tract.n.01`, which collects 3 × 12/17 = 2.118; the sense meant (`field.n.01`, land cleared of trees) gets exactly what the battlefield and the playing field get. Under this rule a basin's usage at a node is smeared over every sense of every word in it. That is the limit the exploratory numbers in `explore_output.md` carry (its "examples" section shows `right_field` and `public_square` among the children of `tract`).
+
+---
+
+### What the path shows
+
+* No method tried so far chose senses well on short prompts: 2 of 7 each (entry 2); right on four short prompts and wrong on the one with the least context (entry 1); right once a topic bag supplied context, wrong where the word is generic (entry 1b).
+* The context that fixed the failures was **not in WordNet**: the neutron – reactor – generation tie came from ingested text, never from glosses or edges (entries 1, 1b, 2).
+* Without a sense choice, WordNet neighbourhoods are too wide to be a neighbourhood (entry 4) and polysemy leaks into every measure built on words (entries 5, 6).
+* A frequency list beat WordNet closeness at gathering a basin's words (entry 4): usage carries information the graph does not.
+
+Taken with the distinction above, the record asks for the neighbourhood to be built from the corpus first and for a sense to be read from it afterwards, not the other way round.
+
+---
+
+### What is wanted and not built (THEORETICAL)
+
+```text
+semantic_neighbourhood(synset s, basin b)                 THEORETICAL, nothing here runs
+  inputs   reading_count_b(t)   per synset t     (the read-count, kept with the synsets)
+           usage_count_b(t)     per synset t     (the use-count, a decimal on the prime)
+           window statistics    from the ingested text (the A-matrix couplings that `monad_learn_ex` in `PtolC/monad.c` already accumulates)
+  output   N_b(s): the synsets whose recorded association with s, in basin b, exceeds what
+           chance gives at the same counts (a null of the same mass: a comparison scored only on
+           steps whose exact context was read favours sparse contexts; `Currentwork/Wernicke/typical_steps/RESULTS_3.md`)
+  property both exposures are kept separate (read, used), so the gap between them is a quantity
+  property a new synset or a new count changes N_b(s) by an update, not a rebuild
+  open     how a token's sense is then read from N_b; what is a basin (topic x register);
+           what is counted (word, slot or neighbourhood)
+```
+
+---
+
+### Pointers
+
+Entries 1–1b: `ContextPlease/claude/scratchpad/2026-10-13_nltk_extraction_pipeline/` (`README.md`, `extract.py`, `topic_bag.py`, `tagger_train.py`). Entry 2: `ContextPlease/claude/scratchpad/2026-10-13_wsd_lesk_vs_ppr/` (`wsd.py`, `output.txt`; it ran in `PtolemyDesktop/.venv`). Entry 3: `VAPMIP/Currentwork/Wernicke/extractor/`. Entry 4: `.../basin_rain/RESULTS_2026-12-11.md`. Entry 5: `.../tone/RESULTS_2026-12-12.md`. Entry 6 and Listing 1: `.../taxonomy_field/`. Related pages: Phase 31 (WordNet box kites), Phase 43 (semantic orbweaver pathway construction), Phase 44 (the usage channel), `Live-Vocabulary.md`, `Scaled-Kite-English-Thought-Center-Context.md`. Cited, not fetched: M. Lesk (1986), "Automatic sense disambiguation using machine readable dictionaries" (SIGDOC); P. Resnik (1995), information content over a taxonomy (IJCAI); L. Page, S. Brin et al. (1999), PageRank (personalised: Haveliwala 2002). The Literature Download Protocol has not been run for these; they are named from the author's and the assistant's knowledge and are to be fetched and title-page checked before any paper cites them.
