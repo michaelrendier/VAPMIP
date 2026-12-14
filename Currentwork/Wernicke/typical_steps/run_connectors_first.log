@@ -1,0 +1,65 @@
+== horror: A steps 49563  B steps 22444  (2.4 s)
+   A1 vs U      n  46192  Δ +0.562 [+0.551, +0.572]  x-coverage 100 %
+   A0 vs U      n  42407  Δ +0.397 [+0.388, +0.407]  x-coverage 99 %
+   A4 vs U      n  42147  Δ +0.599 [+0.588, +0.609]  x-coverage 99 %
+   A2 vs A1     n  42773  Δ +0.091 [+0.087, +0.095]  x-coverage 100 %
+   A3 vs A1     n  38935  Δ +0.124 [+0.117, +0.131]  x-coverage 98 %
+   A3 vs A2     n  38935  Δ +0.030 [+0.026, +0.034]  x-coverage 98 %
+   A4 vs A1     n  42147  Δ +0.057 [+0.052, +0.060]  x-coverage 99 %
+   A4 vs A0     n  42147  Δ +0.200 [+0.193, +0.206]  x-coverage 99 %
+   A5 vs A4     n  29025  Δ +0.550 [+0.534, +0.566]  x-coverage 68 %
+   A5 vs A1     n  29028  Δ +0.598 [+0.581, +0.614]  x-coverage 68 %
+   B1 vs B0     n   5285  Δ +4.160 [+4.069, +4.263]  x-coverage 24 %
+   B2 vs B0     n   4109  Δ +5.784 [+5.685, +5.892]  x-coverage 18 %
+   B3 vs B0     n  14725  Δ +1.303 [+1.275, +1.333]  x-coverage 66 %
+   B2 vs B1     n   4109  Δ +1.152 [+1.112, +1.190]  x-coverage 18 %
+   B3 vs B1     n   4877  Δ -2.747 [-2.837, -2.668]  x-coverage 66 %
+== fantasy: A steps 52482  B steps 24529  (2.6 s)
+   A1 vs U      n  49247  Δ +0.534 [+0.524, +0.545]  x-coverage 100 %
+   A0 vs U      n  45589  Δ +0.374 [+0.365, +0.384]  x-coverage 99 %
+   A4 vs U      n  45314  Δ +0.576 [+0.565, +0.586]  x-coverage 99 %
+   A2 vs A1     n  45963  Δ +0.098 [+0.093, +0.103]  x-coverage 100 %
+   A3 vs A1     n  42160  Δ +0.133 [+0.127, +0.139]  x-coverage 98 %
+   A3 vs A2     n  42160  Δ +0.032 [+0.028, +0.037]  x-coverage 98 %
+   A4 vs A1     n  45314  Δ +0.059 [+0.055, +0.062]  x-coverage 99 %
+   A4 vs A0     n  45314  Δ +0.201 [+0.194, +0.207]  x-coverage 99 %
+   A5 vs A4     n  32013  Δ +0.608 [+0.594, +0.619]  x-coverage 70 %
+   A5 vs A1     n  32016  Δ +0.657 [+0.645, +0.670]  x-coverage 70 %
+   B1 vs B0     n   6109  Δ +4.528 [+4.433, +4.637]  x-coverage 25 %
+   B2 vs B0     n   4882  Δ +6.062 [+5.954, +6.170]  x-coverage 20 %
+   B3 vs B0     n  16622  Δ +1.339 [+1.319, +1.364]  x-coverage 68 %
+   B2 vs B1     n   4882  Δ +1.102 [+1.065, +1.142]  x-coverage 20 %
+   B3 vs B1     n   5679  Δ -3.036 [-3.121, -2.933]  x-coverage 68 %
+== kids: A steps 35557  B steps 16244  (1.7 s)
+   A1 vs U      n  33115  Δ +0.595 [+0.581, +0.610]  x-coverage 100 %
+   A0 vs U      n  30204  Δ +0.417 [+0.405, +0.427]  x-coverage 99 %
+   A4 vs U      n  29975  Δ +0.645 [+0.630, +0.661]  x-coverage 98 %
+   A2 vs A1     n  30608  Δ +0.118 [+0.112, +0.125]  x-coverage 100 %
+   A3 vs A1     n  27639  Δ +0.173 [+0.165, +0.184]  x-coverage 98 %
+   A3 vs A2     n  27639  Δ +0.051 [+0.044, +0.058]  x-coverage 98 %
+   A4 vs A1     n  29975  Δ +0.068 [+0.062, +0.074]  x-coverage 98 %
+   A4 vs A0     n  29975  Δ +0.229 [+0.219, +0.240]  x-coverage 98 %
+   A5 vs A4     n  21510  Δ +0.593 [+0.576, +0.609]  x-coverage 71 %
+   A5 vs A1     n  21515  Δ +0.645 [+0.628, +0.662]  x-coverage 71 %
+   B1 vs B0     n   4892  Δ +4.258 [+4.168, +4.347]  x-coverage 30 %
+   B2 vs B0     n   3884  Δ +5.716 [+5.610, +5.814]  x-coverage 24 %
+   B3 vs B0     n  11314  Δ +1.459 [+1.430, +1.495]  x-coverage 70 %
+   B2 vs B1     n   3884  Δ +1.052 [+1.003, +1.088]  x-coverage 24 %
+   B3 vs B1     n   4548  Δ -2.698 [-2.801, -2.604]  x-coverage 70 %
+== non-fiction (SEP): A steps 33953  B steps 18021  (1.6 s)
+   A1 vs U      n  32754  Δ +0.570 [+0.557, +0.582]  x-coverage 100 %
+   A0 vs U      n  31485  Δ +0.351 [+0.340, +0.362]  x-coverage 99 %
+   A4 vs U      n  31295  Δ +0.627 [+0.611, +0.641]  x-coverage 99 %
+   A2 vs A1     n  31515  Δ +0.113 [+0.105, +0.119]  x-coverage 100 %
+   A3 vs A1     n  29791  Δ +0.155 [+0.147, +0.163]  x-coverage 98 %
+   A3 vs A2     n  29791  Δ +0.034 [+0.029, +0.039]  x-coverage 98 %
+   A4 vs A1     n  31295  Δ +0.062 [+0.056, +0.067]  x-coverage 99 %
+   A4 vs A0     n  31295  Δ +0.275 [+0.265, +0.288]  x-coverage 99 %
+   A5 vs A4     n  22118  Δ +0.565 [+0.545, +0.584]  x-coverage 70 %
+   A5 vs A1     n  22121  Δ +0.610 [+0.592, +0.629]  x-coverage 70 %
+   B1 vs B0     n   4139  Δ +5.819 [+5.696, +5.949]  x-coverage 23 %
+   B2 vs B0     n   3564  Δ +7.021 [+6.887, +7.154]  x-coverage 20 %
+   B3 vs B0     n  12289  Δ +1.272 [+1.245, +1.300]  x-coverage 68 %
+   B2 vs B1     n   3564  Δ +0.858 [+0.817, +0.899]  x-coverage 20 %
+   B3 vs B1     n   3903  Δ -4.362 [-4.485, -4.252]  x-coverage 68 %
+wrote results_connectors.json
