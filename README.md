@@ -34,6 +34,7 @@ Open: context flow, carrying the prompt's topic through the reply as discrete wo
 
 | to learn | read |
 |---|---|
+| **the Monad through all its incarnations** (a plain overview: timeline, the four harnesses, the core step by step, what was measured, where it lands) | `docs/wiki/The-Monad-Through-Its-Incarnations.md`; measurements in Ainulindale wiki 156 |
 | the scaled/scalar boxkite | `Currentwork/Broca/README.md`, `docs/wiki/Scaled-Kite-English-Thought-Center-Context.md`, `docs/wiki/Boxkite-Relational-Atlas.md` |
 | the orbweaver | `Currentwork/Wernicke/README.md`, `docs/semantic_orbweaver_notes.md` |
 | the context-flow tests | `docs/context_flow_spec/` (95 tests) |
