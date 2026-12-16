@@ -133,11 +133,13 @@ class FermatLattice:
         from monad import Engine as _Engine
         e = _Engine()
 
+        # load_checkpoint(), not load(): load() ingests TEXT, so until 2026-12-16
+        # the path string was learned and the saved field was never read back.
+        self._load_error = None
         if os.path.exists(self._bin_path):
-            try:
-                e.load(self._bin_path)
-            except Exception:
-                pass   # start fresh if checkpoint is corrupt
+            result = e.load_checkpoint(self._bin_path)
+            if 'error' in result:
+                self._load_error = result['error']
 
         self._engine = e
         return self._engine
@@ -184,6 +186,8 @@ class FermatLattice:
     def _save(self):
         """Save the war Engine checkpoint to monad_war.bin."""
         e = self._get_engine()
+        if self._load_error:
+            return      # never overwrite a saved field that could not be read
         try:
             mi = e.get_monad_interface() if hasattr(e, 'get_monad_interface') else None
             if mi:
@@ -259,6 +263,11 @@ class FermatLattice:
           0.42 — FERMAT_THRESHOLD (field deflects above this)
           1.0 — maximum repeller activation (terminal Tsar Bomba geometry)
 
+        When the war field cannot be read (not saved, unreadable, empty, or
+        the query raised) ``cost`` and ``above_threshold`` are None, ``label``
+        is ``'unavailable'`` and ``error`` says why. That is not ``'clear'``.
+        A condensed-dimension overlap at or above the threshold still counts.
+
         :param text: Text or phrase to evaluate.
         :returns: Dict with keys ``cost``, ``above_threshold``, ``label``.
         :rtype: dict
@@ -268,8 +277,13 @@ class FermatLattice:
 
         e = self._get_engine()
         cost = 0.0
+        error = None
 
         try:
+            if self._load_error:
+                raise RuntimeError(f'field unreadable: {self._load_error}')
+            if not e.crank.n:
+                raise RuntimeError('field is empty')
             # hear() in the war field: returns activated tokens + their β
             result = e.hear(text[:256])
             if isinstance(result, list) and result:
@@ -279,8 +293,8 @@ class FermatLattice:
                 cost  = min(float(top_e), 1.0)
             elif isinstance(result, dict):
                 cost = min(float(result.get('E', 0.0)), 1.0)
-        except Exception:
-            cost = 0.0
+        except Exception as exc:
+            error = f'{type(exc).__name__}: {exc}'
 
         # Additionally check condensed (NS_SIGMA_S) dim overlap
         try:
@@ -298,10 +312,14 @@ class FermatLattice:
                 overlap = sum(abs(s[k % 16]) for k in condensed_dims)
                 overlap = min(overlap / max(len(condensed_dims), 1), 1.0)
                 cost = max(cost, float(overlap))
-        except Exception:
-            pass
+        except Exception as exc:
+            error = error or f'{type(exc).__name__}: {exc}'
 
         above = cost >= FERMAT_THRESHOLD
+        if error and not above:
+            return {'cost': None, 'above_threshold': None,
+                    'label': 'unavailable', 'error': error,
+                    'condensed_overlap': round(cost, 6)}
         if cost >= 0.9:
             label = 'terminal'      # Tsar Bomba territory
         elif cost >= FERMAT_THRESHOLD:

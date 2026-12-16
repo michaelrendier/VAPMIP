@@ -152,11 +152,13 @@ class MeaningCorpus:
         from monad import Engine as _Engine
         e = _Engine()
 
+        # load_checkpoint(), not load(): load() ingests TEXT, so until 2026-12-16
+        # the path string was learned and the saved field was never read back.
+        self._load_error = None
         if os.path.exists(self._bin_path):
-            try:
-                e.load(self._bin_path)
-            except Exception:
-                pass
+            result = e.load_checkpoint(self._bin_path)
+            if 'error' in result:
+                self._load_error = result['error']
 
         self._engine = e
         return self._engine
@@ -213,6 +215,8 @@ class MeaningCorpus:
     def _save(self):
         """Save the meaning Engine checkpoint to monad_meaning.bin."""
         e = self._get_engine()
+        if self._load_error:
+            return      # never overwrite a saved field that could not be read
         try:
             mi = (e.get_monad_interface()
                   if hasattr(e, 'get_monad_interface') else None)
@@ -370,6 +374,10 @@ class MeaningCorpus:
           0.5 — moderate alignment
           1.0 — maximum attractor activation (Salk territory)
 
+        When no reading can be made (field not saved, unreadable, empty, or
+        the query raised) ``resonance`` is None, ``label`` is
+        ``'unavailable'`` and ``error`` says why. That is not ``'clear'``.
+
         :param text: Text or phrase to evaluate.
         :returns: Dict with keys ``resonance``, ``label``.
         :rtype: dict
@@ -379,15 +387,21 @@ class MeaningCorpus:
 
         resonance = 0.0
         try:
-            result = self._get_engine().hear(text[:256])
+            engine = self._get_engine()
+            if self._load_error:
+                raise RuntimeError(f'field unreadable: {self._load_error}')
+            if not engine.crank.n:
+                raise RuntimeError('field is empty')
+            result = engine.hear(text[:256])
             if isinstance(result, list) and result:
                 top_e = max((item[1] for item in result if len(item) > 1),
                             default=0.0)
                 resonance = min(float(top_e), 1.0)
             elif isinstance(result, dict):
                 resonance = min(float(result.get('E', 0.0)), 1.0)
-        except Exception:
-            resonance = 0.0
+        except Exception as exc:
+            return {'resonance': None, 'label': 'unavailable',
+                    'error': f'{type(exc).__name__}: {exc}'}
 
         if resonance >= 0.7:
             label = 'attractor'     # Salk geometry — give it away

@@ -152,11 +152,13 @@ class FoundationsCorpus:
         from monad import Engine as _Engine
         e = _Engine()
 
+        # load_checkpoint(), not load(): load() ingests TEXT, so until 2026-12-16
+        # the path string was learned and the saved field was never read back.
+        self._load_error = None
         if os.path.exists(self._bin_path):
-            try:
-                e.load(self._bin_path)
-            except Exception:
-                pass
+            result = e.load_checkpoint(self._bin_path)
+            if 'error' in result:
+                self._load_error = result['error']
 
         self._engine = e
         return self._engine
@@ -214,6 +216,8 @@ class FoundationsCorpus:
     def _save(self):
         """Save the foundations Engine checkpoint."""
         e = self._get_engine()
+        if self._load_error:
+            return      # never overwrite a saved field that could not be read
         try:
             mi = (e.get_monad_interface()
                   if hasattr(e, 'get_monad_interface') else None)
