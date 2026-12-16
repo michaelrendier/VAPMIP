@@ -391,7 +391,7 @@ static void print_rtfm(void)
 
 "FIVE DERIVATIONS — FIVE UNIVERSAL CONSTANTS WITHOUT SCAFFOLDING\n"
 "  π: appears in Riemann zero density γₙ ≈ 2πn/ln(n) — the prime ordering\n"
-"  √2: |Ω − D*×ln(10)| = 1/(1000√2) — Yang-Mills ground state gap\n"
+"  √2: |Ω − 0.24600×ln(10)| = 0.000707, a rounding residue of d*; not a mass gap (ACA-001)\n"
 "  e: recency decay w(n)=exp(−λ×age[n]) — presence function, not spiral\n"
 "  φ: golden walk step = round(N/φ²) = 9549 — maximum equidistribution\n"
 "  i: e^(iπ/2)=i marks θ=π/2 — boundary indicator, not a rotation\n\n"

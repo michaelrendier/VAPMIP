@@ -349,13 +349,12 @@ def verify_rb_degeneracy() -> Dict[str, object]:
 
 def test_d_star_invariant(texts: Sequence[str] = None) -> Dict[str, object]:
     """
-    ptol.c lines 13 and 111 claim: J_red x J_blue = d* = 0.24600, conserved
-    at ALL sigma.
+    ptol.c's header claimed J_red x J_blue = d* = 0.24600, conserved at ALL
+    sigma (wording corrected there 2026-12-16).
 
     This test EXPECTS TO FAIL. The claim was measured false in the
-    2026-07-21/22 session and is still uncorrected in ptol.c. It is
-    reproduced here so the falsity travels with the code instead of living
-    only in a context file.
+    2026-07-21/22 session and again from the C output on 2026-12-16. It is
+    reproduced here so the result travels with the code.
     """
     if texts is None:
         texts = ["the quick brown fox", "hot", "philadelphos speaks", "zero divisor"]
@@ -372,7 +371,7 @@ def test_d_star_invariant(texts: Sequence[str] = None) -> Dict[str, object]:
         'd_star': D_STAR,
         'any_within_1pct': any(abs(o - D_STAR) < 0.0025 for o in obs),
         'claim_holds': False if not any(abs(o - D_STAR) < 0.0025 for o in obs) else None,
-        'note': 'ptol.c lines 13/111 are aspirational, not derived. Still uncorrected there.',
+        'note': 'The claim does not hold; ptol.c comments corrected 2026-12-16.',
     }
 
 

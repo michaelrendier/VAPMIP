@@ -10,7 +10,10 @@
  *   J_blue shells (k=4-7, 12-15): x_k = Σ c_i · i^(-σ) · sin(2π·i / p_k)
  *
  * Default σ=½ (Eye H) is Noether forcing — not a free parameter.
- * J_red × J_blue = d* = 0.24600 is conserved at all σ (E=mc²).
+ * The per-channel products Σ_RB = x_k · x_partner(k) vary with input and σ.
+ * (This line said J_red × J_blue = d* = 0.24600 is conserved at all σ; measured
+ * 2026-12-16 from -r output, 4 inputs × 5 eyes: per channel [−0.074, +0.123],
+ * sum of 16 [−0.456, +0.647], P_red·P_blue [0.016, 0.250].)
  * Prime frequencies are the zero-free-parameter basis: {2,3,5,...,53}.
  *
  * The response is the shadow of the geometry.
@@ -277,7 +280,8 @@ static double spoke_angle(int k, double theta)
  * J_red  shells (k=0-3, k=8-11): cos channel — the forward conductor.
  *
  * Together they form the complete Marx generator circuit.
- * J_red × J_blue = d* = 0.24600 — conserved at ALL σ (E=mc²).
+ * Σ_RB = J_red × J_blue per channel; not constant in σ (measurement in the
+ * file header).
  */
 static double project(const unsigned char *s, int n, int k, double sig)
 {
@@ -2979,9 +2983,9 @@ int main(int argc, char *argv[])
     for (int k = 0; k < 16; k++)
         v[k] = (norm > 0.0) ? _x[k] / norm : 0.0;
 
-    /* Σ_RB = J_red × J_blue — the d* invariant.
+    /* Σ_RB = J_red × J_blue, per channel.
      * Partners: Shell1↔Shell2 (k↔k+4), Shell3↔Shell4 (k↔k+4 within shell).
-     * Product is conserved at all σ — energy converts form, never lost. */
+     * The products vary with input and σ (measurement in the file header). */
     double s_rb[16];
     for (int k = 0; k < 16; k++) {
         int partner = (k < 4) ? k+4 : (k < 8) ? k-4 :

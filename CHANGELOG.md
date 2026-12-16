@@ -4,6 +4,14 @@ All releases are preserved. Major versions: v2.0.0 = English out of the box; v3.
 
 ---
 
+## 2026-12-16: field checks, and comments brought up to date
+
+- `meaning_check` / `fermat_check` returned `clear` for every input (`Engine` has no `hear()`; the exception was swallowed). They now return `unavailable` with the reason. No reading is implemented yet.
+- `skills/meaning.py`, `fermat_lattice.py`, `foundations.py` loaded their field with `Engine.load(path)`, which ingests the path as text; they now use `load_checkpoint()` and never save over a file that failed to load. Tests: `tests/test_field_checks_fail_loudly.py`.
+- Comments only, no values changed: `ptol.c` (J_red × J_blue = d* does not hold: measured), `ptolemy.h`, `rotary_monad.h`, `ZD_rotary_monad.h`, `main.c` help text (GAP is a rounding residue of d*, ACA-001).
+
+---
+
 ## 2026-12-02: Driving the Boxkite (a registered plan) and the two-boxkites comparison
 
 - `docs/wiki/Driving-the-Boxkite.md`: Cody's note ("with two independent but parallel anchor points ... a person can literally drive a boxkite in the wind"), two readings of the anchors (e0/e8 = Fix(G2); the scalar kite's H and w), experiments D1-D5 with predictions written before any run, how it connects to C12 and the unit-circle arenas. **Nothing in it has been run.**

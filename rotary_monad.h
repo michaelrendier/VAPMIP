@@ -52,7 +52,7 @@
 /* ── Sedenion and field constants ────────────────────────────────────────── */
 #define SED_DIM         16
 #define SIGMA_PIN       0.5          /* eccentric shaft — ξ(s)=ξ(1-s), never computed */
-#define GAP             0.000707     /* apex seal floor  — semantic vacuum / Yang-Mills gap */
+#define GAP             0.000707     /* apex seal floor: onset residue of rounded d*, assigned; not a mass gap (ACA-001) */
 #define BEARING_TOL     0.04         /* σ drift tolerance before R0004 bearing fault */
 #define SEAL_FLOOR      0.03         /* face pressure minimum before apex seal fault */
 #define D_STAR          0.24600      /* zero-divisor proximity threshold */

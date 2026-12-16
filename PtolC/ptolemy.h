@@ -27,8 +27,10 @@
 #define MONAD_SPREAD_RADIUS  3
 #define MONAD_SPREAD_DECAY   1.0
 
-/* Yang-Mills mass gap regulator.
- * GAP = |Ω − d* × ln(10)| = |0.56714 − 0.24600 × 2.30259| = 0.000707 ≈ 1/(1000√2)
+/* Floor constant GAP: the onset residue of d* rounded to 0.24600, an assigned
+ * value, not a mass gap (ACA-001).  W(1) − 0.24600 × ln(10) = 0.000707357.
+ * (The five-digit 0.56714 gives 0.000704; with d*_taut = W(1)/ln 10 the
+ * difference is zero to 1e-12.)
  * Used as the floor in Coulomb coupling to prevent divergence when two words
  * share the same or adjacent zero, and to clamp J propagation in speak(). */
 #define MONAD_GAP  0.000707
