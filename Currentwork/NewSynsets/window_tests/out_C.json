@@ -1,0 +1,93 @@
+{
+ "rates_per_1000_nouns": {
+  "adventure": {
+   "files": 29,
+   "predicate": 19.66,
+   "attributive": 177.47
+  },
+  "belles_lettres": {
+   "files": 75,
+   "predicate": 22.55,
+   "attributive": 250.01
+  },
+  "editorial": {
+   "files": 27,
+   "predicate": 17.77,
+   "attributive": 242.73
+  },
+  "fiction": {
+   "files": 29,
+   "predicate": 19.14,
+   "attributive": 188.84
+  },
+  "government": {
+   "files": 30,
+   "predicate": 12.34,
+   "attributive": 227.1
+  },
+  "hobbies": {
+   "files": 36,
+   "predicate": 18.56,
+   "attributive": 229.25
+  },
+  "humor": {
+   "files": 9,
+   "predicate": 19.34,
+   "attributive": 209.78
+  },
+  "learned": {
+   "files": 80,
+   "predicate": 22.23,
+   "attributive": 254.91
+  },
+  "lore": {
+   "files": 48,
+   "predicate": 19.63,
+   "attributive": 235.14
+  },
+  "mystery": {
+   "files": 24,
+   "predicate": 19.72,
+   "attributive": 167.64
+  },
+  "news": {
+   "files": 44,
+   "predicate": 10.03,
+   "attributive": 171.05
+  },
+  "religion": {
+   "files": 17,
+   "predicate": 21.51,
+   "attributive": 261.89
+  },
+  "reviews": {
+   "files": 17,
+   "predicate": 22.36,
+   "attributive": 248.98
+  },
+  "romance": {
+   "files": 29,
+   "predicate": 23.0,
+   "attributive": 202.27
+  },
+  "science_fiction": {
+   "files": 6,
+   "predicate": 21.89,
+   "attributive": 228.75
+  }
+ },
+ "H_C_predicate (dissertation - narrative)": {
+  "obs": -1.148,
+  "lo": -3.98,
+  "hi": 1.621,
+  "narr_files": 117,
+  "diss_files": 110
+ },
+ "H_C_attributive (dissertation - narrative)": {
+  "obs": 59.722,
+  "lo": 44.68,
+  "hi": 73.856,
+  "narr_files": 117,
+  "diss_files": 110
+ }
+}

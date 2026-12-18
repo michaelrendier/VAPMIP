@@ -1,0 +1,10 @@
+test targets 38363 context vocab V 27969
+share of window items unseen in the train context vocabulary: 0.114
+M1 accuracy 0.5885
+M2 accuracy 0.5733
+M2u accuracy 0.5884
+accuracy by train count of the GOLD sense (n in bucket):
+  0 {'M1': (0.3061, 2297), 'M2': (0.3061, 2297), 'M2u': (0.3061, 2297)}
+  1-4 {'M1': (0.3924, 5054), 'M2': (0.3902, 5054), 'M2u': (0.3896, 5054)}
+  5-29 {'M1': (0.4906, 11220), 'M2': (0.5014, 11220), 'M2u': (0.5006, 11220)}
+  30+ {'M1': (0.7269, 19792), 'M2': (0.6919, 19792), 'M2u': (0.7218, 19792)}
