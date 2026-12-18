@@ -1,0 +1,25 @@
+{
+ "contexts": 3838,
+ "pairs": 99978,
+ "pairs_not_sharing_last": 98391,
+ "tag_alphabetical/state_rank/all": {
+  "spearman": 0.06594029202188949,
+  "null_975": 0.008742585266323353,
+  "null_025": -0.00868054096129263
+ },
+ "tag_alphabetical/state_rank/different_last_word": {
+  "spearman": 0.049376414484691544,
+  "null_975": 0.007496547830198031,
+  "null_025": -0.009938377582135833
+ },
+ "tag_alphabetical/residue/all": {
+  "spearman": 0.12956318520482565,
+  "null_975": 0.007586690503507838,
+  "null_025": -0.009562115232698124
+ },
+ "tag_alphabetical/residue/different_last_word": {
+  "spearman": 0.10992568589599121,
+  "null_975": 0.007390088843454378,
+  "null_025": -0.008432375913326483
+ }
+}

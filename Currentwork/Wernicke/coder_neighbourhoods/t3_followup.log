@@ -1,0 +1,9 @@
+{'train_sentences': 45347, 'held_sentences': 11419, 'vocabulary': 23609, 'train_tokens': 785941, 'held_tokens': 195775}
+T3 tag_random state_rank all {'spearman': 0.06575380169580215, 'null_975': 0.009333217172243462, 'null_025': -0.008058461327549971}
+T3 tag_random state_rank different_last_word {'spearman': 0.04899836064385518, 'null_975': 0.008115389834717624, 'null_025': -0.009190057562171616}
+T3 tag_random residue all {'spearman': 0.12030963539624255, 'null_975': 0.007541553537841019, 'null_025': -0.009358698550106223}
+T3 tag_random residue different_last_word {'spearman': 0.1003938314794292, 'null_975': 0.007841172497226037, 'null_025': -0.008466569446896133}
+T3 tag_alphabetical state_rank all {'spearman': 0.06594029202188949, 'null_975': 0.008742585266323353, 'null_025': -0.00868054096129263}
+T3 tag_alphabetical state_rank different_last_word {'spearman': 0.049376414484691544, 'null_975': 0.007496547830198031, 'null_025': -0.009938377582135833}
+T3 tag_alphabetical residue all {'spearman': 0.12956318520482565, 'null_975': 0.007586690503507838, 'null_025': -0.009562115232698124}
+T3 tag_alphabetical residue different_last_word {'spearman': 0.10992568589599121, 'null_975': 0.007390088843454378, 'null_025': -0.008432375913326483}

@@ -1,0 +1,120 @@
+{'train_sentences': 45347, 'held_sentences': 11419, 'vocabulary': 23609, 'train_tokens': 785941, 'held_tokens': 195775}
+T1 NOUN 50 first_sense successor_similarity {'MI_bits': 0.041918521422277165, 'null_mean': 0.005507399066791536, 'null_975': 0.00904653802654993, 'H_similarity_bits': 3.321928094887362, 'spearman': -0.221282585330911, 'null_spearman_range': [-0.08118495876016275, 0.021206508817679978]}
+T1 NOUN 50 first_sense same_sentence_pmi {'MI_bits': 0.006083510238251266, 'null_mean': 0.0016843682459429237, 'null_975': 0.0022853351811953112, 'H_similarity_bits': 0.921978092633261, 'spearman': -0.0809190417736045, 'null_spearman_range': [-0.03598523075546845, -0.015061297343225609]}
+T1 NOUN 50 min_over_senses successor_similarity {'MI_bits': 0.09971937771778203, 'null_mean': 0.006352599640612622, 'null_975': 0.010687941749362988, 'H_similarity_bits': 3.321928094887362, 'spearman': -0.3391432094289144, 'null_spearman_range': [-0.07514260199686423, -0.002298006185151651]}
+T1 NOUN 50 min_over_senses same_sentence_pmi {'MI_bits': 0.009199080512516968, 'null_mean': 0.0032678566077821393, 'null_975': 0.003975210101276892, 'H_similarity_bits': 0.921978092633261, 'spearman': -0.10512587628991726, 'null_spearman_range': [-0.056169307729990424, -0.029083433289468347]}
+T1 VERB 50 first_sense successor_similarity {'MI_bits': 0.019891362611410068, 'null_mean': 0.005787316424655524, 'null_975': 0.010408430726421858, 'H_similarity_bits': 3.321928094887362, 'spearman': -0.08958505138660633, 'null_spearman_range': [-0.08370771286703714, 0.04023949447777334]}
+T1 VERB 50 first_sense same_sentence_pmi {'MI_bits': 0.004785417960168073, 'null_mean': 0.005379224574753353, 'null_975': 0.006710765256236732, 'H_similarity_bits': 0.9219280948873623, 'spearman': -0.10286583108459081, 'null_spearman_range': [-0.10750860486418301, -0.08086915697674747]}
+T1 VERB 50 min_over_senses successor_similarity {'MI_bits': 0.01751988155857514, 'null_mean': 0.004285274722567987, 'null_975': 0.00895752012705378, 'H_similarity_bits': 3.321928094887362, 'spearman': -0.11773451505025948, 'null_spearman_range': [-0.09959578306278247, 0.018943024077120587]}
+T1 VERB 50 min_over_senses same_sentence_pmi {'MI_bits': 0.004151145652559625, 'null_mean': 0.004599305418379629, 'null_975': 0.0058553630237429145, 'H_similarity_bits': 0.9219280948873623, 'spearman': -0.09865343251270706, 'null_spearman_range': [-0.10195196938904906, -0.07153312816045064]}
+T1 NOUN 20 first_sense successor_similarity {'MI_bits': 0.03749328170928351, 'null_mean': 0.004662335366552794, 'null_975': 0.006868176537113169, 'H_similarity_bits': 3.321928094887362, 'spearman': -0.20858668558365648, 'null_spearman_range': [-0.06733868534329426, -0.006156016795986641]}
+T1 NOUN 20 first_sense same_sentence_pmi {'MI_bits': -3.1220327753971543e-16, 'null_mean': -3.1220327753971547e-16, 'null_975': -3.1220327753971543e-16, 'H_similarity_bits': -0.0, 'spearman': -0.05959379363506897, 'null_spearman_range': [-0.04170205270669038, -0.01982173323524648]}
+T1 NOUN 20 min_over_senses successor_similarity {'MI_bits': 0.08448408588542063, 'null_mean': 0.005734089586633778, 'null_975': 0.007996419293391427, 'H_similarity_bits': 3.321928094887362, 'spearman': -0.315649747491438, 'null_spearman_range': [-0.07523301524783882, -0.019138881688359567]}
+T1 NOUN 20 min_over_senses same_sentence_pmi {'MI_bits': 6.406853007629835e-16, 'null_mean': 6.406853007629836e-16, 'null_975': 6.406853007629835e-16, 'H_similarity_bits': -0.0, 'spearman': -0.08257141855678303, 'null_spearman_range': [-0.059190585803619376, -0.03537899622454794]}
+T1 VERB 20 first_sense successor_similarity {'MI_bits': 0.012529628389031017, 'null_mean': 0.004633198360331874, 'null_975': 0.00760668898805853, 'H_similarity_bits': 3.321928090879876, 'spearman': -0.08752198910828485, 'null_spearman_range': [-0.09026344066991715, -0.003222799513055359]}
+T1 VERB 20 first_sense same_sentence_pmi {'MI_bits': 0.007341589360248367, 'null_mean': 0.004938154647015747, 'null_975': 0.006897175906301697, 'H_similarity_bits': 0.4690484234463673, 'spearman': -0.0937261894696854, 'null_spearman_range': [-0.09697212068396462, -0.056127731254560415]}
+T1 VERB 20 min_over_senses successor_similarity {'MI_bits': 0.017807980830394525, 'null_mean': 0.004314871450143342, 'null_975': 0.007930380693939728, 'H_similarity_bits': 3.321928090879876, 'spearman': -0.1391134834554934, 'null_spearman_range': [-0.09075182298888104, -0.01253762947687105]}
+T1 VERB 20 min_over_senses same_sentence_pmi {'MI_bits': 0.006773170985881002, 'null_mean': 0.00457141454382021, 'null_975': 0.006248943036448147, 'H_similarity_bits': 0.4690484234463673, 'spearman': -0.09187361406079933, 'null_spearman_range': [-0.08922254694350085, -0.05967138798147281]}
+T2 {'synsets': 117659, 'slots': 19, 'distinct_vectors': 1276, 'round_trip_failures': 0, 'bits_mean': 17.462208585828538, 'bits_median': 17.0, 'bits_p99': 33.0, 'bits_max': 59, 'fraction_le_64': 1.0, 'fraction_le_256': 1.0, 'table_entries': 96}
+T3 alphabetical state_rank all {'spearman': 0.057456884484983345, 'null_975': 0.008492883692995657, 'null_025': -0.007894385211137486}
+T3 alphabetical state_rank different_last_word {'spearman': 0.04249493039061502, 'null_975': 0.008479863112875676, 'null_025': -0.008587016112611512}
+T3 alphabetical residue all {'spearman': 0.022419725573202744, 'null_975': 0.009577237966413516, 'null_025': -0.008712741433198017}
+T3 alphabetical residue different_last_word {'spearman': -0.003146029734904061, 'null_975': 0.009541519494183998, 'null_025': -0.008731238568965046}
+T3 random state_rank all {'spearman': 0.08631232366574372, 'null_975': 0.00871920989187115, 'null_025': -0.007820091416340621}
+T3 random state_rank different_last_word {'spearman': 0.07232093058627954, 'null_975': 0.00931213644739706, 'null_025': -0.008518775958601621}
+T3 random residue all {'spearman': 0.028180659050156053, 'null_975': 0.009665380573662802, 'null_025': -0.008603339635358583}
+T3 random residue different_last_word {'spearman': 0.0029651093444088795, 'null_975': 0.00901384557027306, 'null_025': -0.007599585379538117}
+T3 wordnet_lexfile state_rank all {'spearman': 0.07358498625972859, 'null_975': 0.008273076942983876, 'null_025': -0.008118278295844118}
+T3 wordnet_lexfile state_rank different_last_word {'spearman': 0.05620348474724577, 'null_975': 0.009305153237511056, 'null_025': -0.008997811719359643}
+T3 wordnet_lexfile residue all {'spearman': 0.127544596038295, 'null_975': 0.008700398585313875, 'null_025': -0.007503391734520369}
+T3 wordnet_lexfile residue different_last_word {'spearman': 0.1061282825082696, 'null_975': 0.005999406398785499, 'null_025': -0.008719833694468052}
+T3 context_spectral state_rank all {'spearman': 0.07469658027580144, 'null_975': 0.010294975516219843, 'null_025': -0.0075666552315336024}
+T3 context_spectral state_rank different_last_word {'spearman': 0.05737935936500895, 'null_975': 0.008458303617408236, 'null_025': -0.008989299698948027}
+T3 context_spectral residue all {'spearman': 0.13192292452188692, 'null_975': 0.007794022519380993, 'null_025': -0.008509898312255144}
+T3 context_spectral residue different_last_word {'spearman': 0.11073274348911628, 'null_975': 0.007971494560892778, 'null_025': -0.009689900028308858}
+T4 unigram {'bits_per_word': 10.113201334766394, 'bits_unseen': 12.498586047143645, 'minus_random': 3.274797835281018, 'minus_random_95': [3.2629078176613135, 3.2859868486063757]}
+T4 slot {'bits_per_word': 7.247311355909027, 'bits_unseen': 9.786603328368875, 'minus_random': 0.4089078564236516, 'minus_random_95': [0.39950591441019706, 0.41825397910186407]}
+T4 previous {'bits_per_word': 9.059387759273642, 'bits_unseen': 14.072144095056796, 'minus_random': 2.220984259788266, 'minus_random_95': [2.214346018089732, 2.227945407064991]}
+T4 previous+slot {'bits_per_word': 6.799818317297192, 'bits_unseen': 11.021761434859972, 'minus_random': -0.03858518218818459, 'minus_random_95': [-0.03989346721713412, -0.03728907890910435]}
+T4 escape:wordnet {'bits_per_word': 6.846571893664221, 'bits_unseen': 11.13108290312139, 'minus_random': 0.00816839417884447, 'minus_random_95': [0.0057084696459061115, 0.010386994197630743]}
+T4 escape:context_order {'bits_per_word': 6.8413381447121, 'bits_unseen': 11.104459185391265, 'minus_random': 0.0029346452267224915, 'minus_random_95': [0.0012791075991695907, 0.004573813826851367]}
+T4 escape:context_cosine {'bits_per_word': 6.864285458082126, 'bits_unseen': 11.217586568206713, 'minus_random': 0.02588195859675009, 'minus_random_95': [0.023618215158008816, 0.028078747681042814]}
+T4 escape:random {'bits_per_word': 6.838403499485376, 'bits_unseen': 11.08829429146006, 'minus_random': 0.0, 'minus_random_95': [0.0, 0.0]}
+{
+ "held_words": 184356,
+ "fraction_never_seen_after_previous": 0.3161925839137321,
+ "mean_neighbourhood": 9.393166383701189,
+ "unigram": {
+  "bits_per_word": 10.113201334766394,
+  "bits_unseen": 12.498586047143645,
+  "minus_random": 3.274797835281018,
+  "minus_random_95": [
+   3.2629078176613135,
+   3.2859868486063757
+  ]
+ },
+ "slot": {
+  "bits_per_word": 7.247311355909027,
+  "bits_unseen": 9.786603328368875,
+  "minus_random": 0.4089078564236516,
+  "minus_random_95": [
+   0.39950591441019706,
+   0.41825397910186407
+  ]
+ },
+ "previous": {
+  "bits_per_word": 9.059387759273642,
+  "bits_unseen": 14.072144095056796,
+  "minus_random": 2.220984259788266,
+  "minus_random_95": [
+   2.214346018089732,
+   2.227945407064991
+  ]
+ },
+ "previous+slot": {
+  "bits_per_word": 6.799818317297192,
+  "bits_unseen": 11.021761434859972,
+  "minus_random": -0.03858518218818459,
+  "minus_random_95": [
+   -0.03989346721713412,
+   -0.03728907890910435
+  ]
+ },
+ "escape:wordnet": {
+  "bits_per_word": 6.846571893664221,
+  "bits_unseen": 11.13108290312139,
+  "minus_random": 0.00816839417884447,
+  "minus_random_95": [
+   0.0057084696459061115,
+   0.010386994197630743
+  ]
+ },
+ "escape:context_order": {
+  "bits_per_word": 6.8413381447121,
+  "bits_unseen": 11.104459185391265,
+  "minus_random": 0.0029346452267224915,
+  "minus_random_95": [
+   0.0012791075991695907,
+   0.004573813826851367
+  ]
+ },
+ "escape:context_cosine": {
+  "bits_per_word": 6.864285458082126,
+  "bits_unseen": 11.217586568206713,
+  "minus_random": 0.02588195859675009,
+  "minus_random_95": [
+   0.023618215158008816,
+   0.028078747681042814
+  ]
+ },
+ "escape:random": {
+  "bits_per_word": 6.838403499485376,
+  "bits_unseen": 11.08829429146006,
+  "minus_random": 0.0,
+  "minus_random_95": [
+   0.0,
+   0.0
+  ]
+ },
+ "slot_cost_bits_given_previous": 2.074053104562216
+}
