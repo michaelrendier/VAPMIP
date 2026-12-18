@@ -38,9 +38,9 @@ for fid in sorted(semcor.fileids()):
         nxt = seq[t + 1] if t + 1 < len(seq) else ('E',)
         y = '<END>' if nxt[0] == 'E' else (nxt[1] if nxt[0] == 'U' else '<content:%s>' % nxt[4])
         rows.append((x[3], x[2], y))
-lem_tokens = collections.defaultdict(list)
-for i, (l, s, y) in enumerate(rows): lem_tokens[l].append(i)
-lemmas = sorted(l for l, ix in lem_tokens.items() if len(ix) >= 20)
+lemma_rows = collections.defaultdict(list)
+for i, (l, s, y) in enumerate(rows): lemma_rows[l].append(i)
+lemmas = sorted(l for l, ix in lemma_rows.items() if len(ix) >= 20)
 ys = sorted({r[2] for r in rows}); yi = {y: i for i, y in enumerate(ys)}; Y = np.array([yi[r[2]] for r in rows]); K = len(ys)
 w19 = {}
 def w19of(s):
@@ -60,7 +60,7 @@ def lolo(ctx, want_kl=True):
     uni = np.bincount(Y, minlength=K + 1).astype(float)
     res = {}; kl = {}
     for L in lemmas:
-        ix = lem_tokens[L]
+        ix = lemma_rows[L]
         own_uni = np.bincount(Y[ix], minlength=K + 1).astype(float)
         u = uni - own_uni; P0 = (u + .5) / (u.sum() + .5 * (K + 1))
         own = collections.defaultdict(collections.Counter)
@@ -89,7 +89,7 @@ def lolo(ctx, want_kl=True):
 base, klb = lolo(ctx_of('none'))
 vn, klv = lolo(ctx_of('vn'))
 wn19r, klw = lolo(ctx_of('wn19'))
-ntok = np.array([len(lem_tokens[L]) for L in lemmas], float)
+ntok = np.array([len(lemma_rows[L]) for L in lemmas], float)
 def micro(r): return sum(r[L].sum() for L in lemmas) / ntok.sum()
 out = {'linked_verb_tokens': len(rows), 'lemmas_used(>=20 tokens)': len(lemmas), 'held_out_tokens': int(ntok.sum()),
        'bits': {'none': micro(base), 'VNtop': micro(vn), 'WN19': micro(wn19r)}, 'gain': {'VNtop': micro(base) - micro(vn), 'WN19': micro(base) - micro(wn19r)}}
@@ -112,6 +112,6 @@ out['H_F1c_fraction_of_deviation_explained_by_class'] = {'median': float(np.medi
 sizes = ntok; small = sizes < np.median(sizes)
 out['gain_by_lemma_size_half'] = {'smaller_half': float((sb[small].sum() - sv[small].sum()) / ntok[small].sum()), 'larger_half': float((sb[~small].sum() - sv[~small].sum()) / ntok[~small].sum())}
 worst = sorted(lemmas, key=lambda L: -(vn[L].mean() - base[L].mean()))[:10]; best = sorted(lemmas, key=lambda L: (vn[L].mean() - base[L].mean()))[:10]
-out['lemmas_class_helps_most'] = [(L, len(lem_tokens[L]), round(float(base[L].mean() - vn[L].mean()), 2)) for L in best]
-out['lemmas_class_hurts_most'] = [(L, len(lem_tokens[L]), round(float(base[L].mean() - vn[L].mean()), 2)) for L in worst]
+out['lemmas_class_helps_most'] = [(L, len(lemma_rows[L]), round(float(base[L].mean() - vn[L].mean()), 2)) for L in best]
+out['lemmas_class_hurts_most'] = [(L, len(lemma_rows[L]), round(float(base[L].mean() - vn[L].mean()), 2)) for L in worst]
 (HERE / 'out_F1.json').write_text(json.dumps(out, indent=1, default=str)); print(json.dumps(out, indent=1, default=str))
