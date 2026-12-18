@@ -1,0 +1,10 @@
+{
+ "printed_max_abs_det_minus_1": 0.2845202861973889,
+ "printed_numeric_agrees_with_formula": 1.2961471895778232e-09,
+ "sequential_max_abs_det_minus_1_numeric": 2.097743312390321e-09,
+ "points": 2000,
+ "printed_median_abs_det_minus_1": 0.028365779681418624,
+ "h": 0.05,
+ "alpha": 3.0,
+ "printed_fraction_expanding": 0.7865
+}

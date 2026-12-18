@@ -1,0 +1,104 @@
+{
+ "none/leapfrog": {
+  "max_energy_error": 0.0010680307060029204,
+  "mean_error_first_half": -0.00024112001678549432,
+  "mean_error_second_half": -0.0002202041484164896,
+  "final_error": -1.1369786063086806e-05,
+  "det_one_step": 1.0000000000183438,
+  "symplectic_defect": 3.101760762451655e-10
+ },
+ "none/euler": {
+  "max_energy_error": NaN,
+  "mean_error_first_half": NaN,
+  "mean_error_second_half": NaN,
+  "final_error": NaN,
+  "det_one_step": 1.0324275127108553,
+  "symplectic_defect": 0.01881131629985128
+ },
+ "none/rk4": {
+  "max_energy_error": 1.3292455774083223e-05,
+  "mean_error_first_half": -3.2206388810829267e-06,
+  "mean_error_second_half": -9.9490190841367e-06,
+  "final_error": -1.3292455774083223e-05,
+  "det_one_step": 0.9999999828670892,
+  "symplectic_defect": 1.945739983275671e-08
+ },
+ "grad/leapfrog": {
+  "max_energy_error": 0.004019150495020329,
+  "mean_error_first_half": -0.0006629738133435459,
+  "mean_error_second_half": -0.0006176104370678325,
+  "final_error": -0.0004818320270877363,
+  "det_one_step": 1.0000000001043141,
+  "symplectic_defect": 3.7052556554115836e-10
+ },
+ "grad/euler": {
+  "max_energy_error": NaN,
+  "mean_error_first_half": NaN,
+  "mean_error_second_half": NaN,
+  "final_error": NaN,
+  "det_one_step": 1.0230474386087691,
+  "symplectic_defect": 0.014378237746890496
+ },
+ "grad/rk4": {
+  "max_energy_error": 3.484348586713093e-05,
+  "mean_error_first_half": -9.032315057735384e-06,
+  "mean_error_second_half": -2.665388885495279e-05,
+  "final_error": -3.484348586713093e-05,
+  "det_one_step": 0.9999999925367498,
+  "symplectic_defect": 5.306675841813002e-08
+ },
+ "attn/leapfrog": {
+  "max_energy_error": 598.8117931246821,
+  "mean_error_first_half": 185.8985405164594,
+  "mean_error_second_half": 407.3925306130825,
+  "final_error": 598.8117931246821,
+  "det_one_step": 0.9999999999521578,
+  "symplectic_defect": 0.5545330397142342
+ },
+ "attn/euler": {
+  "max_energy_error": NaN,
+  "mean_error_first_half": NaN,
+  "mean_error_second_half": NaN,
+  "final_error": NaN,
+  "det_one_step": 1.029473960512367,
+  "symplectic_defect": 0.5501535971509973
+ },
+ "attn/rk4": {
+  "max_energy_error": 1018.0579713169935,
+  "mean_error_first_half": 221.19082015551902,
+  "mean_error_second_half": 807.2303570368588,
+  "final_error": 934.9430084592424,
+  "det_one_step": 0.9999999992608085,
+  "symplectic_defect": 0.5542666581811344
+ },
+ "grad/leapfrog_round_trip_error_500_layers": 2.7394753132625738e-14,
+ "attn/leapfrog_round_trip_error_500_layers": 9.27091736713237e-12,
+ "quantised_energy_error_median_after_2000_layers": {
+  "4bits/leapfrog": 0.23468271363614296,
+  "4bits/euler": 0.23468271363614296,
+  "4bits/rk4": 0.23468271363614296,
+  "6bits/leapfrog": 0.14272769378370004,
+  "6bits/euler": 0.14272769378370004,
+  "6bits/rk4": 0.14272769378370004,
+  "8bits/leapfrog": 2.070881281133252,
+  "8bits/euler": NaN,
+  "8bits/rk4": 2.5132720740706116,
+  "12bits/leapfrog": 0.07033179128526101,
+  "12bits/euler": NaN,
+  "12bits/rk4": 0.020677216326375314
+ },
+ "S": {
+  "samples": 500,
+  "det_mean": 0.20708681285664648,
+  "det_min": 8.871619311202742e-05,
+  "det_max": 0.8958555886093101,
+  "max_abs_det_minus_1": 0.999911283806888,
+  "orthogonality_defect_mean": 2.1394314895208355,
+  "singular_value_spread_mean": 0.8537553674240159,
+  "symplectic_defect_doubling_pairing_mean": 6.840224682019236,
+  "symplectic_defect_shell_pairing_mean": 6.071612364851397,
+  "L_e8_squared_plus_identity": 0.0,
+  "L_e8_symplectic_defect_doubling": 0.0,
+  "L_e8_orthogonality_defect": 0.0
+ }
+}

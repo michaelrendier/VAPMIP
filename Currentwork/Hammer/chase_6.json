@@ -1,0 +1,23 @@
+{
+ "i_first50": {
+  "top2_class_share": {
+   "hammer": 0.82,
+   "random": 0.44875
+  },
+  "picked_distance_from_centre_relative_to_average": {
+   "hammer": 0.9701784209942255,
+   "random": 1.0074185349333207
+  }
+ },
+ "ii_language_adjacent_cosine": {
+  "sentences": 3000,
+  "vocabulary": 4687,
+  "actual_order": 0.2356451828992199,
+  "random_permutations": 0.20559601350569595,
+  "hammer_min_order": 0.07223929541349312,
+  "max_order": 0.3755737279577462,
+  "actual_minus_random_mean": 0.030049169393523898,
+  "actual_minus_random_sem": 0.0009563572316575435,
+  "fraction_sentences_actual_above_random": 0.7116666666666667
+ }
+}

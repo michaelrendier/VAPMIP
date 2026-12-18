@@ -1,0 +1,47 @@
+{
+ "eta3": {
+  "distinct_classes_in_first_50": {
+   "hammer": 5.8125,
+   "random": 16.5,
+   "coverage_first": 20.1875
+  },
+  "auc_balanced_test": {
+   "hammer": 0.5407333333333333,
+   "random": 0.8236666666666667,
+   "coverage_first": 0.8632000000000001
+  },
+  "hammer_minus_random_auc": -0.28293333333333337,
+  "seeds_hammer_better": 0,
+  "of": 16
+ },
+ "eta10": {
+  "distinct_classes_in_first_50": {
+   "hammer": 6.0,
+   "random": 16.5,
+   "coverage_first": 20.1875
+  },
+  "auc_balanced_test": {
+   "hammer": 0.5505583333333333,
+   "random": 0.8236666666666667,
+   "coverage_first": 0.8632000000000001
+  },
+  "hammer_minus_random_auc": -0.2731083333333334,
+  "seeds_hammer_better": 0,
+  "of": 16
+ },
+ "eta40": {
+  "distinct_classes_in_first_50": {
+   "hammer": 7.0625,
+   "random": 16.5,
+   "coverage_first": 20.1875
+  },
+  "auc_balanced_test": {
+   "hammer": 0.5990166666666666,
+   "random": 0.8236666666666667,
+   "coverage_first": 0.8632000000000001
+  },
+  "hammer_minus_random_auc": -0.22465000000000002,
+  "seeds_hammer_better": 0,
+  "of": 16
+ }
+}
