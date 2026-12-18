@@ -1,0 +1,162 @@
+{
+ "verbnet_linked_synsets": 4839,
+ "D1_linked_verb_synsets": {
+  "n": 4839,
+  "fields": {
+   "wn19": {
+    "distinct": 304,
+    "entropy_bits": 3.9886299529953475
+   },
+   "vn_top": {
+    "distinct": 1056,
+    "entropy_bits": 8.5763915239649
+   },
+   "vn_fine": {
+    "distinct": 1402,
+    "entropy_bits": 9.105926546068813
+   },
+   "vn_prep": {
+    "distinct": 230,
+    "entropy_bits": 4.88419279565052
+   },
+   "vn_role": {
+    "distinct": 474,
+    "entropy_bits": 6.772874855107328
+   },
+   "vn_pred": {
+    "distinct": 783,
+    "entropy_bits": 7.685950103553962
+   }
+  }
+ },
+ "D2": {
+  "MI_bits": 2.1556239705646996,
+  "H_vn_top": 8.5763915239649,
+  "MI_over_H_vn": 0.25134393229848095,
+  "null_mean": 1.9040920958861383,
+  "null_p99": 1.929642705253176
+ },
+ "D3": {
+  "v": {
+   "tokens": 68014,
+   "test_tokens": 13376,
+   "none": {
+    "bits": 6.904600330830267,
+    "contexts_train": 1
+   },
+   "lemma": {
+    "bits": 6.369616132685674,
+    "contexts_train": 2892,
+    "gain": 0.5349841981445929,
+    "null_gain_mean": -0.2436070839366006,
+    "null_gain_p99": -0.22347433782048431,
+    "adjusted_gain": 0.7785912820811934,
+    "above_null_p99": true
+   },
+   "wn19": {
+    "bits": 6.490061922532292,
+    "contexts_train": 289,
+    "gain": 0.4145384082979744,
+    "null_gain_mean": -0.15972637080077695,
+    "null_gain_p99": -0.14633522509537808,
+    "adjusted_gain": 0.5742647790987514,
+    "above_null_p99": true
+   },
+   "vn_top": {
+    "bits": 6.29602228010353,
+    "contexts_train": 929,
+    "gain": 0.6085780507267362,
+    "null_gain_mean": -0.21639933970455755,
+    "null_gain_p99": -0.20354978594484527,
+    "adjusted_gain": 0.8249773904312938,
+    "above_null_p99": true
+   },
+   "vn_fine": {
+    "bits": 6.278533547223512,
+    "contexts_train": 1212,
+    "gain": 0.6260667836067544,
+    "null_gain_mean": -0.23176116005862413,
+    "null_gain_p99": -0.2189972005772312,
+    "adjusted_gain": 0.8578279436653785,
+    "above_null_p99": true
+   },
+   "vn_prep": {
+    "bits": 6.521968037149304,
+    "contexts_train": 210,
+    "gain": 0.3826322936809623,
+    "null_gain_mean": -0.12196571446290318,
+    "null_gain_p99": -0.11071694821305884,
+    "adjusted_gain": 0.5045980081438655,
+    "above_null_p99": true
+   },
+   "vn_role": {
+    "bits": 6.402575322825988,
+    "contexts_train": 433,
+    "gain": 0.5020250080042787,
+    "null_gain_mean": -0.17248877560876136,
+    "null_gain_p99": -0.15890441396487467,
+    "adjusted_gain": 0.6745137836130402,
+    "above_null_p99": true
+   },
+   "vn_pred": {
+    "bits": 6.332112556257053,
+    "contexts_train": 699,
+    "gain": 0.5724877745732133,
+    "null_gain_mean": -0.1985014775125414,
+    "null_gain_p99": -0.17884159017758977,
+    "adjusted_gain": 0.7709892520857548,
+    "above_null_p99": true
+   },
+   "paired_bits_saved_vn_top_vs_wn19": {
+    "obs": 0.19403964242876195,
+    "lo": 0.17017381788963068,
+    "hi": 0.21787051067168092
+   },
+   "paired_bits_saved_lemma_vs_vn_top": {
+    "obs": -0.07359385258214453,
+    "lo": -0.09867004053351197,
+    "hi": -0.04869864267456649
+   }
+  },
+  "n": {
+   "tokens": 86662,
+   "test_tokens": 17394,
+   "none": {
+    "bits": 4.995282670499878,
+    "contexts_train": 1
+   },
+   "lemma": {
+    "bits": 4.960066520580095,
+    "contexts_train": 9872,
+    "gain": 0.03521614991978339,
+    "null_gain_mean": -0.3154627709880669,
+    "null_gain_p99": -0.30157366922117995,
+    "adjusted_gain": 0.3506789209078503,
+    "above_null_p99": true
+   },
+   "wn19": {
+    "bits": 4.980691519295421,
+    "contexts_train": 1241,
+    "gain": 0.014591151204457198,
+    "null_gain_mean": -0.15754362068778144,
+    "null_gain_p99": -0.14360851909952282,
+    "adjusted_gain": 0.17213477189223864,
+    "above_null_p99": true
+   },
+   "lexname": {
+    "bits": 4.876212460881954,
+    "contexts_train": 26,
+    "gain": 0.11907020961792458,
+    "null_gain_mean": -0.05156754798530546,
+    "null_gain_p99": -0.0452221909413613,
+    "adjusted_gain": 0.17063775760323005,
+    "above_null_p99": true
+   },
+   "paired_bits_saved_wn19_vs_lexname": {
+    "obs": -0.1044790584134658,
+    "lo": -0.1386131723716843,
+    "hi": -0.07660823239751943
+   }
+  }
+ }
+}

@@ -5,12 +5,12 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 import numpy as np
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE)); sys.path.insert(0, str(HERE.parents[1]))
+sys.path.insert(0, str(HERE)); sys.path.insert(0, str(HERE.parents[2]))
 import wordnet_boxkite as wb
 from nltk.corpus import wordnet as wn, semcor
 from nltk.tree import Tree
 SEED = 20261218
-VN = HERE.parents[1] / 'datasets' / 'verbnet' / 'verbnet3.4'
+VN = HERE.parents[2] / 'datasets' / 'verbnet' / 'verbnet3.4'
 
 # ── VerbNet: synset -> fields (subclasses inherit ancestors' frames and roles) ──
 syn_top = collections.defaultdict(set); syn_all = collections.defaultdict(set)
