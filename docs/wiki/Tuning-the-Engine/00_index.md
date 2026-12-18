@@ -13,15 +13,15 @@ The VAPMIP *Tuning the Engine* engineering log, one page per phase.
 > author/date ranges) before calling the update done. This index had drifted to
 > stop at Phase 28 while the directory ran to 36 before this amendment caught it.
 
-*52 pages — Phases 1–49 (+ addenda 02b, 21b) + one chain-of-custody audit.
+*54 pages — Phases 1–51 (+ addenda 02b, 21b) + one chain-of-custody audit.
 Phases 1–23 authored by Claude Sonnet 4.6; 24–28 by Claude Opus 5; 29–39 by a
-mix of Claude Opus 5 and Claude Sonnet 5; 40–49 by Claude Sonnet 5.5 (see each page's byline).*
+mix of Claude Opus 5 and Claude Sonnet 5; 40–51 by Claude Sonnet 5.5 (see each page's byline).*
 
 > **Companion notebooks (2026-10-15).** One Jupyter notebook per page — `phase_NN.ipynb`, plus 02b and 21b — in
 > [`../../../notebooks/tuning_the_engine/`](../../../notebooks/tuning_the_engine/). Each runs the machinery its page
 > describes against the live repo and ends in a claim ledger (PASS / FAIL / PROSE / SKIP); a FAIL is a page claim that no
 > longer reproduces, kept as a result. Roll-up of every FAIL: `FINDINGS.md` in that directory. New phases get a spec in
-> `specs/` and a rebuild (`README.md` there). **Phases 44–47 (2026-11-25) and 48–49 (2026-12-13) have no companion notebook:** their claims are asserted by `VAPMIP/tests/` (the C ↔ Python parity tests, `tests/test_c_parity.py`, among them; Phase 48's and Phase 49's Listing 1, `tests/test_phase48_listing.py` and `tests/test_phase49_listing.py`); the notebooks directory is a straight data set and was not touched.
+> `specs/` and a rebuild (`README.md` there). **Phases 44–47 (2026-11-25), 48–49 (2026-12-13) and 50–51 (2026-12-17/18) have no companion notebook:** their claims are asserted by `VAPMIP/tests/` (the C ↔ Python parity tests, `tests/test_c_parity.py`, among them; Phase 48's and Phase 49's Listing 1, `tests/test_phase48_listing.py` and `tests/test_phase49_listing.py`); Phases 50 and 51 carry no code listing: their numbers reproduce from the scripts and `PREREG` / `RESULTS` files they name under `Currentwork/Hammer/`, `Currentwork/EulerTop/` and `Currentwork/NewSynsets/window_tests/`; the notebooks directory is a straight data set and was not touched.
 
 ---
 
@@ -81,6 +81,8 @@ mix of Claude Opus 5 and Claude Sonnet 5; 40–49 by Claude Sonnet 5.5 (see each
 | [47_the_child_in_c_ptol_and_monad_harness.md](47_the_child_in_c_ptol_and_monad_harness.md) | 47 | 2026-11-25 | The Child in C: `ptol.c` and `monad_harness.c`, and the Parity Tests |
 | [48_sense_and_semantic_disambiguation_the_path_so_far.md](48_sense_and_semantic_disambiguation_the_path_so_far.md) | 48 | 2026-12-13 | Sense and Semantic Disambiguation, the Path So Far: five attempts since 2026-10-13 in order (Lesk, topic bag, personalised PageRank, the straight ruleset, basin rain), equal-split counting as Listing 1, and the sense / semantic distinction |
 | [49_semantic_orbweaver_basins_a_usage_field_on_the_hierarchy.md](49_semantic_orbweaver_basins_a_usage_field_on_the_hierarchy.md) | 49 | 2026-12-13 | Semantic Orbweaver Basins, a Usage Field on the Hierarchy: the empty basin-windspeed slot, seven dated measurements (basin statistics, step rulers, usage shares at nodes, the subtree-size prior, the ½ placebo, the absolute value in the Monad's learning law), Listing 1, and the THEORETICAL field |
+| [50_the_llh_model_the_hamiltonian_leg_hammer_the_euler_top_and_the_sedenion_layer.md](50_the_llh_model_the_hamiltonian_leg_hammer_the_euler_top_and_the_sedenion_layer.md) | 50 | 2026-12-17 | The LLH Model, the Hamiltonian Leg: HAMMER modelled (its example and algorithm checked), the Hamiltonian LLM layer, the sedenion layer L_a, the Euler top, the Gnarl map, two directions, a dissipative stop signal; the Lagrangian and Laplacian legs OPEN |
+| [51_updating_the_vocabulary_the_linear_window_the_connector_run_and_sense_choice.md](51_updating_the_vocabulary_the_linear_window_the_connector_run_and_sense_choice.md) | 51 | 2026-12-17/18 | Updating the Vocabulary: the linear window (the sentence is the ring), the connector run (holds), state adjectives by register (fails), sense choice from the window in SemCor (does not beat the frequency prior; smoothing artifact chased), and which orbweaver statements of Phases 43–49 this replaces |
 
 ---
 
