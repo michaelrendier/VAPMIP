@@ -135,3 +135,14 @@ Ruling (author, standing): α = the fine-structure constant 1/137.036; **A_π** 
 ## 2026-12-07 — grading re-measured while checking an external summary (appended; nothing above changed)
 *Claude Sonnet 5.5. Gemini's summary of the work states J_Red + J_Blue + J_Green = 0 (the pre-10-13 three-term form: the official chain J_red + J_blue = J_green = 0_RB − 0_BR with J_green's sign reversed). Listing and output: `Ainulindale/wiki/153_ainulindale_timeline.md`, check C7.*
 * **MEASURED** Cayley-Dickson sedenions, red = {0-3, 8-11}, blue = {4-7, 12-15}: 0 grading violations in 256 basis products; for 1000 random draws, pure-imaginary red and blue anticommute (max |xy+yx| = 0) and red*blue has no red part. Agrees with the earlier record; no new claim.
+
+
+## 10. The Euler top as the three faces; phase volume of the gear flow (2026-12-17; `VAPMIP/Currentwork/EulerTop/`, RESULTS_2026-12-17.md)
+*Claude Sonnet 5.5. Cody asked to focus on the Euler-top version of the three faces and to test the phase volume. Predictions fixed in PREREG.md before any run.*
+* **JT-1 [MEASURED]** The documented trine {J_blue, J_red} = J_green is the so(3) Lie–Poisson bracket Π_ij = −ε_ijk J_k: the Euler-top vector field equals Π∇H to 2e-18, |J|² is annihilated by Π, and {J_blue, J_red} − J_green = 0.
+* **JT-2 [MEASURED]** The Euler top conserves |J|² (Casimir) and H; Strang splitting of H = ΣH_i (each H_i an exact rotation) keeps |J|² to 3e-14, H bounded with no trend, and phase volume to 7e-16 (exact derivatives). Implicit midpoint keeps |J|² and H to 1e-14 but not the volume (2e-5 at dt 0.05). RK4 and Euler drift.
+* **JT-3 [MEASURED]** J_red + J_blue + J_green is NOT conserved by the top; the Casimir is |J|². The code's three-phase sum (−0.826 at x = p = 1) is a different statement.
+* **JV-1 [MEASURED]** The gear flow is NOT volume preserving: det J = Π_k (1 + g·d2_k), d2_k = |ψ_k|² − |ψ_{k⊕4}|² (derived first, matches to 1.6e-9); cumulative log volume −123 along a generic run, +70 from the balanced state. It is a gradient flow of eight pendula, dissipative on the sphere |ψ|² = const.
+* **JV-2 [MEASURED, anomaly chased]** The recorded Lyapunov rate 6.1 is the largest d2_k at the balanced state; all eight growth rates there equal the d2_k. The balanced state built by `balanced()` is a source in the eight tilt directions (all pairs repelling), not a saddle.
+* **Reading** J_red and J_blue here are scalars with J_red·J_blue = e^(−E) (X-9, B3 page): neither the sum nor the product is the Euler-top invariant. A Hamiltonian reading of the three faces needs J_green as the commutator and |J|² as the conserved quantity (open: how the Dirichlet-series J_red, J_blue map onto so(3) components; J_green = 0_RB − 0_BR as r·b − b·r is the commutator, JG-2).
+
