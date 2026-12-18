@@ -1,5 +1,16 @@
 # Ptolemy Engine — Release Roadmap
 
+## 2026-12-17 — carried forward to the next Monad session
+
+- [ ] **Visibility.** The author intends VAPMIP to be private for now; GitHub shows it PUBLIC (created 2026-05-11, licence NOASSERTION, the proprietary statement in LICENSE). Only the author can change it. VAPMIP is not JOSS-eligible as licensed.
+- [ ] **Guide Path graph.** Nodes are the slots of the sedenion window. Decide the graph: the 16 window slots with an edge where the product is not a zero divisor, or each kite's six assessors with the octahedron edges (a sail lanyard is a Hamiltonian cycle of those six). Then the HAMMER-style question: a minimum-similarity (adjacent-slots-unlike) Hamiltonian path.
+- [ ] **Euler top as the three faces** (`Currentwork/EulerTop/RESULTS_2026-12-17.md`): map the Dirichlet-series J_red and J_blue onto so(3) components; J_green = the commutator of the two orderings (Broca then Wernicke against Wernicke then Broca); conserved: |J|².
+- [ ] **Two directions of sentence construction**: plan from the end (the speech act and Γ fix the landing), speak from the start. Test: slot cost given the known final slot, length and act.
+- [ ] **Neighbour escape**: WordNet neighbours gain 0.92 bits per hit (random 0.39) but hit 14% and miss costly; weight the transfer, then retest (`Currentwork/Wernicke/coder_neighbourhoods/chase_2.json`).
+
+---
+
+
 *Rewritten head 2026-11-21. Below the "Current" block this file is a dated TODO history: items keep the date and wording they were written with. Symbols in the history: `OMEGA_ZS` = 0.56714 is A_π = W(1); `D_STAR` = 0.246 is the rounded Ω_ζΣ = d*; "BAO" is the code label `bao_mean`, and its identification with a baryon-acoustic scale is not supported (`FourthAgePapers/DStar/bao_test.txt`); "Yang-Mills mass gap" for `GAP` = 0.000707 is not supported (it is a rounding residual). Table: `@RCCM_SYMBOLS`.*
 
 ## Current (2026-11-21) — open items for the three working tools
