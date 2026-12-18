@@ -1,0 +1,6 @@
+verb test targets 16884 train 66737 ; share of targets with a known object/subject noun feature: 0.471
+prior  accuracy 0.5200  vs prior +0.0000  CI [+0.0000, +0.0000]
+bag    accuracy 0.5149  vs prior -0.0051  CI [-0.0108, +0.0012]
+obj_w  accuracy 0.5194  vs prior -0.0007  CI [-0.0024, +0.0012]
+obj_c  accuracy 0.5171  vs prior -0.0030  CI [-0.0082, +0.0017]
+obj_wc accuracy 0.5245  vs prior +0.0044  CI [+0.0007, +0.0082]
