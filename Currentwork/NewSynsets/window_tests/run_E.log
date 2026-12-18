@@ -1,0 +1,124 @@
+{
+ "linked_verb_synsets": 4839,
+ "fields_on_linked_synsets": {
+  "wn19": {
+   "distinct": 304,
+   "entropy_bits": 3.9886299529953475
+  },
+  "vn_top": {
+   "distinct": 1056,
+   "entropy_bits": 8.5763915239649
+  },
+  "vn_ps": {
+   "distinct": 569,
+   "entropy_bits": 6.898818955321815
+  },
+  "vn_full": {
+   "distinct": 1012,
+   "entropy_bits": 8.348440585116636
+  }
+ },
+ "distinct_frame_shapes": {
+  "process_state_strings": 83,
+  "full_sequences": 431
+ },
+ "E": {
+  "tokens": 68014,
+  "test_tokens": 13376,
+  "none": {
+   "bits": 6.749571823149138
+  },
+  "lemma": {
+   "contexts_train": 2892,
+   "bits": 6.369616132685674,
+   "gain": 0.379955690463464,
+   "null_gain_mean": -0.3986355916177295,
+   "null_gain_p99": -0.37850284550161317,
+   "adjusted_gain": 0.7785912820811935,
+   "above_null_p99": true
+  },
+  "wn19": {
+   "contexts_train": 289,
+   "bits": 6.490061922532292,
+   "gain": 0.25950990061684553,
+   "null_gain_mean": -0.3147548784819058,
+   "null_gain_p99": -0.30136373277650697,
+   "adjusted_gain": 0.5742647790987514,
+   "above_null_p99": true
+  },
+  "vn_top": {
+   "contexts_train": 929,
+   "bits": 6.29602228010353,
+   "gain": 0.45354954304560735,
+   "null_gain_mean": -0.37142784738568635,
+   "null_gain_p99": -0.35857829362597415,
+   "adjusted_gain": 0.8249773904312937,
+   "above_null_p99": true
+  },
+  "vn_ps": {
+   "contexts_train": 493,
+   "bits": 6.608291151402635,
+   "gain": 0.14128067174650294,
+   "null_gain_mean": -0.2987034348692867,
+   "null_gain_p99": -0.2834945369301861,
+   "adjusted_gain": 0.4399841066157896,
+   "above_null_p99": true
+  },
+  "vn_full": {
+   "contexts_train": 884,
+   "bits": 6.307991568960888,
+   "gain": 0.4415802541882501,
+   "null_gain_mean": -0.3664852307229356,
+   "null_gain_p99": -0.3521164561504586,
+   "adjusted_gain": 0.8080654849111857,
+   "above_null_p99": true
+  },
+  "stack": {
+   "bits": 7.565482073010263,
+   "gain": -0.8159102498611253,
+   "r_gain_over_sum_of_singles": -1.1442387547248583,
+   "single_gains": {
+    "wn19": 0.25950990061684553,
+    "vn_top": 0.45354954304560735
+   }
+  },
+  "E1_stack_vs_better_single": {
+   "better_single": "vn_top",
+   "obs": -1.2694597929067328,
+   "lo": -1.3360933671321338,
+   "hi": -1.207601751701012
+  },
+  "E1_stack_vs_wn19": {
+   "obs": -1.075420150477971,
+   "lo": -1.1426904290630269,
+   "hi": -1.009954703957395
+  },
+  "E1_stack_vs_vn_top": {
+   "obs": -1.2694597929067328,
+   "lo": -1.3360933671321338,
+   "hi": -1.207601751701012
+  },
+  "E4_pairs": {
+   "vn_ps_vs_vn_top": {
+    "obs": -0.3122688712991058,
+    "lo": -0.3360556811788962,
+    "hi": -0.28947616811306753
+   },
+   "vn_full_vs_vn_top": {
+    "obs": -0.011969288857357607,
+    "lo": -0.019343071305719977,
+    "hi": -0.004143735964264807
+   },
+   "vn_full_vs_vn_ps": {
+    "obs": 0.3002995824417482,
+    "lo": 0.2789800904659948,
+    "hi": 0.32265587743344204
+   },
+   "vn_top_vs_lemma": {
+    "obs": 0.07359385258214453,
+    "lo": 0.04869864267456649,
+    "hi": 0.09867004053351197
+   }
+  }
+ }
+}
