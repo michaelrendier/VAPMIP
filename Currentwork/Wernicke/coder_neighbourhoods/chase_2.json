@@ -1,0 +1,61 @@
+{
+ "i": {
+  "control_sum_log_M_over_f_no_ans": -0.04348477122578217,
+  "control_last_word_only": 0.0974604434754666,
+  "control_first_word_only": 0.06200470578283687,
+  "ans_state_rank_random_order": 0.08273325200411819,
+  "log_state_size": 0.08295869193565748,
+  "log_context_count_no_ans": -0.052571209018755796,
+  "log_context_word_frequency_no_ans": 0.0654035438500422,
+  "corr_state_rank_with_log_context_count": -0.1169225561061968,
+  "corr_state_rank_with_log_word_freq": -0.04121250501859651
+ },
+ "ii": {
+  "unseen_words_with_observed_successors": 50640,
+  "bits_previous_plus_slot": 11.806141590357678,
+  "wordnet": {
+   "coverage_of_unseen_word": 0.13963270142180095,
+   "mean_support_size": 761.7115521327014,
+   "mean_entropy_bits_of_transferred_mass": 5.06863723947949,
+   "bits_on_unseen": 11.931982171477241,
+   "gain_vs_no_escape_when_covered": 0.9237985242618338,
+   "gain_vs_no_escape_when_not_covered": -0.29619101638665424,
+   "net_gain_on_unseen": -0.12584058111956378,
+   "bits_when_covered": 13.055662471848814,
+   "bits_when_not_covered": 11.749615272904235
+  },
+  "context_order": {
+   "coverage_of_unseen_word": 0.17472353870458135,
+   "mean_support_size": 1535.3971366508688,
+   "mean_entropy_bits_of_transferred_mass": 5.381826287363701,
+   "bits_on_unseen": 11.901335454377625,
+   "gain_vs_no_escape_when_covered": 0.3260796483367082,
+   "gain_vs_no_escape_when_not_covered": -0.18438385342777086,
+   "net_gain_on_unseen": -0.09519386401994875,
+   "bits_when_covered": 14.613472507037251,
+   "bits_when_not_covered": 11.327134922172123
+  },
+  "context_cosine": {
+   "coverage_of_unseen_word": 0.162065560821485,
+   "mean_support_size": 755.678060821485,
+   "mean_entropy_bits_of_transferred_mass": 4.815637460402901,
+   "bits_on_unseen": 12.031557045986593,
+   "gain_vs_no_escape_when_covered": 0.2549752671250186,
+   "gain_vs_no_escape_when_not_covered": -0.3183282042359314,
+   "net_gain_on_unseen": -0.22541545562891488,
+   "bits_when_covered": 12.119470390608601,
+   "bits_when_not_covered": 12.014553656659585
+  },
+  "random": {
+   "coverage_of_unseen_word": 0.17320300157977883,
+   "mean_support_size": 1671.7043641390205,
+   "mean_entropy_bits_of_transferred_mass": 5.409603653736982,
+   "bits_on_unseen": 11.880144106370352,
+   "gain_vs_no_escape_when_covered": 0.3948696296975283,
+   "gain_vs_no_escape_when_not_covered": -0.17222500974369648,
+   "net_gain_on_unseen": -0.0740025160126739,
+   "bits_when_covered": 14.851656705918632,
+   "bits_when_not_covered": 11.257651641524332
+  }
+ }
+}
