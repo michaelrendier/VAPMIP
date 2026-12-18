@@ -1,0 +1,105 @@
+F6 {
+ "semcor_sense_keys": 33187,
+ "tokens": 224716,
+ "senses_with_wordnet_count_0": 17,
+ "share_zero": 0.0005122487721095609,
+ "tokens_on_senses_with_count_0": 0.0001290517809145766,
+ "spearman_semcor_count_vs_wordnet_count": 0.9686518504027134,
+ "sum_wordnet_count_over_these_senses": 245374,
+ "sum_semcor_count": 224716,
+ "B2_fold_targets": 37421,
+ "accuracy_max_lemma_count": 0.6884369738916651,
+ "accuracy_first_sense": 0.6879292375938644
+}
+F7 {
+ "adventure": {
+  "copulas_per_1000_nouns": 142.1,
+  "copula_then_ADJ_share": 0.2318,
+  "mean_sentence_length": 15.0,
+  "predicate_adj_per_1000_nouns": 32.95
+ },
+ "belles_lettres": {
+  "copulas_per_1000_nouns": 161.9,
+  "copula_then_ADJ_share": 0.2284,
+  "mean_sentence_length": 24.0,
+  "predicate_adj_per_1000_nouns": 36.97
+ },
+ "editorial": {
+  "copulas_per_1000_nouns": 149.2,
+  "copula_then_ADJ_share": 0.2244,
+  "mean_sentence_length": 20.6,
+  "predicate_adj_per_1000_nouns": 33.49
+ },
+ "fiction": {
+  "copulas_per_1000_nouns": 169.6,
+  "copula_then_ADJ_share": 0.2244,
+  "mean_sentence_length": 16.1,
+  "predicate_adj_per_1000_nouns": 38.05
+ },
+ "government": {
+  "copulas_per_1000_nouns": 116.1,
+  "copula_then_ADJ_share": 0.1931,
+  "mean_sentence_length": 23.1,
+  "predicate_adj_per_1000_nouns": 22.43
+ },
+ "hobbies": {
+  "copulas_per_1000_nouns": 127.4,
+  "copula_then_ADJ_share": 0.2192,
+  "mean_sentence_length": 19.6,
+  "predicate_adj_per_1000_nouns": 27.92
+ },
+ "humor": {
+  "copulas_per_1000_nouns": 171.4,
+  "copula_then_ADJ_share": 0.204,
+  "mean_sentence_length": 20.6,
+  "predicate_adj_per_1000_nouns": 34.96
+ },
+ "learned": {
+  "copulas_per_1000_nouns": 161.0,
+  "copula_then_ADJ_share": 0.2163,
+  "mean_sentence_length": 23.5,
+  "predicate_adj_per_1000_nouns": 34.82
+ },
+ "lore": {
+  "copulas_per_1000_nouns": 148.9,
+  "copula_then_ADJ_share": 0.2157,
+  "mean_sentence_length": 22.6,
+  "predicate_adj_per_1000_nouns": 32.11
+ },
+ "mystery": {
+  "copulas_per_1000_nouns": 166.5,
+  "copula_then_ADJ_share": 0.2212,
+  "mean_sentence_length": 14.7,
+  "predicate_adj_per_1000_nouns": 36.82
+ },
+ "news": {
+  "copulas_per_1000_nouns": 98.0,
+  "copula_then_ADJ_share": 0.1828,
+  "mean_sentence_length": 21.8,
+  "predicate_adj_per_1000_nouns": 17.91
+ },
+ "religion": {
+  "copulas_per_1000_nouns": 174.3,
+  "copula_then_ADJ_share": 0.2197,
+  "mean_sentence_length": 23.0,
+  "predicate_adj_per_1000_nouns": 38.3
+ },
+ "reviews": {
+  "copulas_per_1000_nouns": 130.8,
+  "copula_then_ADJ_share": 0.2578,
+  "mean_sentence_length": 23.2,
+  "predicate_adj_per_1000_nouns": 33.72
+ },
+ "romance": {
+  "copulas_per_1000_nouns": 183.3,
+  "copula_then_ADJ_share": 0.2583,
+  "mean_sentence_length": 15.8,
+  "predicate_adj_per_1000_nouns": 47.33
+ },
+ "science_fiction": {
+  "copulas_per_1000_nouns": 190.0,
+  "copula_then_ADJ_share": 0.2529,
+  "mean_sentence_length": 15.3,
+  "predicate_adj_per_1000_nouns": 48.05
+ }
+}

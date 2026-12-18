@@ -1,0 +1,117 @@
+{
+ "clauses": 16622,
+ "verb_known_share": 0.7989411623150042,
+ "shipped_VN_PB_copular": {
+  "n": 13280,
+  "mean_licensed_size": 4.161069277108433,
+  "selectivity_fraction_of_7": 0.5944384681583477,
+  "violation_rate": 0.09728915662650603,
+  "null_mean": 0.22818109939759038,
+  "null_p01": 0.22273493975903616,
+  "null_min": 0.2207078313253012,
+  "below_null_p01": true,
+  "violating_verbs_top": [
+   [
+    "have",
+    151
+   ],
+   [
+    "let",
+    143
+   ],
+   [
+    "make",
+    45
+   ],
+   [
+    "do",
+    44
+   ],
+   [
+    "find",
+    34
+   ],
+   [
+    "see",
+    31
+   ],
+   [
+    "send",
+    22
+   ],
+   [
+    "post",
+    21
+   ]
+  ],
+  "violated_observed_patterns": {
+   "SVA": 462,
+   "SVOA": 422,
+   "SVOC": 388,
+   "SVOO": 11,
+   "SV": 9
+  }
+ },
+ "VerbNet_patterns_only": {
+  "n": 12527,
+  "mean_licensed_size": 3.3447752853835713,
+  "selectivity_fraction_of_7": 0.4778250407690816,
+  "violation_rate": 0.4704238844096751,
+  "null_mean": 0.4217170910832602,
+  "null_p01": 0.41406481998882416,
+  "null_min": 0.4111119980841383,
+  "below_null_p01": false,
+  "violating_verbs_top": [
+   [
+    "be",
+    2953
+   ],
+   [
+    "have",
+    271
+   ],
+   [
+    "know",
+    146
+   ],
+   [
+    "let",
+    143
+   ],
+   [
+    "do",
+    133
+   ],
+   [
+    "want",
+    126
+   ],
+   [
+    "tell",
+    99
+   ],
+   [
+    "make",
+    81
+   ]
+  ],
+  "violated_observed_patterns": {
+   "SVC": 2953,
+   "SV": 1300,
+   "SVO": 436,
+   "SVA": 397,
+   "SVOA": 389,
+   "SVOC": 382,
+   "SVOO": 36
+  }
+ },
+ "observed_pattern_distribution_known": {
+  "SV": 4636,
+  "SVC": 2953,
+  "SVO": 2325,
+  "SVA": 1634,
+  "SVOA": 1189,
+  "SVOC": 388,
+  "SVOO": 155
+ }
+}

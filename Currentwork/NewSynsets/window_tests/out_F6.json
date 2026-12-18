@@ -1,0 +1,13 @@
+{
+ "semcor_sense_keys": 33187,
+ "tokens": 224716,
+ "senses_with_wordnet_count_0": 17,
+ "share_zero": 0.0005122487721095609,
+ "tokens_on_senses_with_count_0": 0.0001290517809145766,
+ "spearman_semcor_count_vs_wordnet_count": 0.9686518504027134,
+ "sum_wordnet_count_over_these_senses": 245374,
+ "sum_semcor_count": 224716,
+ "B2_fold_targets": 37421,
+ "accuracy_max_lemma_count": 0.6884369738916651,
+ "accuracy_first_sense": 0.6879292375938644
+}

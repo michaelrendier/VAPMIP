@@ -1,0 +1,54 @@
+{
+ "n_known_clauses": 13280,
+ "VN": {
+  "mean_size": 3.1551204819277108,
+  "empty_license_share": 0.056701807228915664,
+  "violation": 0.5004518072289157,
+  "null_mean": 0.44799698795180726,
+  "violation_over_null": 1.1170874373886441
+ },
+ "VN+copular": {
+  "mean_size": 3.419879518072289,
+  "empty_license_share": 0.056701807228915664,
+  "violation": 0.2780873493975904,
+  "null_mean": 0.38882228915662653,
+  "violation_over_null": 0.715204238935928
+ },
+ "PB_arity": {
+  "mean_size": 2.3080572289156627,
+  "empty_license_share": 0.003539156626506024,
+  "violation": 0.47409638554216865,
+  "null_mean": 0.47426129518072285,
+  "violation_over_null": 0.9996522810521753
+ },
+ "VN+PB": {
+  "mean_size": 3.8963102409638553,
+  "empty_license_share": 0.0,
+  "violation": 0.3196536144578313,
+  "null_mean": 0.28764984939759036,
+  "violation_over_null": 1.111259453558779
+ },
+ "shipped": {
+  "mean_size": 4.161069277108433,
+  "empty_license_share": 0.0,
+  "violation": 0.09728915662650603,
+  "null_mean": 0.2278719879518072,
+  "violation_over_null": 0.4269465391554919
+ },
+ "without_be_VN": {
+  "n": 9949,
+  "violation": 0.37119308473213386,
+  "null_mean": 0.4605779475324153
+ },
+ "without_be_shipped": {
+  "n": 9949,
+  "violation": 0.12986229771836366,
+  "null_mean": 0.18382752035380437
+ },
+ "SV_observed": {
+  "n": 4636,
+  "VN_lists_SV": 0.5987920621225195,
+  "VN_empty": 0.12079378774805867,
+  "PB_lists_SV": 0.9967644521138913
+ }
+}

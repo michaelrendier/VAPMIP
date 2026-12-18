@@ -1,0 +1,156 @@
+{
+ "adventure": {
+  "document_split": {
+   "pred": 0.0782,
+   "obs": 0.128
+  },
+  "token_split": {
+   "pred": 0.0808,
+   "obs": 0.0809
+  }
+ },
+ "belles_lettres": {
+  "document_split": {
+   "pred": 0.0567,
+   "obs": 0.0807
+  },
+  "token_split": {
+   "pred": 0.0577,
+   "obs": 0.0578
+  }
+ },
+ "editorial": {
+  "document_split": {
+   "pred": 0.0913,
+   "obs": 0.1192
+  },
+  "token_split": {
+   "pred": 0.0931,
+   "obs": 0.093
+  }
+ },
+ "fiction": {
+  "document_split": {
+   "pred": 0.0869,
+   "obs": 0.1282
+  },
+  "token_split": {
+   "pred": 0.089,
+   "obs": 0.0896
+  }
+ },
+ "government": {
+  "document_split": {
+   "pred": 0.0517,
+   "obs": 0.108
+  },
+  "token_split": {
+   "pred": 0.0542,
+   "obs": 0.0532
+  }
+ },
+ "hobbies": {
+  "document_split": {
+   "pred": 0.0715,
+   "obs": 0.1428
+  },
+  "token_split": {
+   "pred": 0.0742,
+   "obs": 0.0751
+  }
+ },
+ "humor": {
+  "document_split": {
+   "pred": 0.1777,
+   "obs": 0.2431
+  },
+  "token_split": {
+   "pred": 0.1845,
+   "obs": 0.186
+  }
+ },
+ "learned": {
+  "document_split": {
+   "pred": 0.0415,
+   "obs": 0.0892
+  },
+  "token_split": {
+   "pred": 0.0432,
+   "obs": 0.0429
+  }
+ },
+ "lore": {
+  "document_split": {
+   "pred": 0.0713,
+   "obs": 0.1165
+  },
+  "token_split": {
+   "pred": 0.0735,
+   "obs": 0.0725
+  }
+ },
+ "mystery": {
+  "document_split": {
+   "pred": 0.0754,
+   "obs": 0.126
+  },
+  "token_split": {
+   "pred": 0.0773,
+   "obs": 0.0766
+  }
+ },
+ "news": {
+  "document_split": {
+   "pred": 0.0736,
+   "obs": 0.1058
+  },
+  "token_split": {
+   "pred": 0.0754,
+   "obs": 0.0755
+  }
+ },
+ "religion": {
+  "document_split": {
+   "pred": 0.0984,
+   "obs": 0.1486
+  },
+  "token_split": {
+   "pred": 0.101,
+   "obs": 0.1016
+  }
+ },
+ "reviews": {
+  "document_split": {
+   "pred": 0.1393,
+   "obs": 0.1776
+  },
+  "token_split": {
+   "pred": 0.1409,
+   "obs": 0.1417
+  }
+ },
+ "romance": {
+  "document_split": {
+   "pred": 0.0772,
+   "obs": 0.1232
+  },
+  "token_split": {
+   "pred": 0.0792,
+   "obs": 0.0785
+  }
+ },
+ "science_fiction": {
+  "document_split": {
+   "pred": 0.1615,
+   "obs": 0.2419
+  },
+  "token_split": {
+   "pred": 0.1654,
+   "obs": 0.1659
+  }
+ },
+ "_mean_signed_error_pred_minus_obs": {
+  "document_split": -0.04844000000000001,
+  "token_split": -9.33333333333323e-05
+ }
+}

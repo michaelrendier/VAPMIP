@@ -1,0 +1,32 @@
+{
+ "expository_SEP@0.5": {
+  "token_GT": 0.0115,
+  "doc_singleton": 0.0297,
+  "observed": 0.0288
+ },
+ "expository_SEP@0.8": {
+  "token_GT": 0.009,
+  "doc_singleton": 0.0215,
+  "observed": 0.0223
+ },
+ "narrative_eBooks@0.5": {
+  "token_GT": 0.0092,
+  "doc_singleton": 0.0232,
+  "observed": 0.0216
+ },
+ "narrative_eBooks@0.8": {
+  "token_GT": 0.0073,
+  "doc_singleton": 0.0148,
+  "observed": 0.0138
+ },
+ "religious_SacredTexts@0.5": {
+  "token_GT": 0.0049,
+  "doc_singleton": 0.0081,
+  "observed": 0.008
+ },
+ "religious_SacredTexts@0.8": {
+  "token_GT": 0.0035,
+  "doc_singleton": 0.0055,
+  "observed": 0.0049
+ }
+}

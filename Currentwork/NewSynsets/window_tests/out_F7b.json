@@ -1,0 +1,38 @@
+{
+ "PRON": {
+  "narrative_per_1000_tokens": 2.58,
+  "dissertation_per_1000_tokens": 1.206,
+  "diss_minus_narr": -1.373,
+  "ci": [
+   -1.692,
+   -1.057
+  ]
+ },
+ "NOUN": {
+  "narrative_per_1000_tokens": 1.936,
+  "dissertation_per_1000_tokens": 3.171,
+  "diss_minus_narr": 1.235,
+  "ci": [
+   0.737,
+   1.803
+  ]
+ },
+ "other": {
+  "narrative_per_1000_tokens": 2.902,
+  "dissertation_per_1000_tokens": 3.754,
+  "diss_minus_narr": 0.852,
+  "ci": [
+   0.392,
+   1.324
+  ]
+ },
+ "all": {
+  "narrative_per_1000_tokens": 7.417,
+  "dissertation_per_1000_tokens": 8.131,
+  "diss_minus_narr": 0.714,
+  "ci": [
+   -0.133,
+   1.681
+  ]
+ }
+}

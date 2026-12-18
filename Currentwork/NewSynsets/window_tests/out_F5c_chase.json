@@ -1,0 +1,85 @@
+{
+ "mean_abs_error_token_GT": 0.04840538048915902,
+ "mean_abs_error_doc_singleton_mass": 0.004302769552833599,
+ "mean_signed_error_token_GT": -0.04840538048915902,
+ "mean_signed_error_doc_singleton": 0.003721210469209299,
+ "spearman_pred_vs_obs_token_GT": 0.8749999999999999,
+ "spearman_pred_vs_obs_doc_singleton": 0.982142857142857,
+ "per_category": {
+  "adventure": {
+   "GT": 0.079,
+   "doc_singleton": 0.127,
+   "obs": 0.122
+  },
+  "belles_lettres": {
+   "GT": 0.056,
+   "doc_singleton": 0.084,
+   "obs": 0.084
+  },
+  "editorial": {
+   "GT": 0.091,
+   "doc_singleton": 0.125,
+   "obs": 0.123
+  },
+  "fiction": {
+   "GT": 0.087,
+   "doc_singleton": 0.129,
+   "obs": 0.13
+  },
+  "government": {
+   "GT": 0.052,
+   "doc_singleton": 0.114,
+   "obs": 0.109
+  },
+  "hobbies": {
+   "GT": 0.072,
+   "doc_singleton": 0.139,
+   "obs": 0.135
+  },
+  "humor": {
+   "GT": 0.178,
+   "doc_singleton": 0.242,
+   "obs": 0.241
+  },
+  "learned": {
+   "GT": 0.041,
+   "doc_singleton": 0.091,
+   "obs": 0.095
+  },
+  "lore": {
+   "GT": 0.071,
+   "doc_singleton": 0.119,
+   "obs": 0.117
+  },
+  "mystery": {
+   "GT": 0.075,
+   "doc_singleton": 0.125,
+   "obs": 0.125
+  },
+  "news": {
+   "GT": 0.073,
+   "doc_singleton": 0.111,
+   "obs": 0.11
+  },
+  "religion": {
+   "GT": 0.099,
+   "doc_singleton": 0.156,
+   "obs": 0.149
+  },
+  "reviews": {
+   "GT": 0.139,
+   "doc_singleton": 0.187,
+   "obs": 0.174
+  },
+  "romance": {
+   "GT": 0.077,
+   "doc_singleton": 0.122,
+   "obs": 0.122
+  },
+  "science_fiction": {
+   "GT": 0.162,
+   "doc_singleton": 0.262,
+   "obs": 0.242
+  }
+ }
+}
