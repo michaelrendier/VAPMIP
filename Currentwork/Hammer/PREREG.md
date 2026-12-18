@@ -34,3 +34,8 @@ Class frequencies long-tailed (Zipf, exponent 1.2, K = 30, d = 30, n = 600), tes
 * E1: HAMMER's first-50 prefix covers more distinct classes than random's here. If it still covers fewer, the algorithm's adjacent-dissimilarity objective does not give coverage even where coverage is the point.
 * E2: HAMMER beats random in AUC on the balanced test set. A tie or loss is a result.
 Also compared: a coverage-first order (round-robin over clusters found by k-means on the embeddings): what "diversity first" would be if coverage were the aim.
+
+## F. A dissipative stop signal (Cody, 2026-12-17: "a dissipative context mechanism that can be used to know when a sentence is finished")
+Brown test sentences, content words only (NOUN, VERB, ADJ). Hazard h = P(sentence ends after this content word | it has not ended). Obligation proxy: o = 0 until a verb has been seen, then 1 while no noun has followed the verb, then 2 once a noun (or adjective) has followed it.
+* F1: if the ending were a pure exponential decay of a context (constant hazard), h would be flat in position. I EXPECT it is not flat (short sentences are rarer than a geometric law gives).
+* F2: if the ending is the discharge of an obligation, h(o = 2) > h(o = 1) > h(o = 0) at the same position. If the three are equal, the proxy carries no stop information and I say so.
