@@ -1,0 +1,557 @@
+{
+ "C1_inventory": {
+  "n": {
+   "lemmas": 117798,
+   "synsets": 82115,
+   "multiword": 62411
+  },
+  "v": {
+   "lemmas": 11529,
+   "synsets": 13767,
+   "multiword": 3096
+  },
+  "a": {
+   "lemmas": 21479,
+   "synsets": 18156,
+   "multiword": 3386
+  },
+  "r": {
+   "lemmas": 4481,
+   "synsets": 3621,
+   "multiword": 827
+  }
+ },
+ "C1_unique_lemma_strings": 147306,
+ "C1_single_word": 77898,
+ "C2_nltk_words_en": {
+  "words": 235884,
+  "found_directly": 59048,
+  "found_with_morphy": 61811,
+  "capitalised": 25197,
+  "capitalised_found": 7278,
+  "lowercase": 210687,
+  "lowercase_found": 54533
+ },
+ "C2_system_american_english": {
+  "words": 74744,
+  "found_directly": 38972,
+  "found_with_morphy": 66777,
+  "capitalised": 10739,
+  "capitalised_found": 6450,
+  "lowercase": 64005,
+  "lowercase_found": 60327
+ },
+ "C3_legal_source": {
+  "url": "https://www.gutenberg.org/cache/epub/2449/pg2449.txt",
+  "title_line": "The Project Gutenberg eBook of The Common Law\r     \r This eBook is for the use of anyone anywhere in the United States and\r most other parts of the world at no ",
+  "chars": 764979
+ },
+ "C3_text_coverage": {
+  "brown_test_files": {
+   "tokens": 111850,
+   "types": 13305,
+   "content_tokens": 54657,
+   "content_types": 12969,
+   "content_token_coverage": 0.9551,
+   "content_type_coverage": 0.9229,
+   "missing_types_seen_once": 682,
+   "top_missing": [
+    "af",
+    "jess",
+    "du",
+    "pont",
+    "zg",
+    "sharpe",
+    "ramey",
+    "barton",
+    "aj",
+    "henrietta",
+    "rhode",
+    "gavin",
+    "dr",
+    "nadine",
+    "clayton",
+    "dolores",
+    "langford",
+    "charlie"
+   ],
+   "closed_class_tokens_share": 0.511,
+   "mean_senses_per_covered_token": 8.43,
+   "share_covered_tokens_with_10plus_senses": 0.306,
+   "share_covered_types_monosemous": 0.2
+  },
+  "sep_philosophy_150_pages": {
+   "tokens": 1742343,
+   "types": 47606,
+   "content_tokens": 923172,
+   "content_types": 47252,
+   "content_token_coverage": 0.8892,
+   "content_type_coverage": 0.5441,
+   "missing_types_seen_once": 10740,
+   "top_missing": [
+    "levinas",
+    "ibn",
+    "routledge",
+    "rawls",
+    "william",
+    "tarski",
+    "maritain",
+    "und",
+    "ought",
+    "addams",
+    "gassendi",
+    "rorty",
+    "brouwer",
+    "pdf",
+    "richard",
+    "althusser",
+    "von",
+    "consequentialist"
+   ],
+   "closed_class_tokens_share": 0.47,
+   "mean_senses_per_covered_token": 7.09,
+   "share_covered_tokens_with_10plus_senses": 0.231,
+   "share_covered_types_monosemous": 0.321
+  },
+  "arxiv_physics": {
+   "tokens": 18056,
+   "types": 3314,
+   "content_tokens": 11135,
+   "content_types": 3110,
+   "content_token_coverage": 0.9089,
+   "content_type_coverage": 0.8624,
+   "missing_types_seen_once": 258,
+   "top_missing": [
+    "cdm",
+    "desi",
+    "dr",
+    "bao",
+    "spacetime",
+    "sh",
+    "phenomenological",
+    "gfe",
+    "mpc",
+    "sidm",
+    "carlo",
+    "regge",
+    "hde",
+    "friedmann",
+    "perturbative",
+    "brane",
+    "datasets",
+    "observables"
+   ],
+   "closed_class_tokens_share": 0.383,
+   "mean_senses_per_covered_token": 7.39,
+   "share_covered_tokens_with_10plus_senses": 0.251,
+   "share_covered_types_monosemous": 0.147
+  },
+  "arxiv_mathematics": {
+   "tokens": 10005,
+   "types": 1916,
+   "content_tokens": 5525,
+   "content_types": 1746,
+   "content_token_coverage": 0.8919,
+   "content_type_coverage": 0.8121,
+   "missing_types_seen_once": 227,
+   "top_missing": [
+    "modulo",
+    "mex",
+    "abelian",
+    "erd",
+    "farey",
+    "fibonacci",
+    "dirichlet",
+    "ostrowski",
+    "diophantine",
+    "hurwitz",
+    "extremal",
+    "nonzero",
+    "hadamard",
+    "adic",
+    "hecke",
+    "sz",
+    "nontrivial",
+    "vojta"
+   ],
+   "closed_class_tokens_share": 0.448,
+   "mean_senses_per_covered_token": 8.25,
+   "share_covered_tokens_with_10plus_senses": 0.294,
+   "share_covered_types_monosemous": 0.14
+  },
+  "arxiv_quantitative_biology": {
+   "tokens": 9083,
+   "types": 2506,
+   "content_tokens": 6045,
+   "content_types": 2325,
+   "content_token_coverage": 0.9082,
+   "content_type_coverage": 0.8839,
+   "missing_types_seen_once": 156,
+   "top_missing": [
+    "genomic",
+    "gpu",
+    "transcriptomic",
+    "embeddings",
+    "multi",
+    "datasets",
+    "seq",
+    "encoder",
+    "gse",
+    "transcriptomics",
+    "glms",
+    "auroc",
+    "pathgenelink",
+    "mers",
+    "pre",
+    "ood",
+    "dataset",
+    "pairwise"
+   ],
+   "closed_class_tokens_share": 0.334,
+   "mean_senses_per_covered_token": 7.4,
+   "share_covered_tokens_with_10plus_senses": 0.248,
+   "share_covered_types_monosemous": 0.149
+  },
+  "arxiv_computer_science": {
+   "tokens": 21732,
+   "types": 4059,
+   "content_tokens": 13714,
+   "content_types": 3846,
+   "content_token_coverage": 0.934,
+   "content_type_coverage": 0.8937,
+   "missing_types_seen_once": 226,
+   "top_missing": [
+    "qwen",
+    "multi",
+    "asr",
+    "datasets",
+    "gpu",
+    "gpt",
+    "com",
+    "qa",
+    "tokenizer",
+    "rl",
+    "grpo",
+    "hoc",
+    "github",
+    "chatbot",
+    "dataset",
+    "tajweed",
+    "offline",
+    "multimodal"
+   ],
+   "closed_class_tokens_share": 0.369,
+   "mean_senses_per_covered_token": 8.08,
+   "share_covered_tokens_with_10plus_senses": 0.286,
+   "share_covered_types_monosemous": 0.131
+  },
+  "law_holmes_the_common_law_1881": {
+   "tokens": 123690,
+   "types": 8206,
+   "content_tokens": 52571,
+   "content_types": 7904,
+   "content_token_coverage": 0.9183,
+   "content_type_coverage": 0.7775,
+   "missing_types_seen_once": 1201,
+   "top_missing": [
+    "pl",
+    "fol",
+    "assumpsit",
+    "bracton",
+    "ought",
+    "ib",
+    "southcote",
+    "seq",
+    "comm",
+    "eliz",
+    "lib",
+    "glanvill",
+    "fleta",
+    "privity",
+    "abr",
+    "holt",
+    "bl",
+    "quo"
+   ],
+   "closed_class_tokens_share": 0.575,
+   "mean_senses_per_covered_token": 8.79,
+   "share_covered_tokens_with_10plus_senses": 0.323,
+   "share_covered_types_monosemous": 0.177
+  },
+  "chemistry_organic_folder_47_pdfs": {
+   "tokens": 393893,
+   "types": 33313,
+   "content_tokens": 219654,
+   "content_types": 32967,
+   "content_token_coverage": 0.7926,
+   "content_type_coverage": 0.5658,
+   "missing_types_seen_once": 9048,
+   "top_missing": [
+    "que",
+    "los",
+    "por",
+    "und",
+    "una",
+    "como",
+    "del",
+    "von",
+    "lo",
+    "ich",
+    "su",
+    "dosis",
+    "bardo",
+    "txt",
+    "im",
+    "dr",
+    "ein",
+    "dmt"
+   ],
+   "closed_class_tokens_share": 0.442,
+   "mean_senses_per_covered_token": 7.47,
+   "share_covered_tokens_with_10plus_senses": 0.27,
+   "share_covered_types_monosemous": 0.271
+  },
+  "patents_53_files_legal_technical_claims": {
+   "tokens": 0,
+   "note": "too little text"
+  },
+  "clinical_medicine_DSM5_first_250_pages": {
+   "tokens": 109793,
+   "types": 7968,
+   "content_tokens": 65780,
+   "content_types": 7699,
+   "content_token_coverage": 0.9149,
+   "content_type_coverage": 0.7519,
+   "missing_types_seen_once": 1217,
+   "top_missing": [
+    "dsm",
+    "icd",
+    "hypomanie",
+    "neurocognitive",
+    "schizoaffective",
+    "comorbid",
+    "neurodevelopmental",
+    "dysregulation",
+    "disor",
+    "tion",
+    "comorbidity",
+    "ing",
+    "fi",
+    "schizophreniform",
+    "ment",
+    "tional",
+    "di",
+    "com"
+   ],
+   "closed_class_tokens_share": 0.401,
+   "mean_senses_per_covered_token": 5.91,
+   "share_covered_tokens_with_10plus_senses": 0.159,
+   "share_covered_types_monosemous": 0.209
+  },
+  "archaic_natural_history_pliny_first_80_pages": {
+   "tokens": 23799,
+   "types": 4332,
+   "content_tokens": 10045,
+   "content_types": 4056,
+   "content_token_coverage": 0.8984,
+   "content_type_coverage": 0.8358,
+   "missing_types_seen_once": 536,
+   "top_missing": [
+    "hath",
+    "wern",
+    "unto",
+    "absides",
+    "ccesar",
+    "appeareth",
+    "whereof",
+    "goeth",
+    "happeneth",
+    "doth",
+    "riseth",
+    "saith",
+    "cometh",
+    "maketh",
+    "ought",
+    "seemeth",
+    "cato",
+    "tion"
+   ],
+   "closed_class_tokens_share": 0.578,
+   "mean_senses_per_covered_token": 8.33,
+   "share_covered_tokens_with_10plus_senses": 0.292,
+   "share_covered_types_monosemous": 0.154
+  },
+  "mathematics_physics_folder_6_files": {
+   "tokens": 16639,
+   "types": 3420,
+   "content_tokens": 9931,
+   "content_types": 3182,
+   "content_token_coverage": 0.8588,
+   "content_type_coverage": 0.791,
+   "missing_types_seen_once": 470,
+   "top_missing": [
+    "brownian",
+    "org",
+    "com",
+    "isbn",
+    "edu",
+    "pdf",
+    "heighway",
+    "dx",
+    "vid",
+    "vy",
+    "oo",
+    "hausdorff",
+    "kolmogorov",
+    "zbl",
+    "burgin",
+    "dla",
+    "julia",
+    "ifs"
+   ],
+   "closed_class_tokens_share": 0.403,
+   "mean_senses_per_covered_token": 7.56,
+   "share_covered_tokens_with_10plus_senses": 0.249,
+   "share_covered_types_monosemous": 0.171
+  },
+  "medicine_herbal_25_pdfs_first_40_pages": {
+   "tokens": 85014,
+   "types": 10454,
+   "content_tokens": 45642,
+   "content_types": 10141,
+   "content_token_coverage": 0.9368,
+   "content_type_coverage": 0.8663,
+   "missing_types_seen_once": 988,
+   "top_missing": [
+    "materia",
+    "medica",
+    "felter",
+    "com",
+    "nat",
+    "ord",
+    "swsbm",
+    "turbo",
+    "erowid",
+    "linn",
+    "dr",
+    "calumba",
+    "hempseed",
+    "sig",
+    "nux",
+    "org",
+    "incandescents",
+    "mmgg"
+   ],
+   "closed_class_tokens_share": 0.463,
+   "mean_senses_per_covered_token": 7.18,
+   "share_covered_tokens_with_10plus_senses": 0.239,
+   "share_covered_types_monosemous": 0.232
+  }
+ },
+ "C4_senses": {
+  "run": {
+   "n": 16,
+   "v": 41
+  },
+  "set": {
+   "n": 13,
+   "v": 25,
+   "a": 7
+  },
+  "take": {
+   "n": 2,
+   "v": 42
+  },
+  "go": {
+   "n": 4,
+   "v": 30,
+   "a": 1
+  },
+  "get": {
+   "n": 1,
+   "v": 36
+  },
+  "make": {
+   "n": 2,
+   "v": 49
+  },
+  "play": {
+   "n": 17,
+   "v": 35
+  },
+  "turn": {
+   "n": 12,
+   "v": 26
+  },
+  "bank": {
+   "n": 10,
+   "v": 8
+  },
+  "cell": {
+   "n": 7
+  },
+  "party": {
+   "n": 5,
+   "v": 1
+  }
+ },
+ "C4_single_word_lemmas": {
+  "count": 77898,
+  "monosemous_share": 0.6530334540039539,
+  "mean_senses": 1.9653264525405016,
+  "max": 75,
+  "share_with_5plus": 0.07368610233895607,
+  "top": [
+   [
+    75,
+    "break"
+   ],
+   [
+    72,
+    "broken"
+   ],
+   [
+    70,
+    "cut"
+   ],
+   [
+    60,
+    "broke"
+   ],
+   [
+    60,
+    "breaking"
+   ],
+   [
+    57,
+    "run"
+   ]
+  ]
+ },
+ "C5_lin_vs_wordnet_top5_of_400_nouns": {
+  "neighbours": 1996,
+  "real": {
+   "unrelated": 0.474,
+   "neighbour_not_in_wordnet": 0.258,
+   "within_distance_3": 0.08,
+   "sister": 0.072,
+   "direct_hypernym_or_hyponym": 0.065,
+   "synonym": 0.052
+  },
+  "random_pairs": {
+   "unrelated": 0.986,
+   "within_distance_3": 0.009,
+   "synonym": 0.004,
+   "sister": 0.001
+  }
+ },
+ "C6_mythes_vs_wordnet": {
+  "headwords_sampled": 400,
+  "sense_lines": 468,
+  "lines_identical_to_a_wordnet_synset": 0.801,
+  "synonyms": 1152,
+  "synonyms_reachable_in_wordnet_one_step": 0.975,
+  "synonyms_not_a_wordnet_lemma": 0.001,
+  "synonyms_in_wordnet_but_not_one_step": 0.024
+ }
+}
